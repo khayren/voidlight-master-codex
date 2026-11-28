@@ -10,5 +10,5 @@ cites = "short"
 [[build.markdown]]
 root = "soul.divine-alignment"
 output = "soul/divine-alignment.md"
-number_headings = false
+number_headings = true
 cites = "short"
