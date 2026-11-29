@@ -30,11 +30,13 @@ and at least one standalone document target in `vdl.toml`. Current modules:
   a `[[build.markdown]]` target (`soul/layers/<layer>.md`) while remaining
   a composed part of the framework's full document. Adding a layer =
   add the artifact folder + one build target; never edit other layers.
-- **Passages live with their artifact.** Passage entities stay under
-  `<module>/passages/…` mirroring the artifact chain
-  (`divine-alignment/passages/artifacts/<layer>/<artifact>.vdl`,
-  `axiom/passages/axiom-zero/<leaf>.vdl`). A passage follows its artifact
-  when the artifact moves.
+- **Passages live next to their artifact.** An artifact's typed passages
+  live in a sibling file `<artifact>.passages.vdl` in the same folder as
+  the artifact file; its `package` declares the artifact's full ID. The
+  passages file follows the artifact whenever the artifact moves, and
+  there is no separate passages tree
+  (`divine-alignment/foundation/foundation.vdl` +
+  `divine-alignment/foundation/foundation.passages.vdl`).
 - **Moving a module's folder does not move its IDs.** `package` is declared
   in-file, so folder reorganization needs no rename; run `vdl validate .`
   after every move.
