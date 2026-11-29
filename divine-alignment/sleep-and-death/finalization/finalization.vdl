@@ -1,0 +1,13 @@
+package soul.alignment.sleep-and-death
+import soul.alignment.sleep-and-death.finalization.*
+
+artifact finalization {
+    title "SLEEP, DEATH & ALIGNMENT FINALIZATION"
+    includes [
+        tidur-minor-death-temporary-alignment-state-suspension,
+        tier-access-during-sleep,
+        maut-permanent-alignment-state-lock-in
+    ]
+    body {
+    }
+}

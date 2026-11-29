@@ -7,11 +7,11 @@ artifact secure-by-alignment {
         kernel-level-immunity-why-deep-divine-alignment-is-intrinsically-unexploitable,
         introduction-from-defense-in-depth-to-secure-by-alignment,
         the-alignment-immunity-matrix,
-        case-study-reward-centric-daawah-as-invalid-system-call,
-        case-study-social-media-as-non-existent-infrastructure,
-        case-study-knowledge-holders-and-ujub-as-uncomputable,
-        cross-node-observation-layer-mismatch-as-frequency-detection,
-        translation-protocol-communicating-across-layer-gaps,
+        case-reward-daawah,
+        case-social-media,
+        case-ujub-uncomputable,
+        cross-node-observation,
+        translation-protocol,
         applied-principles-secure-by-alignment
     ]
     body {

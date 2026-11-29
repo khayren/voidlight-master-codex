@@ -1,0 +1,15 @@
+package soul.alignment.agency-and-qadar.qadar-qada-branching
+import soul.alignment.agency-and-qadar.qadar-qada-branching.node-config-mu-allaq-ports-and-realized-path.*
+
+artifact node-config-mu-allaq-ports-and-realized-path {
+    title "Node Config, Mu'allaq Ports, and Realized Path"
+    passages [
+        analogy-qadar-node-config-taqdir-mu-allaq-ports,
+        synthesis-qadar-node-config-per-individu-yang,
+        prose {
+            Bukan "baik" vs "buruk" dalam moralistic sense. Tapi "aligned" vs "drifted" dalam architectural sense.
+        }
+    ]
+    body {
+    }
+}

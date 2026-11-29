@@ -5,7 +5,7 @@ artifact agency-and-qadar {
     title "AGENCY & QADAR LAYER"
     includes [
         alignment-agent,
-        qadar-qada-branching-alignment-logic
+        qadar-qada-branching
     ]
     body {
         *(Prerequisite: Axiom 0 + Foundation Layer solid — Qalb, Nafs, Iradah, Qada/Qadar)*

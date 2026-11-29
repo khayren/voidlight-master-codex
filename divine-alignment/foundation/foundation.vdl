@@ -4,11 +4,11 @@ import soul.alignment.foundation.*
 artifact foundation {
     title "FOUNDATION LAYER"
     includes [
-        core-philosophy-divine-alignment,
-        cosmic-architecture-multi-tier-signal-network,
-        entity-types-different-node-roles-in-alignment-network,
-        human-node-architecture-alignment-stack,
-        operational-lifecycle-the-alignment-session
+        core-philosophy,
+        cosmic-architecture,
+        entity-types,
+        human-node-stack,
+        alignment-session
     ]
     body {
         *(Prerequisite: Axiom 0 — Entry Point for All Readers)*

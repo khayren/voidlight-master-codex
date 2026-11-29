@@ -1,0 +1,17 @@
+package soul.alignment.secure-by-alignment.translation-protocol
+import soul.alignment.secure-by-alignment.translation-protocol.lossy-translation-warning.*
+
+artifact lossy-translation-warning {
+    title "Lossy Translation Warning"
+    passages [
+        synthesis-never-downgrade-alignment-ke-transactional-cuma-biar,
+        prose {
+            - **Analogy (SAFE):** "Kayak GPS — ada satu destination (Allah), dan semua jalan bisa mengarah ke sana atau menjauh."
+            - **Equivalency (DANGEROUS):** "Dunia itu jalan, akhirat tujuan." → Ini truncate alignment jadi dualistic framework.
+            - **Downgrade (CORRUPTION):** "Alignment itu artinya ikhlas aja." → Ini strip architecture jadi behavioral advice dangkal.
+
+        }
+    ]
+    body {
+    }
+}

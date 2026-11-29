@@ -1,0 +1,11 @@
+package soul.alignment.secure-by-alignment.cross-node-observation
+import soul.alignment.secure-by-alignment.cross-node-observation.protocol-rule.*
+
+artifact protocol-rule {
+    title "Protocol Rule"
+    passages [
+        synthesis-external-detection-bukan-license-untuk-judge-atau,
+    ]
+    body {
+    }
+}

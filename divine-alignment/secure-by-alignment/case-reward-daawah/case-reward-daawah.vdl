@@ -1,0 +1,13 @@
+package soul.alignment.secure-by-alignment
+import soul.alignment.secure-by-alignment.case-reward-daawah.*
+
+artifact case-reward-daawah {
+    title "CASE STUDY: REWARD-CENTRIC DAAWAH AS INVALID SYSTEM CALL"
+    includes [
+        the-phenomenon-layer-drift,
+        why-it-fails-on-aligned-kernel,
+        the-auto-routing-behavior
+    ]
+    body {
+    }
+}

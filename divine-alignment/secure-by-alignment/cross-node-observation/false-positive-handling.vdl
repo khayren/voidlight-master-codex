@@ -1,0 +1,13 @@
+package soul.alignment.secure-by-alignment.cross-node-observation
+
+artifact false-positive-handling {
+    title "False Positive Handling"
+    body {
+
+        | Signal | Valid Detection | False Positive | Action |
+        |--------|---------------|----------------|--------|
+        | Ngerasa "off" liat orang post amal | ✅ Iya — riya' infrastructure detect | Cultural difference (bukan alignment issue) | Log, jangan amplify |
+        | Ngerasa "dangkal" dengar ceramah reward | ✅ Iya — transactional theology detect | Memang level audience beda, bukan corruption | Switch to evidence mode |
+        | Ngerasa "pinter" sendiri | ❌ **Bukan detection** — ini 'Ujub attempt | N/A | Audit kernel: masih single-target atau sudah leak? |
+    }
+}

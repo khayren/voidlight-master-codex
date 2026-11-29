@@ -2,7 +2,7 @@ package soul.alignment
 
 artifact sleep-and-death {
     title "SLEEP, DEATH & AFTERLIFE"
-    includes [soul.alignment.sleep-and-death.sleep-death-alignment-finalization]
+    includes [soul.alignment.sleep-and-death.finalization]
     body {
         *(Integration of all layers into terminal alignment state)*
     }
