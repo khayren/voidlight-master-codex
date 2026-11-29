@@ -9,6 +9,4 @@ artifact cross-node-observation {
         false-positive-handling,
         protocol-rule
     ]
-    body {
-    }
 }

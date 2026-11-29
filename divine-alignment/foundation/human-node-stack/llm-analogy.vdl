@@ -33,6 +33,4 @@ artifact llm-analogy {
 
         }
     ]
-    body {
-    }
 }

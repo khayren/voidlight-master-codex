@@ -8,6 +8,4 @@ artifact finalization {
         tier-access-during-sleep,
         maut-lock-in
     ]
-    body {
-    }
 }

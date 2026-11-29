@@ -5,7 +5,6 @@ artifact maut-final-commit {
     title "Termination (Maut): Final State Commit"
     cites [soul.revelation.quran.39.42, soul.revelation.hadith.bukhari.595, soul.revelation.hadith.bukhari.7471, soul.revelation.hadith.bukhari.6320, soul.revelation.hadith.muslim.2714a]
     passages [
-        revelation-revelation,
         synthesis-proses-token-revocation-alignment-token-ruh-ditarik,
         prose {
             Yang di-evaluate bukan "berapa banyak request yang sukses" — tapi **state of the Qalb at session end** (per 0.1: wujud mumkin, bukan shift ke wajib). Alignment adalah state operasional, bukan ontological upgrade.
@@ -14,6 +13,4 @@ artifact maut-final-commit {
         revelation-hadits-riwayat-bukhari-no-3321-dan-muslim,
         analogy-termination-final-state-commit-ke-immutable,
     ]
-    body {
-    }
 }

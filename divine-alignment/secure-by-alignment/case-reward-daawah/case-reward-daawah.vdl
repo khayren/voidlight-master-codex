@@ -8,6 +8,4 @@ artifact case-reward-daawah {
         why-it-fails,
         auto-routing
     ]
-    body {
-    }
 }

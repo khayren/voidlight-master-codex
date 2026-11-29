@@ -17,6 +17,4 @@ artifact why-it-fails {
             Node bisa tetap pake social media (sebagai tool, bukan infrastructure). Posting amal, sharing ilmu, nge-curate feed — semua bisa jalan. Tapi **tanpa ego attachment** karena tidak ada ego yang bisa attach. Behavior-nya jadi **stateless**: signal masuk, signal diproses untuk alignment, signal keluar. Nggak ada state yang persist di "self."
         }
     ]
-    body {
-    }
 }

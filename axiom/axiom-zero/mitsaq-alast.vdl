@@ -24,6 +24,4 @@ artifact mitsaq-alast {
             | Audit function | Menutup dua defense vector sebelum runtime dimulai (lihat C) | [REVELATION] |
         }
     ]
-    body {
-    }
 }

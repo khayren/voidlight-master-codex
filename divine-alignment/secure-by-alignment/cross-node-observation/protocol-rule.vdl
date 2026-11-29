@@ -6,6 +6,4 @@ artifact protocol-rule {
     passages [
         synthesis-external-detection-bukan-license-untuk-judge-atau,
     ]
-    body {
-    }
 }

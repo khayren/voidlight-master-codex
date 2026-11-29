@@ -9,6 +9,4 @@ artifact alignment-session {
         time-bound-window,
         maut-final-commit
     ]
-    body {
-    }
 }

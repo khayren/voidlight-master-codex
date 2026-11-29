@@ -11,6 +11,4 @@ artifact daily-protocols {
         tazkiyah, 
         jihad-nafs
     ]
-    body {
-    }
 }

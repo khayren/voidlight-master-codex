@@ -11,6 +11,4 @@ artifact firaun-umar-istidraj {
         contrast-umar-bin-khattab,
         istidraj-test-vs-degradation
     ]
-    body {
-    }
 }

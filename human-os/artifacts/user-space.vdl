@@ -8,6 +8,4 @@ artifact user-space {
         sirr, 
         akhfa
     ]
-    body {
-    }
 }

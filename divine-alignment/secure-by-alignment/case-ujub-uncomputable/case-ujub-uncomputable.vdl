@@ -9,6 +9,4 @@ artifact case-ujub-uncomputable {
         firaun-parallel,
         ownerless-audit
     ]
-    body {
-    }
 }

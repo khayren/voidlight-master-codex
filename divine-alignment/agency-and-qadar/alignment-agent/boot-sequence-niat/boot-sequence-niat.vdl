@@ -12,6 +12,4 @@ artifact boot-sequence-niat {
         },
         synthesis-hadits-ini-adalah-kasb-boot-protocol-per
     ]
-    body {
-    }
 }

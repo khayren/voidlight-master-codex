@@ -25,6 +25,4 @@ artifact sholat-daily-sync {
             Provenance-nya sudah tertulis di issuance: "aqimi shalata li-dzikri" (QS. Taha [20]:14) — dzikr adalah re-acknowledgment terhadap record Mitsaq Alast (0.8), bukan akuisisi informasi baru. Heartbeat yang dijadwalkan itu re-affirmation, bukan update.
         }
     ]
-    body {
-    }
 }

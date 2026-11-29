@@ -9,6 +9,4 @@ artifact drift-cascade-pattern {
             **Key Insight:** Drift bisa di-detect dan di-interrupt di **setiap checkpoint.** Firaun adalah kasus di mana *zero intervention* terjadi — bukan karena nggak ada kesempatan, tapi karena **dia sendiri yang nolak setiap alignment signal.**
         }
     ]
-    body {
-    }
 }

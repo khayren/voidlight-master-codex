@@ -21,6 +21,4 @@ artifact technical-specification {
             ```
         }
     ]
-    body {
-    }
 }

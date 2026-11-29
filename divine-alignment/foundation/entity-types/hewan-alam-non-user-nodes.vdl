@@ -6,6 +6,4 @@ artifact hewan-alam-non-user-nodes {
     passages [
         synthesis-instinct-only-gak-punya-iradah-gak-punya,
     ]
-    body {
-    }
 }

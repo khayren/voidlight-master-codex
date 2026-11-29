@@ -10,6 +10,4 @@ artifact auto-routing {
 
         }
     ]
-    body {
-    }
 }

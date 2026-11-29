@@ -8,6 +8,4 @@ artifact core-philosophy {
         alignment-stack,
         lauhul-mahfuzh-map
     ]
-    body {
-    }
 }

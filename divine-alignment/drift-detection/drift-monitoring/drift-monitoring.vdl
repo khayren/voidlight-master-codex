@@ -11,6 +11,4 @@ artifact drift-monitoring {
     passages [
         synthesis-syirik-nggak-instan-tapi-drift-bertahap
     ]
-    body {
-    }
 }

@@ -11,6 +11,4 @@ artifact statement-vs-transaction {
 
         }
     ]
-    body {
-    }
 }

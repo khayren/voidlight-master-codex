@@ -12,6 +12,4 @@ artifact lossy-translation-warning {
 
         }
     ]
-    body {
-    }
 }

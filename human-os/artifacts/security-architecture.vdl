@@ -7,6 +7,4 @@ artifact security-architecture {
         internal-threats, 
         external-threats
     ]
-    body {
-    }
 }

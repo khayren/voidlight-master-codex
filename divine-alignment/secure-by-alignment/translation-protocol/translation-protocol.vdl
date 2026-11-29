@@ -9,6 +9,4 @@ artifact translation-protocol {
         the-superiority-encoding-rule,
         lossy-translation-warning
     ]
-    body {
-    }
 }

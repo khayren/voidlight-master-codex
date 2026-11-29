@@ -13,6 +13,4 @@ artifact runtime-maintenance {
             **Feedback:** Setiap output menghasilkan signal yang kembali ke Qalb — memperkuat atau melemahkan alignment.
         }
     ]
-    body {
-    }
 }

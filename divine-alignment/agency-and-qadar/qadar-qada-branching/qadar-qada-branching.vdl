@@ -8,6 +8,4 @@ artifact qadar-qada-branching {
         only-way-in,
         exact-sufficiency-protocol
     ]
-    body {
-    }
 }

@@ -10,6 +10,4 @@ artifact maintenance-protocols {
         jamaah-mesh,
         transmutasi-fuel-redirect-protocol
     ]
-    body {
-    }
 }

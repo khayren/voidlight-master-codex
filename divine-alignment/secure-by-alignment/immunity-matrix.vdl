@@ -6,6 +6,4 @@ artifact immunity-matrix {
     passages [
         synthesis-semua-corruption-vectors-di-part-iii-iv-memerlukan,
     ]
-    body {
-    }
 }

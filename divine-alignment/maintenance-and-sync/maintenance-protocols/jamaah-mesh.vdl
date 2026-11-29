@@ -11,6 +11,4 @@ artifact jamaah-mesh {
             - **Risk:** Dependency pattern. Healthy jamaah = imam sebagai *reference implementation*, bukan *proxy server* yang menggantikan personal alignment
         }
     ]
-    body {
-    }
 }

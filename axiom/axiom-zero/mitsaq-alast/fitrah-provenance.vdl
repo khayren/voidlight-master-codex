@@ -6,6 +6,4 @@ artifact fitrah-provenance {
     passages [
         synthesis-v5-0-5-mendokumentasikan-fitrah-sebagai-default-alignm
     ]
-    body {
-    }
 }

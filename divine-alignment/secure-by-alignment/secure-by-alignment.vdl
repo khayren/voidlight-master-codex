@@ -14,6 +14,4 @@ artifact secure-by-alignment {
         translation-protocol,
         applied-principles
     ]
-    body {
-    }
 }

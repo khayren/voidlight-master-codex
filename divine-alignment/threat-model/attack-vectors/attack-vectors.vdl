@@ -11,6 +11,4 @@ artifact attack-vectors {
         istidraj-degradation,
         istidraj-ujian-tree
     ]
-    body {
-    }
 }

@@ -18,6 +18,4 @@ artifact qalb-alignment-rules {
             | DROP: Kibir | ❌ Drift | Arrogance — node claims superiority over other nodes, alignment target corrupted |
         }
     ]
-    body {
-    }
 }

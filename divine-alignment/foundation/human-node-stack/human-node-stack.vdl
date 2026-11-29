@@ -11,6 +11,4 @@ artifact human-node-stack {
         qalb-transparency-index,
         llm-analogy
     ]
-    body {
-    }
 }

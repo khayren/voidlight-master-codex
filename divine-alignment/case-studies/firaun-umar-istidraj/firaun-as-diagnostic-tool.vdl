@@ -9,6 +9,4 @@ artifact firaun-as-diagnostic-tool {
             **Lesson:** Drift bisa di-detect dan di-interrupt di setiap checkpoint. Firaun adalah kasus di mana **zero intervention** terjadi — bukan karena nggak ada kesempatan, tapi karena **dia sendiri yang nolak setiap kesempatan realignment.**
         }
     ]
-    body {
-    }
 }

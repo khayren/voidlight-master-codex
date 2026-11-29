@@ -8,6 +8,4 @@ artifact case-social-media {
         why-it-fails,
         stateless-node
     ]
-    body {
-    }
 }

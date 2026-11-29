@@ -6,6 +6,4 @@ artifact scenario-ujian-naik {
     passages [
         synthesis-orang-miskin-yang-diberi-harta-response-syukur
     ]
-    body {
-    }
 }

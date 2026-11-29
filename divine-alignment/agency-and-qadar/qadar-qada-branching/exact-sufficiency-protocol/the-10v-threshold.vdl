@@ -51,6 +51,4 @@ artifact the-10v-threshold {
 
         }
     ]
-    body {
-    }
 }

@@ -7,6 +7,4 @@ artifact tier-access-during-sleep {
         synthesis-qalb-state-tier-access,
         analogy-tidur-temporary-firewall-relaxation-node-dengan
     ]
-    body {
-    }
 }

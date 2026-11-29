@@ -11,6 +11,4 @@ artifact ownerless-audit {
 
         }
     ]
-    body {
-    }
 }

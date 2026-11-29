@@ -9,6 +9,4 @@ artifact entity-types {
         manusia-user-node,
         hewan-alam-non-user-nodes
     ]
-    body {
-    }
 }

@@ -9,6 +9,4 @@ artifact alignment-agent {
         alignment-recovery-protocol,
         boot-sequence-niat
     ]
-    body {
-    }
 }

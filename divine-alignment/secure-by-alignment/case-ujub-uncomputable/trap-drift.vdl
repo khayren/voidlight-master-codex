@@ -6,6 +6,4 @@ artifact trap-drift {
     passages [
         synthesis-node-yang-paham-framework-wujud-mumkin-per
     ]
-    body {
-    }
 }
