@@ -16,6 +16,58 @@ Use the project files as the authority on supported types and existing IDs.
 Rendered Soul documents are published to the Voidlight documentation
 repository — see "Edit and verify" below.
 
+## Module separation
+
+A **module** is a top-level directory that owns its entities, its passages,
+and at least one standalone document target in `vdl.toml`. Current modules:
+`divine-alignment/`, `human-os/`, `dalil/`, `axiom/`.
+
+- **Foundational concepts are their own module.** An axiom is not a part of
+  a framework — frameworks `based_on` it. Keep axioms out of framework
+  folders even when a framework is their only consumer today
+  (`axiom/axiom-zero.vdl`, ID `soul.axiom-zero`, package `soul`).
+- **A layer/section is its own document.** Every layer of a framework gets
+  a `[[build.markdown]]` target (`soul/layers/<layer>.md`) while remaining
+  a composed part of the framework's full document. Adding a layer =
+  add the artifact folder + one build target; never edit other layers.
+- **Passages live with their artifact.** Passage entities stay under
+  `<module>/passages/…` mirroring the artifact chain
+  (`divine-alignment/passages/artifacts/<layer>/<artifact>.vdl`,
+  `axiom/passages/axiom-zero/<leaf>.vdl`). A passage follows its artifact
+  when the artifact moves.
+- **Moving a module's folder does not move its IDs.** `package` is declared
+  in-file, so folder reorganization needs no rename; run `vdl validate .`
+  after every move.
+- New framework composition: the framework root references layers bare
+  (same package or via import), `based_on` its axioms, and never reaches
+  into another module's internals beyond its declared composition points.
+
+## Writing best practices
+
+- **One entity per file, file named after the entity.** The filename is
+  part of the reading order contract for body-include composition.
+- **Title carries the sentence; the ID carries the concept.** Never encode
+  explanatory sentences into IDs (they become filenames and URLs).
+- **No manual section separators.** The compiler inserts `---` between
+  top-level sections and strips authored edge rules; never write `---` in
+  bodies, and never leave `> Rujukan vX.Y.Z: §…` pointers — section
+  references go through numbering or links.
+- **Fenced diagrams open and close inside the same block.** An unclosed
+  fence swallows the rest of the page at render time. Keep the whole
+  diagram in one prose block.
+- **Typed passages own their claims.** One claim per
+  revelation/synthesis/analogy; inline `prose { … }` only for connective
+  text; label discipline ([REVELATION]/[SYNTHESIS]/[ANALOGY]) is content
+  law.
+- **Cite dalil by stable coordinate ID** (`soul.revelation.quran.30.30`);
+  never duplicate dalil text into framework bodies — the dalil module is
+  the single source.
+- **Import discipline.** One wildcard import per parent package; bare
+  names inside `includes`/`passages`; quoted full IDs only across packages
+  without an import. Numeric dalil coordinates cannot be bare names —
+  alias them (`import soul.revelation.quran.55.33 as ar-rahman`) when a
+  field needs a local handle.
+
 ## Model the knowledge
 
 - Give each entity an ID, an owner for its content, and a reason to be reused or addressed independently. Split by concept or role. A Markdown heading can suggest a boundary. Keep supporting paragraphs, tables, and caveats together when they explain one claim.

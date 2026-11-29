@@ -12,3 +12,71 @@ root = "soul.divine-alignment"
 output = "soul/divine-alignment.md"
 number_headings = true
 cites = "short"
+
+# Module axiom: dokumen standalone (axiom bukan bagian dari framework)
+[[build.markdown]]
+root = "soul.axiom-zero"
+output = "soul/axiom/axiom-zero.md"
+number_headings = true
+cites = "short"
+
+# Per-layer documents: tiap section/layer DA = dokumen sendiri
+[[build.markdown]]
+root = "soul.alignment.foundation"
+output = "soul/layers/foundation.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.agency-and-qadar"
+output = "soul/layers/agency-and-qadar.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.threat-model"
+output = "soul/layers/threat-model.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.drift-detection"
+output = "soul/layers/drift-detection.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.case-studies"
+output = "soul/layers/case-studies.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.maintenance-and-sync"
+output = "soul/layers/maintenance-and-sync.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.sleep-and-death"
+output = "soul/layers/sleep-and-death.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.authorized-exceptions"
+output = "soul/layers/authorized-exceptions.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.secure-by-alignment"
+output = "soul/layers/secure-by-alignment.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.appendix"
+output = "soul/layers/appendix.md"
+number_headings = true
+cites = "short"
