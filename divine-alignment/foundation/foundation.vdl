@@ -4,7 +4,6 @@ import soul.alignment.foundation.*
 artifact foundation {
     title "FOUNDATION LAYER"
     includes [
-        prerequisite-axiom-0-entry-point-for-all-readers,
         core-philosophy-divine-alignment,
         cosmic-architecture-multi-tier-signal-network,
         entity-types-different-node-roles-in-alignment-network,
@@ -12,5 +11,6 @@ artifact foundation {
         operational-lifecycle-the-alignment-session
     ]
     body {
+        *(Prerequisite: Axiom 0 — Entry Point for All Readers)*
     }
 }

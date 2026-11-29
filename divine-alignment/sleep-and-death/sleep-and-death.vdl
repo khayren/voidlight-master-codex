@@ -4,5 +4,6 @@ artifact sleep-and-death {
     title "SLEEP, DEATH & AFTERLIFE"
     includes [soul.alignment.sleep-and-death.integration-of-all-layers-into-terminal-alignment-state, soul.alignment.sleep-and-death.sleep-death-alignment-finalization]
     body {
+        *(Integration of all layers into terminal alignment state)*
     }
 }

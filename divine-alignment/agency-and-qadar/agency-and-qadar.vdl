@@ -4,10 +4,10 @@ import soul.alignment.agency-and-qadar.*
 artifact agency-and-qadar {
     title "AGENCY & QADAR LAYER"
     includes [
-        prerequisite-axiom-0-foundation-layer-solid-qalb-nafs-iradah-qada-qadar,
         alignment-agent,
         qadar-qada-branching-alignment-logic
     ]
     body {
+        *(Prerequisite: Axiom 0 + Foundation Layer solid — Qalb, Nafs, Iradah, Qada/Qadar)*
     }
 }

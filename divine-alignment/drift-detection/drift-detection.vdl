@@ -4,5 +4,6 @@ artifact drift-detection {
     title "DRIFT DETECTION & EARLY WARNING LAYER"
     includes [soul.alignment.drift-detection.prerequisite-axiom-0-threat-model-layer-solid-paham-jin-bypass-signal-attribution-istidraj-mechanism, soul.alignment.drift-detection.drift-detection-system-alignment-monitoring]
     body {
+        *(Prerequisite: Axiom 0 + Threat Model Layer solid — paham Jin bypass, Signal Attribution, Istidraj mechanism)*
     }
 }
