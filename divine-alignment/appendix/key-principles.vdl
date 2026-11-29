@@ -1,7 +1,7 @@
 package soul.alignment.appendix
 
-artifact key-principles-consolidated-refactored {
-    title "KEY PRINCIPLES (Consolidated & Refactored)"
+artifact key-principles {
+    title "KEY PRINCIPLES"
     body {
 
         1. **Manusia bukan creator aksi, tapi Authorized Executor** — agent dengan Iradah yang mengeksekusi Divine Command dengan alignment sebagai north star.

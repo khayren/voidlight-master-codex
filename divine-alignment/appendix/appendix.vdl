@@ -4,12 +4,12 @@ import soul.alignment.appendix.*
 artifact appendix {
     title "APPENDIX"
     includes [
-        key-principles-consolidated-refactored,
-        core-quotes-updated,
+        key-principles,
+        core-quotes,
         dalil-references,
         validation-tag-legend,
-        glossary-axiom-0-terms,
-        change-log-v3-1-v5-0-7
+        glossary,
+        change-log
     ]
     body {
     }
