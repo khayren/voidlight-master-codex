@@ -2,7 +2,7 @@ package soul.alignment
 
 artifact case-studies {
     title "CASE STUDIES & INTEGRATION LAYER"
-    includes [soul.alignment.case-studies.prerequisite-axiom-0-all-previous-layers-solid-ini-adalah-integration-test, soul.alignment.case-studies.firaun-umar-istidraj]
+    includes [soul.alignment.case-studies.firaun-umar-istidraj]
     body {
         *(Prerequisite: Axiom 0 + all previous layers solid — ini adalah integration test)*
     }

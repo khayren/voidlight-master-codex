@@ -50,6 +50,10 @@ and at least one standalone document target in `vdl.toml`. Current modules:
   part of the reading order contract for body-include composition.
 - **Title carries the sentence; the ID carries the concept.** Never encode
   explanatory sentences into IDs (they become filenames and URLs).
+- **No header-only artifacts.** Reading gates, section intros, and
+  transitions ("Prerequisite: …", "(Advanced — …)") live as intro prose in
+  the parent's `body` — never as a separate artifact whose only content is
+  its title. A heading with an empty body is a structural smell.
 - **No manual section separators.** The compiler inserts `---` between
   top-level sections and strips authored edge rules; never write `---` in
   bodies, and never leave `> Rujukan vX.Y.Z: §…` pointers — section
