@@ -4,15 +4,15 @@ import soul.alignment.secure-by-alignment.*
 artifact secure-by-alignment {
     title "SECURE BY ALIGNMENT — SINGLE-TARGET ARCHITECTURE"
     includes [
-        kernel-level-immunity-why-deep-divine-alignment-is-intrinsically-unexploitable,
-        introduction-from-defense-in-depth-to-secure-by-alignment,
-        the-alignment-immunity-matrix,
+        kernel-immunity,
+        introduction,
+        immunity-matrix,
         case-reward-daawah,
         case-social-media,
         case-ujub-uncomputable,
         cross-node-observation,
         translation-protocol,
-        applied-principles-secure-by-alignment
+        applied-principles
     ]
     body {
     }

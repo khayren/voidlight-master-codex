@@ -6,7 +6,7 @@ artifact firaun-umar-istidraj {
     includes [
         profil-node,
         drift-timeline,
-        why-firaun-s-tobat-wasn-t-accepted,
+        firaun-tobat-rejected,
         firaun-as-diagnostic-tool,
         contrast-umar-bin-khattab,
         istidraj-test-vs-degradation

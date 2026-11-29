@@ -6,7 +6,7 @@ artifact drift-monitoring {
     includes [
         early-warning-signals,
         drift-cascade-pattern,
-        counter-drift-protocols-alignment-maintenance
+        counter-drift-protocols
     ]
     passages [
         synthesis-syirik-nggak-instan-tapi-drift-bertahap

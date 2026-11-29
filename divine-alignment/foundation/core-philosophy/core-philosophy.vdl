@@ -4,9 +4,9 @@ import soul.alignment.foundation.core-philosophy.*
 artifact core-philosophy {
     title "CORE PHILOSOPHY: DIVINE ALIGNMENT"
     includes [
-        the-central-problem-is-ontological-read-through-axiom-0,
-        the-alignment-stack,
-        lauhul-mahfuzh-as-alignment-map
+        ontological-problem,
+        alignment-stack,
+        lauhul-mahfuzh-map
     ]
     body {
     }

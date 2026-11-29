@@ -5,9 +5,9 @@ artifact alignment-session {
     title "OPERATIONAL LIFECYCLE: THE ALIGNMENT SESSION"
     includes [
         provisioning-rahim-token-injection,
-        runtime-life-alignment-maintenance,
-        resource-management-time-bound-alignment-window,
-        termination-maut-final-state-commit
+        runtime-maintenance,
+        time-bound-window,
+        maut-final-commit
     ]
     body {
     }

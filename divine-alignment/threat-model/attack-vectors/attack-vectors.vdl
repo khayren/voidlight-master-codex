@@ -4,12 +4,12 @@ import soul.alignment.threat-model.attack-vectors.*
 artifact attack-vectors {
     title "THREAT MODEL: ALIGNMENT ATTACK VECTORS"
     includes [
-        jin-bypass-direct-signal-injection,
+        jin-bypass-injection,
         signal-attribution-protocol,
-        jin-exploit-sihir-collaborative-attack-model,
-        malaikat-as-network-security-alignment-logging,
-        istidraj-self-selected-degradation-path,
-        istidraj-vs-ujian-alignment-decision-tree
+        jin-sihir-attack,
+        malaikat-logging,
+        istidraj-degradation,
+        istidraj-ujian-tree
     ]
     body {
     }

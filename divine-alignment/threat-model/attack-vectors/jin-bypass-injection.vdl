@@ -1,0 +1,19 @@
+package soul.alignment.threat-model.attack-vectors
+import soul.alignment.threat-model.attack-vectors.jin-bypass-injection.*
+
+artifact jin-bypass-injection {
+    title "Jin Bypass — Direct Signal Injection"
+    cites [soul.revelation.quran.114.5]
+    passages [
+        revelation-jin-gak-bisa-coexist-di-dunya-beda,
+        prose {
+            - **Mechanism:** Direct emotional injection — signal yang masuk bypassing alignment engine
+            - **Effect:** Emosi meledak instant, waswas tiba-tiba, godaan yang "datang dari dalam" padahal external
+            - **Contoh:** Marah tanpa sebab logis, takut mendadak, nafsu yang muncul tiba-tiba
+        },
+        revelation-qs-an-nas-114-5,
+        synthesis-jin-bypass-bukan-kejahatan-dalam-moralistic-sense
+    ]
+    body {
+    }
+}

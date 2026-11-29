@@ -1,7 +1,7 @@
 package soul.alignment.secure-by-alignment.case-social-media
-import soul.alignment.secure-by-alignment.case-social-media.why-it-fails-on-aligned-kernel.*
+import soul.alignment.secure-by-alignment.case-social-media.why-it-fails.*
 
-artifact why-it-fails-on-aligned-kernel {
+artifact why-it-fails {
     title "Why It Fails on Aligned Kernel"
     passages [
         synthesis-pada-wujud-mumkin-per-0-1-dengan-single-target,

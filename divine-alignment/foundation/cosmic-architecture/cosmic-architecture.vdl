@@ -4,7 +4,7 @@ import soul.alignment.foundation.cosmic-architecture.*
 artifact cosmic-architecture {
     title "COSMIC ARCHITECTURE — MULTI-TIER SIGNAL NETWORK"
     cites [soul.revelation.quran.21.33]
-    includes [soul.alignment.foundation.cosmic-architecture.layer-stack, soul.alignment.foundation.cosmic-architecture.parallel-tiers-same-source-different-filter-configs]
+    includes [soul.alignment.foundation.cosmic-architecture.layer-stack, soul.alignment.foundation.cosmic-architecture.parallel-tiers]
     passages [
         synthesis-tiga-alam-bukan-tiga-lantai-gedung-tapi,
         prose {

@@ -4,9 +4,9 @@ import soul.alignment.secure-by-alignment.case-social-media.*
 artifact case-social-media {
     title "CASE STUDY: SOCIAL MEDIA AS NON-EXISTENT INFRASTRUCTURE"
     includes [
-        the-infrastructure-layer-drift,
-        why-it-fails-on-aligned-kernel,
-        the-stateless-aligned-node
+        infrastructure-drift,
+        why-it-fails,
+        stateless-node
     ]
     body {
     }

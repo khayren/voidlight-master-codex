@@ -5,14 +5,14 @@ axiom axiom-zero {
     title "Axiom 0 — WUJUD WAJIB VS WUJUD MUMKIN — THE EXISTENCE BOUNDARY"
     includes [
         dua-kelas-wujud,
-        wujud-mumkin-disustain-bukan-dilaunch,
-        amr-sebagai-input-class-bukan-substance-transfer,
+        wujud-mumkin,
+        amr-input-class,
         implikasi-awal,
-        af-al-vs-dzat-kunci-baca-istilah-manifestasi,
-        kasb-manusia-mengakses-kun-bukan-memiliki-kun,
-        niyyah-sebagai-titik-kasb-bukan-action,
-        mitsaq-alast-provisioning-handshake-record,
-        ringkasan-cara-membaca-part-i-ix-melalui-axiom-ini
+        afal-vs-dzat,
+        kasb-akses-kun,
+        niyyah-titik-kasb,
+        mitsaq-alast,
+        ringkasan-pembacaan
     ]
     body {
 

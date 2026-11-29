@@ -4,8 +4,8 @@ import soul.alignment.agency-and-qadar.qadar-qada-branching.*
 artifact qadar-qada-branching {
     title "QADAR & QADA — BRANCHING ALIGNMENT LOGIC"
     includes [
-        node-config-mu-allaq-ports-and-realized-path,
-        the-only-way-in-is-in,
+        muallaq-ports,
+        only-way-in,
         exact-sufficiency-protocol
     ]
     body {

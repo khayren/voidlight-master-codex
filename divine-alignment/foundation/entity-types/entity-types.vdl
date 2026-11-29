@@ -4,9 +4,9 @@ import soul.alignment.foundation.entity-types.*
 artifact entity-types {
     title "ENTITY TYPES — DIFFERENT NODE ROLES IN ALIGNMENT NETWORK"
     includes [
-        malaikat-immutable-background-service,
-        jin-parallel-user-node-different-vessel,
-        manusia-primary-user-node-alignment-training-mode,
+        malaikat-background-service,
+        jin-user-node,
+        manusia-user-node,
         hewan-alam-non-user-nodes
     ]
     body {

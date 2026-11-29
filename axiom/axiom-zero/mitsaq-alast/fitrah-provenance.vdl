@@ -1,0 +1,11 @@
+package soul.axiom-zero.mitsaq-alast
+import soul.axiom-zero.mitsaq-alast.fitrah-provenance.*
+
+artifact fitrah-provenance {
+    title "Fitrah Dapat Provenance-nya"
+    passages [
+        synthesis-v5-0-5-mendokumentasikan-fitrah-sebagai-default-alignm
+    ]
+    body {
+    }
+}

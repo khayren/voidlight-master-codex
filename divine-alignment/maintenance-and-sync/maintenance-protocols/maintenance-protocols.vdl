@@ -4,10 +4,10 @@ import soul.alignment.maintenance-and-sync.maintenance-protocols.*
 artifact maintenance-protocols {
     title "ALIGNMENT MAINTENANCE PROTOCOLS"
     includes [
-        sholat-daily-alignment-sync,
-        puasa-full-system-realignment-scan,
-        tazkiyah-deep-alignment-remediation,
-        jamaah-alignment-mesh-network,
+        sholat-daily-sync,
+        puasa-realignment-scan,
+        tazkiyah-remediation,
+        jamaah-mesh,
         transmutasi-fuel-redirect-protocol
     ]
     body {

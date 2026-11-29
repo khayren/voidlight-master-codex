@@ -1,0 +1,11 @@
+package soul.alignment.secure-by-alignment.case-reward-daawah
+import soul.alignment.secure-by-alignment.case-reward-daawah.phenomenon-drift.*
+
+artifact phenomenon-drift {
+    title "The Phenomenon (Layer Drift)"
+    passages [
+        synthesis-da-i-yang-frame-sunnah-via-reward-rezeki
+    ]
+    body {
+    }
+}
