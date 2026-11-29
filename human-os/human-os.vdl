@@ -6,17 +6,17 @@ framework human-os {
     title "Voidlight Human OS"
     version "1.0.1"
     grounded_in [ar-rahman]
-    body {
-        include preface
-        include overview
-        include immutable-core
-        include kernel
-        include user-space
-        include security-architecture
-        include seven-laws
-        include daily-protocols
-        include one-percent-and-ninety-nine-percent
-        include boot-sequence
-        include final-insight
-    }
+    includes [
+        preface,
+        overview,
+        immutable-core,
+        kernel,
+        user-space,
+        security-architecture,
+        seven-laws,
+        daily-protocols,
+        one-percent-and-ninety-nine-percent,
+        boot-sequence,
+        final-insight
+    ]
 }
