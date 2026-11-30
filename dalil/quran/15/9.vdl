@@ -1,0 +1,35 @@
+package soul.revelation.quran.15
+
+revelation 9 {
+    source "Al-Qur’an"
+    surah "Al-Hijr"
+    locator "15:9"
+    title "QS. Al-Hijr [15]:9"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَـٰفِظُونَ"
+    transliteration "Innā naḥnu nazzalnadz-dzikra wa innā lahū la-ḥāfiẓūn."
+    translation "Sesungguhnya Kamilah yang menurunkan Alquran, dan pasti Kami (pula) yang memeliharanya."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Sesungguhnya Kami yang menurunkan Al-Qur'an kepada Nabi Muhammad ﷺ, dan Kami pula yang menjamin pemeliharaannya dari penambahan, pengurangan, atau hilangnya sesuatu darinya.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 9: dokumentasi write-protected).]
+    }
+}
+
+audit_note sanad-9-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

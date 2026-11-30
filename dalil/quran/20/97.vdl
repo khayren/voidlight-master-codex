@@ -1,0 +1,35 @@
+package soul.revelation.quran.20
+
+revelation 97 {
+    source "Al-Qur’an"
+    surah "Ta-Ha"
+    locator "20:97"
+    title "QS. Ta-Ha [20]:97"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "قَالَ فَٱذْهَبْ فَإِنَّ لَكَ فِى ٱلْحَيَوٰةِ أَن تَقُولَ لَا مِسَاسَ ۖ وَإِنَّ لَكَ مَوْعِدًا لَّن تُخْلَفَهُۥ ۖ وَٱنظُرْ إِلَىٰٓ إِلَـٰهِكَ ٱلَّذِى ظَلْتَ عَلَيْهِ عَاكِفًا ۖ لَّنُحَرِّقَنَّهُۥ ثُمَّ لَنَنسِفَنَّهُۥ فِى ٱلْيَمِّ نَسْفًا"
+    transliteration "Qāla fa-żhab fa inna laka fil-ḥayāti an taqūla lā misās, wa inna laka mau'idal lai tukhlafahū, wanẓur ilā ilāhikal-lażī zalta 'alaihi 'ākifā, lanuḥarriqannahū żumma lanansifanahū fil-yammi nasfā."
+    translation "Dia (Musa) berkata, \"Pergilah kau! Maka sesungguhnya di dalam kehidupan (di dunia) engkau (hanya dapat) mengatakan, ‘Janganlah menyentuh (aku)’!  Dan engkau pasti mendapat (hukuman) yang telah dijanjikan (di akhirat) yang tidak mungkin engkau hindari, dan lihatlah tuhanmu itu yang engkau tetap menyembahnya. Kami pasti akan membakarnya, kemudian sungguh kami akan menghamburkannya (abunya) ke dalam laut (berserakan)."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Musa memutuskan hukuman atas Samiri: dalam kehidupan dunia ia hidup terasing, berkata kepada setiap orang 'tidak boleh bersentuhan denganmu dan denganku'; dan ada janji azab yang pasti ditimpa Allah. Ia diperintahkan melihat tuhan yang ia sembah: niscaya Kami bakar lalu haluskan dan serakkan ke laut agar ditiup angin dan tidak tersisa jejaknya.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (kasus Samiri: putusan pengasingan total).]
+    }
+}
+
+audit_note sanad-97-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

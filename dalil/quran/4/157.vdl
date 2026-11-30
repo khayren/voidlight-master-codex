@@ -1,0 +1,35 @@
+package soul.revelation.quran.4
+
+revelation 157 {
+    source "Al-Qur’an"
+    surah "An-Nisa'"
+    locator "4:157"
+    title "QS. An-Nisa' [4]:157"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَـٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا"
+    transliteration "Wa qawlihim innā qatalnal-Masīḥa 'Īsabna Maryama rasūlallāhi, wa mā qatalūhu wa mā ṣalabūhu wa lākin syubbiha lahum, wa innal-ladzīnakhtalafū fīhi lafī syakkin minhu, mā lahum bihi min 'ilmin illattibā'aẓ-ẓann, wa mā qatalūhu yaqīnā."
+    translation "dan (Kami hukum juga) karena ucapan mereka, \"Sesungguhnya kami telah membunuh Al-Masih, Isa putra Maryam, Rasul Allah, padahal mereka tidak membunuhnya dan tidak (pula) menyalibnya, tetapi (yang mereka bunuh adalah) orang yang diserupakan dengan Isa. Sesungguhnya mereka yang berselisih pendapat tentang (pembunuhan) Isa, selalu dalam keragu-raguan tentang siapa yang dibunuh. Mereka benar-benar tidak tahu (siapa sebenarnya yang dibunuh), melainkan mengikuti persangkaan belaka, jadi mereka tidak yakin telah membunuhnya,"
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Karena ucapan mereka — atas dasar ejekan — bahwa mereka telah membunuh Al-Masih Isa putra Maryam rasul Allah, maka (ditetapkan azab bagi mereka). Padahal mereka tidak membunuhnya dan tidak menyalibnya; yang disalib adalah seorang laki-laki yang diserupakan (dengan Isa) menurut dugaan mereka. Yang mengklaim pembunuhannya (Yahudi) dan yang mengimaninya tanpa kematian itu (sebagian Nasrani) sama-sama terjerat dalam syak dan kebingungan: tidak ada ilmu bagi mereka selain mengikuti dugaan, dan mereka tidak meyakini pembunuhan itu.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 8: penolakan klaim penyaliban).]
+    }
+}
+
+audit_note sanad-157-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

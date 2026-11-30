@@ -1,0 +1,35 @@
+package soul.revelation.quran.38
+
+revelation 30-40 {
+    source "Al-Qur’an"
+    surah "Shad"
+    locator "38:30-40"
+    title "QS. Shad [38]:30-40"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَوَهَبْنَا لِدَاوُۥدَ سُلَيْمَـٰنَ ۚ نِعْمَ ٱلْعَبْدُ ۖ إِنَّهُۥٓ أَوَّابٌ، إِذْ عُرِضَ عَلَيْهِ بِٱلْعَشِىِّ ٱلصَّـٰفِنَـٰتُ ٱلْجِيَادُ، فَقَالَ إِنِّىٓ أَحْبَبْتُ حُبَّ ٱلْخَيْرِ عَن ذِكْرِ رَبِّى حَتَّىٰ تَوَارَتْ بِٱلْحِجَابِ، رُدُّوهَا عَلَىَّ ۖ فَطَفِقَ مَسْحًۢا بِٱلسُّوقِ وَٱلْأَعْنَاقِ، وَلَقَدْ فَتَنَّا سُلَيْمَـٰنَ وَأَلْقَيْنَا عَلَىٰ كُرْسِيِّهِۦ جَسَدًا ثُمَّ أَنَابَ، قَالَ رَبِّ ٱغْفِرْ لِى وَهَبْ لِى مُلْكًا لَّا يَنۢبَغِى لِأَحَدٍ مِّنۢ بَعْدِىٓ ۖ إِنَّكَ أَنتَ ٱلْوَهَّابُ، فَسَخَّرْنَا لَهُ ٱلرِّيحَ تَجْرِى بِأَمْرِهِۦ رُخَآءً حَيْثُ أَصَابَ، وَٱلشَّيَـٰطِينَ كُلَّ بَنَّآءٍ وَغَوَّاصٍ، وَءَاخَرِينَ مُقَرَّنِينَ فِى ٱلْأَصْفَادِ، هَـٰذَا عَطَآؤُنَا فَٱمْنُنْ أَوْ أَمْسِكْ بِغَيْرِ حِسَابٍ، وَإِنَّ لَهُۥ عِندَنَا لَزُلْفَىٰ وَحُسْنَ مَـَٔابٍ"
+    transliteration "Wa wahabnā li-Dāwūda Sulaimān, ni'mal-'abd, innahū awwāb. Iż 'uriḍa 'alaihil-'asyiyyiṣ-ṣāfinātul-jiyād. Fa qāla innī aḥbabtu ḥubbal-khairi 'an żikri rabbī ḥattā tāwarat bil-ḥijāb. Ruddūhā 'alaia fa ṭafiqa masḥan bis-sūqi wal-a'nāq. Wa laqad fatannā Sulaimāna wa alqainā 'alā kursiyyihī jasadand żumma anāb. Qāla rabbigfir lī wa hab lī mulkan lā yanbagī li-aḥadin min ba'dī, innaka antal-Wahhāb. Fa sakhkhirnā lahur-rīḥa tajrī bi-amrihī rukhā'an haitsu aṣāb. Wasy-syayāṭīna kulla bannā'in wa gawwāṣ. Wa ākharīna muqarranīnal-aṣfād. Hāżā 'atā'unā fa-mnun au amsik bi-gairi ḥisāb. Wa inna lahū 'indanā la-zulfā wa ḥusna ma'āb."
+    translation "Dan kepada Dawud Kami karuniakan (anak bernama) Sulaiman; dia adalah sebaik-baik hamba. Sungguh, dia sangat taat (kepada Allah). (Ingatlah) ketika suatu sore dipertunjukkan kepadanya (kuda-kuda) yang jinak, (tetapi) sangat cepat larinya, maka dia berkata, \"Sesungguhnya aku menyukai segala yang baik (kuda), yang membuat aku ingat akan (kebesaran) Tuhanku, sampai matahari terbenam.\" \"Bawalah semua kuda itu kembali kepadaku.\" Lalu dia mengusap-usap kaki dan leher kuda itu. Dan sungguh, Kami telah menguji Sulaiman dan Kami jadikan (dia) tergeletak di atas kursinya sebagai tubuh (yang lemah karena sakit), kemudian dia bertobat. Dia berkata, \"Ya Tuhanku, ampunilah aku dan anugerahkanlah kepadaku kerajaan yang tidak dimiliki oleh siapa pun setelahku. Sungguh, Engkaulah Yang Maha Pemberi.\" Kemudian Kami tundukkan kepadanya angin yang berhembus dengan baik menurut perintahnya ke mana saja yang dikehendakinya, dan (Kami tundukkan pula kepadanya) setan-setan, semuanya ahli bangunan dan penyelam, dan (setan) lain yang terikat dalam belenggu. Inilah anugerah Kami; maka berikanlah (kepada orang lain) atau tahanlah (untuk dirimu sendiri) tanpa perhitungan. Dan sungguh, dia mempunyai kedudukan yang dekat pada sisi Kami dan tempat kembali yang baik."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 30-40):** Pada ayat 30, Allah menganugerahkan Sulaiman kepada Daud; dia sebaik-baik hamba dan banyak kembali (bertobat) kepada Allah. Pada ayat 31, sore hari diperlihatkan kepadanya kuda-kuda murni yang cepat lari dan jinak. Pada ayat 32, ia menyatakan mencintai kebaikan (kuda-kuda itu) di atas mengingat Tuhannya hingga matahari terbenam. Pada ayat 33, ia memerintahkan kuda-kuda itu dibawa kembali, lalu membelai kaki dan lehernya. Pada ayat 34, Sulaiman diuji dan diletakkan tubuh (yang lemah karena sakit) di atas kursinya; kemudian ia kembali kepada Allah dan bertaubat. Pada ayat 35, ia berdoa: ampunilah aku dan berikan kerajaan yang tidak pantas dimiliki siapa pun setelahku; Engkau Yang Maha Pemberi. Pada ayat 36, angin ditundukkan baginya: berhembus lembut mengikuti perintahnya ke mana yang ia kehendaki. Pada ayat 37, syaitan-syaitan ditundukkan juga: semuanya ahli bangunan dan penyelam. Pada ayat 38, dan yang lain terikat dalam belenggu. Pada ayat 39, ditegaskan: inilah anugerah Kami — berikan atau tahan tanpa hisab. Pada ayat 40, bagi Sulaiman ada kedudukan dekat di sisi Allah dan tempat kembali yang baik.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 6: kekuasaan Daud dan Sulaiman).]
+    }
+}
+
+audit_note sanad-30-40-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

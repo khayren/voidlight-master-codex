@@ -1,0 +1,35 @@
+package soul.revelation.quran.4
+
+revelation 171 {
+    source "Al-Qur’an"
+    surah "An-Nisa'"
+    locator "4:171"
+    title "QS. An-Nisa' [4]:171"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَـٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَـٰهٌ وَٰحِدٌ ۖ سُبْحَـٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌ ۘ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًا"
+    transliteration "Yā ahlal-kitābi lā taglū fī dīnikum wa lā taqūlū 'alallāhi illal-ḥaqq, innamal-Masīḥu 'Īsabna Maryama rasūlullāhi wa kalimatuhū alqāhā ilā Maryama wa rūḥun minhū, fa āminū billāhi wa rusulihī wa lā taqūlū tsalātsah, intahū khairan lakum, innamallāhu ilāhuwāḥid, subḥānahū ai yakūna lahū walad, lahū mā fis-samāwāti wa mā fil-arḍ, wa kafā billāhi wakīlā."
+    translation "Wahai Ahli Kitab! Janganlah kamu melampaui batas dalam agamamu, dan janganlah kamu mengatakan terhadap Allah kecuali yang benar. Sungguh, Al-Masih Isa putra Maryam itu, adalah utusan Allah dan (yang diciptakan dengan) kalimat-Nya yang disampaikan-Nya kepada Maryam, dan (dengan tiupan) roh dari-Nya. Maka berimanlah kepada Allah dan Rasul-rasul-Nya dan janganlah kamu mengatakan, \"(Tuhan itu) tiga,\" berhentilah (dari ucapan itu). (Itu) lebih baik bagimu. Sesungguhnya Allah Tuhan Yang Maha Esa, Mahasuci Dia dari (anggapan) mempunyai anak. Milik-Nyalah apa yang ada di langit dan apa yang ada di bumi. Dan cukuplah Allah sebagai pelindung."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Ahli Kitab dilarang melampaui batas akidah yang benar dan dilarang berkata atas Allah kecuali kebenaran. Al-Masih Isa putra Maryam hanyalah rasul Allah, yang diciptakan dengan kalimat (kun) yang disampaikan Jibril kepada Maryam, dan tiupan roh dari Allah. Maka berimanlah kepada Allah dan rasul-rasul-Nya; jangan mengatakan 'tiga' — berhentilah, itu lebih baik bagi kalian: Allah itu Tuhan Yang Maha Esa, Mahasuci dari memiliki anak; milik-Nya apa yang di langit dan di bumi, dan cukuplah Allah sebagai pelindung.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 8: penegasan Tauhid dan larangan melampaui batas).]
+    }
+}
+
+audit_note sanad-171-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

@@ -1,0 +1,35 @@
+package soul.revelation.quran.53
+
+revelation 49 {
+    source "Al-Qur’an"
+    surah "An-Najm"
+    locator "53:49"
+    title "QS. An-Najm [53]:49"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَأَنَّهُۥ هُوَ رَبُّ ٱلشِّعْرَىٰ"
+    transliteration "Wa annahū huwa Rabbusy-Syi'rā."
+    translation "dan sesungguhnya Dialah Tuhan (yang memiliki) bintang Syi'rā,"
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Dialah Tuhan (yang memiliki) bintang Syi'ra (Sirius), bintang yang terang; sebagian penduduk jahiliyah menyembahnya selain Allah.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Celestial Proxy: penegasan atas pemujaan bintang).]
+    }
+}
+
+audit_note sanad-49-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

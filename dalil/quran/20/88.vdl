@@ -1,0 +1,35 @@
+package soul.revelation.quran.20
+
+revelation 88 {
+    source "Al-Qur’an"
+    surah "Ta-Ha"
+    locator "20:88"
+    title "QS. Ta-Ha [20]:88"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "فَأَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَّهُۥ خُوَارٌ فَقَالُوا۟ هَـٰذَآ إِلَـٰهُكُمْ وَإِلَـٰهُ مُوسَىٰ فَنَسِىَ"
+    transliteration "Fa akhraja lahum 'ijlan jasadan lahū khuwār, fa qālū hāżā ilāhukum wa ilāhu Mūsā fa nasiyā."
+    translation "kemudian (dari lubang api itu) dia (Samiri) mengeluarkan (patung) anak sapi yang bertubuh dan bersuara untuk mereka, maka mereka berkata, \"Inilah Tuhanmu dan Tuhannya Musa, tetapi dia (Musa) telah lupa.\""
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Samiri membuatkan dari emas Bani Israil anak sapi bertubuh yang bersuara (mengembik); orang-orang yang tertipu mengumumkan: inilah tuhan kalian dan tuhan Musa, ia (Musa) lupa dan lengah darinya.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (kasus Samiri: injeksi efek ghaib ke objek materi).]
+    }
+}
+
+audit_note sanad-88-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

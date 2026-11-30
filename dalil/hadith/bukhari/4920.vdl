@@ -1,0 +1,39 @@
+package soul.revelation.hadith.bukhari
+
+revelation 4920 {
+    source "HR. Bukhari"
+    locator "no. 4920 (Kitab Tafsir al-Qur'an — Tafsir Surah Nuh)"
+    numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
+    narrator "Ibnu Abbas"
+    book_section "Kitab Tafsir al-Qur'an"
+    grade_status "Shahih"
+    grade_by "Imam Bukhari (dicantumkan dalam Shahih-nya)"
+    sanad_status "menunggu audit"
+    original_text "أَوْحَى الشَّيْطَانُ إِلَى قَوْمِهِمْ أَنِ انْصِبُوا إِلَى مَجَالِسِهِمُ الَّتِي كَانُوا يَجْلِسُونَ أَنْصَابًا، وَسَمُّوهَا بِأَسْمَائِهِمْ فَفَعَلُوا فَلَمْ تُعْبَدْ حَتَّى إِذَا هَلَكَ أُولَئِكَ وَتَنَسَّخَ الْعِلْمُ عُبِدَتْ‏.‏"
+    transliteration "Awḥaisy-Syaiṭānu ilā qaumihim aninṣibū ilā majālisihimul-latī kānū yajlisūna anṣābā, wa sammūhā bi-asmā'ihim, fa fa'alū, fa lam tu'bad ḥattā iżā halaka ulā'ika wa tanassakhal-'ilmu 'ubidat."
+    translation "Setan membisikkan kepada kaum mereka: \"Dirikanlah pahat-pahat (patung) di tempat pertemuan mereka tempat mereka dahulu duduk, dan namailah dengan nama-nama mereka.\" Mereka pun melakukannya, namun (patung-patung) itu belum disembah hingga orang-orang itu wafat dan ilmu (asal-usulnya) hilang, barulah (patung-patung) itu disembah."
+    body {
+        > **Isi hadits (ringkas):** Nama-nama berhala kaum Nuh (Wadd, Suwa', Yaghuts, Ya'uq, Nasr) semula milik orang-orang saleh; sesudah mereka wafat, setan membisikkan kaumnya membangkitkan nama itu dalam bentuk patung di tempat pertemuan; patung itu baru disembah setelah generasi pembawanya hilang dan ilmu asal-usulnya lenyap. Dalam riwayat penuh, English block menambahkan penyebaran berhala itu ke suku-suku Arab: Wadd di Kalb di Dumat al-Jandal, Suwa' di Hudzail, Yaghuts di Murad lalu Bani Ghutaif di al-Jurf dekat Saba', Ya'uq di Hamdan, dan Nasr di Himyar.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (semantic inversion: dari penghormatan ke pemujaan).]
+    }
+}
+
+audit_note sanad-4920-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Matn Arab verbatim dari ARABIC_BLOCK_1 hasil
+        dalil-fetch.py (sunnah.com/bukhari:4920, batch migrasi
+        soul-vault-migration, 2026-11-30); nomor mengikuti referensi sunnah.com,
+        edisi cetak Fuad Abdul Baqi belum dicek langsung. Anomali diketahui:
+        blok Arab ekstraksi sunnah.com hanya memuat bagian akhir matn, sementara
+        blok Inggris memuat riwayat lebih lengkap (pola sama dengan 595 dan
+        2714a pada batch lama); field original_text disiplin mengikuti blok
+        Arab saja, konteks lengkap dicatat di body ringkas. Field translation
+        adalah penerjemahan Indonesia dari English block fetch (bukan
+        verbatim sumber); transliteration hasil scribe, bukan sumber API.
+        Fidelity check programatik memastikan original_text identik dengan
+        hasil fetch. Auditor: pending sanad-auditor, belum diberi verdict.
+    }
+}

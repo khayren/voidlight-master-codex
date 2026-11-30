@@ -1,0 +1,35 @@
+package soul.revelation.quran.9
+
+revelation 30 {
+    source "Al-Qur’an"
+    surah "At-Tawbah"
+    locator "9:30"
+    title "QS. At-Tawbah [9]:30"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَقَالَتِ ٱلْيَهُودُ عُزَيْرٌ ٱبْنُ ٱللَّهِ وَقَالَتِ ٱلنَّصَـٰرَى ٱلْمَسِيحُ ٱبْنُ ٱللَّهِ ۖ ذَٰلِكَ قَوْلُهُم بِأَفْوَٰهِهِمْ ۖ يُضَـٰهِـُٔونَ قَوْلَ ٱلَّذِينَ كَفَرُوا۟ مِن قَبْلُ ۚ قَـٰتَلَهُمُ ٱللَّهُ ۚ أَنَّىٰ يُؤْفَكُونَ"
+    transliteration "Wa qālatil-yahūdu 'Uzairunibnullāhi wa qālatin-naṣāral-Masīhubnullāh, żālika qauluhum bi-afwāhihim, yuḍāhi'ūna qaulal-ladzīna kafarū min qablu, qātalahumullāhu annā yu'fakūn."
+    translation "Dan orang-orang Yahudi berkata, \"Uzair putera Allah,\" dan orang-orang Nasrani berkata, \"Al-masih putra Allah.\" Itulah ucapan yang keluar dari mulut mereka. Mereka meniru ucapan orang-orang kafir yang terdahulu. Allah melaknat mereka; bagaimana mereka sampai berpaling?"
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Yahudi berbuat syirik ketika menuduh Uzair anak Allah; Nasrani berbuat syirik ketika mengklaim Al-Masih anak Allah. Ucapan itu mereka adu-dapati dari diri sendiri, menyerupai ucapan kaum kafir sebelum mereka. Allah membinasakan mereka; bagaimana mereka bisa berpaling (dari kebenaran)?
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 7: pembalikan status Uzair dan Al-Masih).]
+    }
+}
+
+audit_note sanad-30-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}
