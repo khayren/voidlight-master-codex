@@ -1,0 +1,17 @@
+package soul.alignment
+import soul.alignment.secure-by-alignment.*
+
+artifact secure-by-alignment {
+    title "SECURE BY ALIGNMENT — SINGLE-TARGET ARCHITECTURE"
+    includes [
+        kernel-immunity,
+        introduction,
+        immunity-matrix,
+        case-reward-daawah,
+        case-social-media,
+        case-ujub-uncomputable,
+        cross-node-observation,
+        translation-protocol,
+        applied-principles
+    ]
+}

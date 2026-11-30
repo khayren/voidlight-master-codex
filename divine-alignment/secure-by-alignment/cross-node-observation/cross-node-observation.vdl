@@ -1,0 +1,12 @@
+package soul.alignment.secure-by-alignment
+import soul.alignment.secure-by-alignment.cross-node-observation.*
+
+artifact cross-node-observation {
+    title "CROSS-NODE OBSERVATION: LAYER MISMATCH AS FREQUENCY DETECTION"
+    includes [
+        the-phenomenon,
+        technical-specification,
+        false-positive-handling,
+        protocol-rule
+    ]
+}

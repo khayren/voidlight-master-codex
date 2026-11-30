@@ -1,0 +1,14 @@
+package soul.alignment.foundation
+import soul.alignment.foundation.human-node-stack.*
+
+artifact human-node-stack {
+    title "HUMAN NODE ARCHITECTURE — ALIGNMENT STACK"
+    includes [
+        component-mapping,
+        alignment-pipeline,
+        nafs-noise-source,
+        qalb-alignment-rules,
+        qalb-transparency-index,
+        llm-analogy
+    ]
+}

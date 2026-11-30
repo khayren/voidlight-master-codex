@@ -1,0 +1,12 @@
+package soul.alignment.secure-by-alignment
+import soul.alignment.secure-by-alignment.translation-protocol.*
+
+artifact translation-protocol {
+    title "TRANSLATION PROTOCOL: COMMUNICATING ACROSS LAYER GAPS"
+    includes [
+        the-problem,
+        the-protocol-stack,
+        the-superiority-encoding-rule,
+        lossy-translation-warning
+    ]
+}

@@ -1,0 +1,24 @@
+package soul.alignment.foundation.human-node-stack
+import soul.alignment.foundation.human-node-stack.qalb-transparency-index.*
+
+artifact qalb-transparency-index {
+    title "Qalb Transparency Index: The Alignment Meter"
+    cites [soul.revelation.quran.2.7]
+    passages [
+        synthesis-qalb-adalah-dimensi-terpisah-dari-nafs-seseorang,
+        prose {
+            Dalam framework alignment, Qalb Transparency Index adalah *primary metric* untuk mengukur seberapa aligned sebuah node.
+
+            | Qalb State | Deskripsi Alignment | Signal Reception |
+            |---|---|---|
+            | **Salim** (Fully Aligned) | Transparan, bersih. Cermin hati merefleksikan Divine Signal dengan minimal distorsi. | Full spectrum. Bisa nerima signal yang kontra ego, kontra keyakinan lama, bahkan kontra kepentingan pribadi. Node ini *always aligned* meski branch-nya painful. |
+            | **Mariidh** (Partially Aligned / Drifting) | Sakit, partial block. Cermin hati kabur di area tertentu. | Selective reception — terima signal yang cocok ego, reject yang kontra. Bisa ritual-compliant tapi spirit-blocked. **Zone paling berbahaya.** |
+            | **Aghlaf** (Alignment Lost) | Tertutup total. Cermin hati opaque. | Nggak bisa nerima signal apapun. Firaun adalah kasus ekstrem: mengklaim dirinya tuhan sendiri — ultimate alignment drift. |
+        },
+        revelation-qs-al-baqarah-2-7,
+        prose {
+            **Key Insight:** Qalb yang Mariidh adalah **danger zone** — karena *self-awareness* masih ada (Nafs Lawwamah), tapi *capacity to receive alignment signal* sudah terkunci di domain tertentu. Orang ini bisa merasa "sadar" padahal sedang *drift*.
+        },
+        revelation-hadits-sahih-riwayat-ibnu-majah-4216
+    ]
+}

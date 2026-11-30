@@ -1,0 +1,14 @@
+package soul.alignment.threat-model
+import soul.alignment.threat-model.attack-vectors.*
+
+artifact attack-vectors {
+    title "THREAT MODEL: ALIGNMENT ATTACK VECTORS"
+    includes [
+        jin-bypass-injection,
+        signal-attribution-protocol,
+        jin-sihir-attack,
+        malaikat-logging,
+        istidraj-degradation,
+        istidraj-ujian-tree
+    ]
+}

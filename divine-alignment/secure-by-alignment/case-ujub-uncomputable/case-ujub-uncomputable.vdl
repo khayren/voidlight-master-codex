@@ -1,0 +1,12 @@
+package soul.alignment.secure-by-alignment
+import soul.alignment.secure-by-alignment.case-ujub-uncomputable.*
+
+artifact case-ujub-uncomputable {
+    title "CASE STUDY: KNOWLEDGE HOLDERS AND 'UJUB AS UNCOMPUTABLE"
+    includes [
+        trap-drift,
+        uncomputable-kernel,
+        firaun-parallel,
+        ownerless-audit
+    ]
+}

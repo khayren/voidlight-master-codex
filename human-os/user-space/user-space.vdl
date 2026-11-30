@@ -1,0 +1,11 @@
+package soul.human-os
+import soul.human-os.user-space.*
+
+artifact user-space {
+    title "User Space: What the World Sees"
+    includes [
+        alaniyah, 
+        sirr, 
+        akhfa
+    ]
+}

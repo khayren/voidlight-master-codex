@@ -1,0 +1,9 @@
+package soul.alignment
+
+artifact authorized-exceptions {
+    title "AUTHORIZED EXCEPTIONS"
+    includes [soul.alignment.authorized-exceptions.authorized-exceptions-dalam-qadar]
+    body {
+        *(Advanced — understanding the boundaries of the alignment system)*
+    }
+}

@@ -1,0 +1,9 @@
+package soul.alignment
+
+artifact maintenance-and-sync {
+    title "MAINTENANCE & SYNC PROTOCOLS"
+    includes [soul.alignment.maintenance-and-sync.maintenance-protocols]
+    body {
+        *(Applied across all layers — practical alignment implementation)*
+    }
+}

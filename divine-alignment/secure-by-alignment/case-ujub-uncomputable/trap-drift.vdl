@@ -1,0 +1,9 @@
+package soul.alignment.secure-by-alignment.case-ujub-uncomputable
+import soul.alignment.secure-by-alignment.case-ujub-uncomputable.trap-drift.*
+
+artifact trap-drift {
+    title "The Trap (Layer Drift)"
+    passages [
+        synthesis-node-yang-paham-framework-wujud-mumkin-per
+    ]
+}

@@ -1,0 +1,14 @@
+package soul.alignment.threat-model.attack-vectors
+import soul.alignment.threat-model.attack-vectors.jin-sihir-attack.*
+
+artifact jin-sihir-attack {
+    title "Jin Exploit / Sihir — Collaborative Attack Model"
+    cites [soul.revelation.quran.2.102]
+    passages [
+        revelation-party-contribution,
+        prose {
+            Sihir **bukan bypass Qadar**. Ia adalah **valid branch di Lauhul Mahfuzh** yang hanya bisa execute dengan **izin Allah** (sebagai fitnah/test). Dari perspektif alignment: sihir adalah *extreme drift path* yang available sebagai test — apakah node akan memilih shortcut yang menjauhkan dari Allah, atau maintain alignment meski tergoda oleh "knowledge" dari Jin?
+        },
+        revelation-qs-al-baqarah-2-102
+    ]
+}

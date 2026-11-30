@@ -1,0 +1,14 @@
+package soul.alignment
+import soul.alignment.appendix.*
+
+artifact appendix {
+    title "APPENDIX"
+    includes [
+        key-principles,
+        core-quotes,
+        dalil-references,
+        validation-tag-legend,
+        glossary,
+        change-log
+    ]
+}

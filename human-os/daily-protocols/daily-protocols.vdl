@@ -1,0 +1,14 @@
+package soul.human-os
+import soul.human-os.daily-protocols.*
+
+artifact daily-protocols {
+    title "Protocols: Daily Operations"
+    includes [
+        dhikr, 
+        tawbah, 
+        muraqabah, 
+        sabar, 
+        tazkiyah, 
+        jihad-nafs
+    ]
+}

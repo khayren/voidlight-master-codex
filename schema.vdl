@@ -22,7 +22,7 @@ schema "voidlight-soul" {
         field "cites" ref "revelation" cite optional
         field "passages" ref ["revelation", "synthesis", "analogy", "audit_note"] inline optional
         field "includes" ref "artifact" compose optional
-        field "body" body
+        field "body" body optional
     }
 
     type "revelation" label "#### REVELATION" {

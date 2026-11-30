@@ -1,0 +1,16 @@
+package soul.alignment.threat-model.attack-vectors
+import soul.alignment.threat-model.attack-vectors.istidraj-degradation.*
+
+artifact istidraj-degradation {
+    title "Istidraj — Self-Selected Degradation Path"
+    cites [soul.revelation.quran.6.44]
+    passages [
+        synthesis-istidraj-bukan-vulnerability-exploited-ia-adalah-valid,
+        prose {
+            - Allah "membukakan pintu" = system execute path yang dipilih
+            - Bukan punishment arbitrary, tapi **routing ke branch destructive yang sudah predefined**
+            - Contoh: orang maksiat yang diberi nikmat duniawi terus-menerus tanpa sadar sedang menuju destruction — *thinking they are blessed, while actually drifting*
+        },
+        revelation-qs-al-an-am-6-44
+    ]
+}

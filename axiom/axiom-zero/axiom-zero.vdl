@@ -1,0 +1,22 @@
+package soul
+import soul.axiom-zero.*
+
+axiom axiom-zero {
+    title "Axiom 0 — WUJUD WAJIB VS WUJUD MUMKIN — THE EXISTENCE BOUNDARY"
+    includes [
+        dua-kelas-wujud,
+        wujud-mumkin,
+        amr-input-class,
+        implikasi-awal,
+        afal-vs-dzat,
+        kasb-akses-kun,
+        niyyah-titik-kasb,
+        mitsaq-alast,
+        ringkasan-pembacaan
+    ]
+    body {
+
+        *Prerequisite: Baca sebelum Part I. Semua konsep di bawah — Ruh, Amr, Niyyah, Qalb, Node, Alignment — beroperasi di dalam boundary ini. Boundary ini bukan disclaimer di akhir, ini axiom di awal: seluruh Part I-IX dibaca melalui lensa ini, bukan sebaliknya.*
+
+    }
+}

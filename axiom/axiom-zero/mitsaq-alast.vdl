@@ -1,0 +1,27 @@
+package soul.axiom-zero
+import soul.axiom-zero.mitsaq-alast.*
+
+artifact mitsaq-alast {
+    title "Mitsaq Alast: Provisioning Handshake Record"
+    cites [soul.revelation.quran.7.172-173]
+    includes [
+        fitrah-provenance,
+        memory-config-semantics,
+        double-excuse-firewall,
+        dzikr-re-acknowledgment
+    ]
+    passages [
+        revelation-qs-al-a-raf-7-172-173,
+        synthesis-ini-satu-satunya-ceremony-di-seluruh-arsitektur-yang,
+        prose {
+            | Komponen Handshake | Realisasi | Tag |
+            |---|---|---|
+            | Prompt | "Alastu bi rabbikum?" — issuer-initiated istifham, bukan node yang request | [REVELATION] |
+            | Response | "Bala syahidna" — testimony; jawaban itu sendiri berstatus kesaksian | [REVELATION] |
+            | Scope | Per-node ("'ala anfusihim") — session individual, bukan broadcast | [REVELATION] |
+            | Storage | Fitrah (config partition node) + Lauhul Mahfuzh (audit log) | [SYNTHESIS] |
+            | Runtime visibility | Non-episodic — tidak bisa di-recall, hanya bisa di-recognize | [SYNTHESIS] |
+            | Audit function | Menutup dua defense vector sebelum runtime dimulai (lihat C) | [REVELATION] |
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+package soul.alignment
+import soul.alignment.foundation.*
+
+artifact foundation {
+    title "FOUNDATION LAYER"
+    includes [
+        core-philosophy,
+        cosmic-architecture,
+        entity-types,
+        human-node-stack,
+        alignment-session
+    ]
+    body {
+        *(Prerequisite: Axiom 0 — Entry Point for All Readers)*
+    }
+}

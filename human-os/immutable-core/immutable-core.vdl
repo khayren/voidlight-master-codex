@@ -1,0 +1,10 @@
+package soul.human-os
+import soul.human-os.immutable-core.*
+
+artifact immutable-core {
+    title "The Immutable Core: What Cannot Be Hacked"
+    includes [
+        as-sirr, 
+        fitrah
+    ]
+}

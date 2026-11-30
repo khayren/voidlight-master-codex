@@ -1,0 +1,11 @@
+package soul.alignment.agency-and-qadar
+import soul.alignment.agency-and-qadar.qadar-qada-branching.*
+
+artifact qadar-qada-branching {
+    title "QADAR & QADA — BRANCHING ALIGNMENT LOGIC"
+    includes [
+        muallaq-ports,
+        only-way-in,
+        exact-sufficiency-protocol
+    ]
+}

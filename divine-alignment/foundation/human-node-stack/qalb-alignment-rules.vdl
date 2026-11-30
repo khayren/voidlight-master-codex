@@ -1,0 +1,21 @@
+package soul.alignment.foundation.human-node-stack
+import soul.alignment.foundation.human-node-stack.qalb-alignment-rules.*
+
+artifact qalb-alignment-rules {
+    title "Qalb Alignment Rules"
+    passages [
+        synthesis-qalb-bukan-sekadar-firewall-yang-nge-block-malware,
+        prose {
+            | Rule | Tipe | Deskripsi |
+            |---|---|---|
+            | ALIGN: Ikhlas | ✅ Clean | Murni untuk Allah — signal yang paling aligned, zero ego attachment |
+            | ALIGN: Taqwa | ✅ Clean | Awareness of Allah dalam setiap action — continuous alignment check |
+            | ALIGN: Tawadhu | ✅ Clean | Rendah hati — acknowledgment that node is dependent on Source |
+            | ALIGN: Ridha | ✅ Clean | Acceptance of Qadar — alignment maintained even when branch is painful |
+            | DROP: Riya | ❌ Drift | Pamer amal untuk dilihat manusia — signal redirected to wrong target (audience) |
+            | DROP: Hasad | ❌ Drift | Iri hati — signal resentful terhadap redistribution yang Allah tentukan |
+            | DROP: Ego | ❌ Drift | Self-importance — trust local config lebih daripada Source signal |
+            | DROP: Kibir | ❌ Drift | Arrogance — node claims superiority over other nodes, alignment target corrupted |
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+package soul.human-os
+import soul.human-os.security-architecture.*
+
+artifact security-architecture {
+    title "Security Architecture: Threats & Defenses"
+    includes [
+        internal-threats, 
+        external-threats
+    ]
+}

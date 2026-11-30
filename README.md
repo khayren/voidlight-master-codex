@@ -16,18 +16,21 @@ menjadi unit bertipe yang komposabel, dan setiap klaim menyandang sitasi
 bertipe ke modul dalil.
 
 Repo ini dirancang sebagai rumah bersama seluruh modul Voidlight. Saat ini
-berisi dua framework pada pillar Soul; modul lain akan ditambahkan sebagai
-direktori sendiri seiring perkembangan.
+berisi modul axiom, dua framework, dan modul dalil pada pillar Soul; modul
+lain akan ditambahkan sebagai direktori sendiri seiring perkembangan.
+Standar pemisahan module dan best practice penulisan:
+[`.agents/skills/voidlight-vdl/SKILL.md`](.agents/skills/voidlight-vdl/SKILL.md).
 
 ## Isi repo
 
 | Direktori | Isi |
 | --- | --- |
-| `divine-alignment/` | **Divine Alignment Architecture** — arsitektur alignment ruhani: Axiom 0 (wajib vs mumkin), qalb sebagai penentu, kasb, qada-qadar, hingga threat model drift |
+| `axiom/` | **Modul axiom** — Axiom 0 (wajib vs mumkin) sebagai fondasi yang di-`based_on` framework, bukan bagian dari framework |
+| `divine-alignment/` | **Divine Alignment Architecture** — arsitektur alignment ruhani: qalb sebagai penentu, kasb, qada-qadar, threat model drift; tiap layer punya dokumen sendiri |
 | `human-os/` | **Human OS** — arsitektur manusia dengan metafora sistem operasi: ruh, qalb, nafs, immutable core, dan protokol maintenance-nya |
 | `dalil/` | **Modul dalil kanonik** — satu sumber koordinat Al-Qur'an dan Hadits untuk semua framework (66/66 koordinat terisi dan terverifikasi) |
 | `schema.vdl` | Model dokumen: tipe entitas, field, dan aturan komposisi |
-| `vdl.toml` | Manifest build: target Markdown yang dirender |
+| `vdl.toml` | Manifest build: target Markdown yang dirender (dokumen penuh + dokumen per-layer + dokumen axiom) |
 | `tools/dalil-fetch.py` | Alat pengambil teks verbatim (Quran.com API + Sunnah.com) |
 
 Dokumen ditulis dalam Bahasa Indonesia (campur istilah teknis Inggris).

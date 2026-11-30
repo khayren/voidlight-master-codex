@@ -1,0 +1,13 @@
+package soul.alignment.maintenance-and-sync
+import soul.alignment.maintenance-and-sync.maintenance-protocols.*
+
+artifact maintenance-protocols {
+    title "ALIGNMENT MAINTENANCE PROTOCOLS"
+    includes [
+        sholat-daily-sync,
+        puasa-realignment-scan,
+        tazkiyah-remediation,
+        jamaah-mesh,
+        transmutasi-fuel-redirect-protocol
+    ]
+}

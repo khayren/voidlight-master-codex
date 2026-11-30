@@ -1,0 +1,14 @@
+package soul.alignment.secure-by-alignment.case-ujub-uncomputable
+import soul.alignment.secure-by-alignment.case-ujub-uncomputable.ownerless-audit.*
+
+artifact ownerless-audit {
+    title "The Ownerless Audit (Revised)"
+    passages [
+        synthesis-bukan-apakah-gue-rendah-hati-layer-1,
+        prose {
+            - Kalau ada rasa kehilangan identitas → Kernel masih multi-target. Masih ada ego-concept yang di-attach ke derivative.
+            - Kalau nggak ada yang kehilangan → Kernel single-target. **Tiada yang tersisa karena tiada yang pernah ada selain alignment dengan Source.**
+
+        }
+    ]
+}

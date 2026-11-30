@@ -1,0 +1,9 @@
+package soul.alignment.secure-by-alignment
+import soul.alignment.secure-by-alignment.immunity-matrix.*
+
+artifact immunity-matrix {
+    title "THE ALIGNMENT IMMUNITY MATRIX"
+    passages [
+        synthesis-semua-corruption-vectors-di-part-iii-iv-memerlukan,
+    ]
+}

@@ -1,14 +1,157 @@
 [build]
 out_dir = "vdl/dist"
 
+# ===== Dokumen penuh per framework =====
+
 [[build.markdown]]
 root = "soul.human-os"
-output = "soul/voidlight-human-os.md"
+output = "soul/human-os/human-os.md"
 number_headings = true
 cites = "short"
 
 [[build.markdown]]
 root = "soul.divine-alignment"
-output = "soul/divine-alignment.md"
-number_headings = false
+output = "soul/divine-alignment/divine-alignment.md"
+number_headings = true
+cites = "short"
+
+# ===== Per-section documents: tiap section/layer = dokumen sendiri =====
+# Konvensi output: soul/<module>/<section>.md
+
+# -- divine-alignment layers --
+
+[[build.markdown]]
+root = "soul.alignment.foundation"
+output = "soul/divine-alignment/foundation.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.agency-and-qadar"
+output = "soul/divine-alignment/agency-and-qadar.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.threat-model"
+output = "soul/divine-alignment/threat-model.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.drift-detection"
+output = "soul/divine-alignment/drift-detection.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.case-studies"
+output = "soul/divine-alignment/case-studies.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.maintenance-and-sync"
+output = "soul/divine-alignment/maintenance-and-sync.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.sleep-and-death"
+output = "soul/divine-alignment/sleep-and-death.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.authorized-exceptions"
+output = "soul/divine-alignment/authorized-exceptions.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.secure-by-alignment"
+output = "soul/divine-alignment/secure-by-alignment.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.alignment.appendix"
+output = "soul/divine-alignment/appendix.md"
+number_headings = true
+cites = "short"
+
+# -- axiom --
+
+[[build.markdown]]
+root = "soul.axiom-zero"
+output = "soul/axiom/axiom-zero.md"
+number_headings = true
+cites = "short"
+
+# -- human-os sections --
+
+[[build.markdown]]
+root = "soul.human-os.preface"
+output = "soul/human-os/preface.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.overview"
+output = "soul/human-os/overview.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.immutable-core"
+output = "soul/human-os/immutable-core.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.kernel"
+output = "soul/human-os/kernel.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.user-space"
+output = "soul/human-os/user-space.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.security-architecture"
+output = "soul/human-os/security-architecture.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.seven-laws"
+output = "soul/human-os/seven-laws.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.daily-protocols"
+output = "soul/human-os/daily-protocols.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.one-percent-and-ninety-nine-percent"
+output = "soul/human-os/one-percent-and-ninety-nine-percent.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.boot-sequence"
+output = "soul/human-os/boot-sequence.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.human-os.final-insight"
+output = "soul/human-os/final-insight.md"
+number_headings = true
 cites = "short"

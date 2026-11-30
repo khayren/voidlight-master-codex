@@ -1,0 +1,11 @@
+package soul.alignment.foundation
+import soul.alignment.foundation.core-philosophy.*
+
+artifact core-philosophy {
+    title "CORE PHILOSOPHY: DIVINE ALIGNMENT"
+    includes [
+        ontological-problem,
+        alignment-stack,
+        lauhul-mahfuzh-map
+    ]
+}

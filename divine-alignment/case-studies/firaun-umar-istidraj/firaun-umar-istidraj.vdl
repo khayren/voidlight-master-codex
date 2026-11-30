@@ -1,0 +1,14 @@
+package soul.alignment.case-studies
+import soul.alignment.case-studies.firaun-umar-istidraj.*
+
+artifact firaun-umar-istidraj {
+    title "CASE STUDIES: FIRAUN, UMAR, AND ISTIDRAJ — DRIFT, REALIGNMENT, AND DEGRADATION PATTERNS"
+    includes [
+        profil-node,
+        drift-timeline,
+        firaun-tobat-rejected,
+        firaun-as-diagnostic-tool,
+        contrast-umar-bin-khattab,
+        istidraj-test-vs-degradation
+    ]
+}

@@ -1,0 +1,12 @@
+package soul.alignment.foundation
+import soul.alignment.foundation.alignment-session.*
+
+artifact alignment-session {
+    title "OPERATIONAL LIFECYCLE: THE ALIGNMENT SESSION"
+    includes [
+        provisioning-rahim-token-injection,
+        runtime-maintenance,
+        time-bound-window,
+        maut-final-commit
+    ]
+}
