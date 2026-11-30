@@ -1,0 +1,108 @@
+package soul.universal-inversion.semantic-inversion
+
+analogy analogy-tiga-vektor-serangan {
+    body {
+        Tiga vektor serangan yang berulang di seluruh sejarah peradaban
+        (dari pola QS. Nuh [71]:23 dan hadits Bukhari 4920):
+
+        1. **Label Swap** - mengganti pointer label. Entitas pembangkang
+           di-rebrand menjadi pahlawan atau dewa; penjaga Tauhid
+           didiskreditkan menjadi sumber kekacauan.
+        2. **Namespace Hijacking** - atribut keagungan Tuhan (Yang Maha
+           Pengasih, Yang Maha Pemberi Rezeki, Pemilik keteraturan kosmik)
+           diregistrasi ulang atas nama entitas buatan.
+        3. **Interface Redirection** - ritual tetap terlihat spiritual,
+           bentuknya dipertahankan, tapi *endpoint*-nya dialihkan dari
+           Pencipta ke ciptaan.
+    }
+}
+
+revelation revelation-nama-berhala-71-23 {
+    cites [soul.revelation.quran.71.23]
+    body {
+        QS. An-Nuh [71]:23 — "jangan sekali-kali kalian tinggalkan Wadd,
+        Suwa', Yaghuts, Ya'uq, dan Nasr". Blok dalil penuh ada di modul
+        dalil: soul.revelation.quran.71.23.
+
+        Komentar tafsir (dokumen sumber, parafrase mufassir — flag
+        [PERLU_VERIFIKASI_SANAD] dokumen sumber dipertahankan): ayat ini
+        meriwayatkan bentuk pertama kesyirikan institusional pasca-Nuh.
+        Para mufassir menjelaskan bahwa kelima nama itu berasal dari
+        sosok-sosok yang dihormati, kemudian dijadikan objek pemujaan oleh
+        generasi berikutnya. Mekanismenya bukan penolakan langsung
+        terhadap Allah, melainkan penyisipan perantara di antara manusia
+        dan Allah, yang perlahan berubah menjadi objek utama.
+    }
+}
+
+revelation revelation-hr-bukhari-4920-tafsir-nabi {
+    cites [soul.revelation.hadith.bukhari.4920]
+    body {
+        Hadits riwayat Bukhari no. 4920, dari Ibnu Abbas radhiyallahu
+        'anhu — tafsir langsung Nabi ﷺ atas QS. Nuh [71]:23. Blok dalil
+        penuh ada di modul dalil: soul.revelation.hadith.bukhari.4920.
+        Catatan dokumen sumber dipertahankan: nomor & substansi sudah
+        terverifikasi via sunnah.com/bukhari:4920; matn Arab verbatim kini
+        tersimpan di modul dalil.
+
+        Isi pokok: nama-nama berhala kaum Nuh semula nama orang-orang
+        saleh; ketika mereka wafat, setan membisikkan kaumnya mendirikan
+        patung di tempat pertemuan mereka, dinamai dengan nama orang-orang
+        itu; generasi berikutnya melakukannya namun belum menyembahnya;
+        setelah pembuatnya wafat dan ilmu asal-usulnya hilang, barulah
+        patung-patung itu disembah.
+
+        Syarah (kitab Tafsir Shahih Bukhari): hadits ini adalah tafsir
+        langsung Nabi ﷺ atas QS. Nuh [71]:23, sekaligus dokumentasi
+        paling awal tentang mekanisme berulang yang disebut series ini
+        Semantic Inversion. Penghormatan kepada orang saleh bukanlah
+        syirik; ia berubah menjadi syirik lewat dua transisi: pemujaan
+        bentuk, lalu hilangnya konteks. Selama "ilmu asal-usulnya" masih
+        hidup, patung itu tidak berbahaya. Inversion beroperasi pada layer
+        *dokumentasi dan ingatan*, bukan pada layer ritual semata.
+    }
+}
+
+analogy analogy-pipeline-semantic-inversion {
+    body {
+        Pipeline-nya identik di seluruh sejarah:
+
+        ```
+        [Orang Saleh Wafat] --> [Bisikan: "Buat Peringatan"] --> [Generasi Berganti]
+        --> [Ilmu Asal Hilang] --> [Objek Peringatan Menjadi Objek Ibadah]
+        ```
+    }
+}
+
+revelation revelation-rabbus-syira-53-49 {
+    cites [soul.revelation.quran.53.49]
+    body {
+        QS. An-Najm [53]:49 — "wa annahu huwa Rabbusy-Syi'ra": Dialah
+        Tuhan (yang memiliki) bintang Syi'ra (Sirius). Blok dalil penuh
+        ada di modul dalil: soul.revelation.quran.53.49.
+
+        Komentar tafsir: ayat datang dalam rangkaian penolakan terhadap
+        pemujaan bintang; sebagian Arab menyembah bintang Syi'ra, dan
+        Allah menyebut diri-Nya secara spesifik sebagai Tuhannya untuk
+        menegaskan bahwa bintang itu ciptaan, bukan pemberi manfaat.
+        Dibaca dari sisi okultisme: kekuatan yang diserahkan pada objek
+        langit itu tidak pernah milik objeknya.
+    }
+}
+
+synthesis synthesis-sirius-celestial-proxy {
+    body {
+        Status: hipotesis historis-spekulatif — kerangka pandang
+        interpretatif, bukan riwayat agama. Sejumlah tradisi purba
+        mengaitkan bintang Sirius dengan entitas
+        ibu-dewi Mesir dan dengan kalender banjir Nil. Tradisi okultisme
+        modern kemudian menjadikannya simbol yang diwariskan dalam
+        jaringan kepercayaan rahasia. Klaim keterkaitan garis keturunan
+        spesifik (misalnya penelusuran ke silsilah tertentu) adalah level
+        spekulasi tertinggi di series ini dan harus selalu diredaksi
+        sebagai hipotesis. Yang tertulis di wahyu adalah penegasan
+        struktur: Allah menyebut diri-Nya sebagai Rabbusy-Syi'ra,
+        meruntuhkan klaim bahwa ada *proxy server* langit yang punya
+        kewenangan independen.
+    }
+}

@@ -1,0 +1,34 @@
+package soul.universal-inversion
+
+artifact disclaimer {
+    title "Disclaimer"
+    body {
+        Dokumen ini adalah master compendium untuk series konten Voidlight
+        Soul, dibangun di atas **Divine Alignment Architecture v5.0.6**
+        (korpus induk). Semua istilah teknis beroperasi di dalam **Axiom 0**
+        korpus induk: *Wujud Wajib vs Wujud Mumkin* (per 0.1-0.2), *Khalq vs
+        Amr* (per 0.3), *Dzat vs Af'al* (per 0.5), *kasb/niyyah* (per
+        0.6-0.7), *Mitsaq Alast* (per 0.8).
+
+        Tiga disiplin tag berlaku penuh, sama dengan korpus induk:
+
+        | Tag | Arti di dokumen ini |
+        |---|---|
+        | **[REVELATION]** | Didukung eksplisit Qur'an atau hadits sahih, dengan blok dalil |
+        | **[SYNTHESIS]** | Sintesis konseptual framework. Termasuk **semua klaim historis-identifikasi lintas peradaban** di series ini: mereka adalah *kerangka pandang interpretatif*, bukan fakta sejarah terverifikasi dan bukan bagian akidah |
+        | **[ANALOGY]** | Pemetaan systems-engineering untuk pemahaman, bukan teologi literal |
+
+        Pembatasan terpenting series ini: pemetaan nama-nabi-dan-nama-mitos
+        (Osiris, Anunnaki, Thoth, Shangdi, dan lainnya) **tidak pernah**
+        disajikan sebagai akidah atau riwayat agama. Ia adalah hipotesis
+        pola: cara membaca gejala repetitif di catatan peradaban. Akidahnya
+        tetap yang tertulis di Axiom 0. Tidak ada fatwa, tidak ada penetapan
+        hukum, di seluruh series.
+
+        Catatan migrasi VDL: blok dalil penuh (teks Arab, transliterasi,
+        terjemahan, ringkasan tafsir) tidak diduplikasi di module ini.
+        Pasage [REVELATION] di bawah hanya memuat referensi singkat dan
+        komentar tafsir, dengan `cites` menunjuk file dalil kanonik di
+        modul `dalil/`.
+    }
+}

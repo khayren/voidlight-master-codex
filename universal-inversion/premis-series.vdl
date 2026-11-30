@@ -1,0 +1,24 @@
+package soul.universal-inversion
+import soul.universal-inversion.premis-series.*
+
+artifact premis-series {
+    title "Premis Series: Dua Arsitektur, Satu Medan"
+    passages [
+        prose {
+            ### 0.1 Sistem yang Bersih dan Sistem yang Dibalik
+        },
+        synthesis-premis-dua-arsitektur-satu-medan,
+        analogy-dua-arsitektur-satu-medan,
+        prose {
+            ### 0.2 Key Insight Premis
+
+            > **Key Insight:** Inversion tidak bekerja dengan menghapus
+            > memori. Memori kolektif manusia terlalu tahan banting. Ia
+            > bekerja dengan menulis ulang *pointer*: membiarkan data asli
+            > ada, lalu mengarahkan penafsirannya ke objek yang salah. Oleh
+            > karena itu satu-satunya defense yang efektif bukan sistem
+            > deteksi eksternal, tapi pembersihan media pemroses itu
+            > sendiri: qalb (per Part System Restore).
+        }
+    ]
+}

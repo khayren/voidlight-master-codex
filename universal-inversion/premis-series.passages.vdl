@@ -1,0 +1,31 @@
+package soul.universal-inversion.premis-series
+
+synthesis synthesis-premis-dua-arsitektur-satu-medan {
+    cites [soul.revelation.quran.7.172]
+    body {
+        Premis series: sejarah peradaban bukan evolusi linier dari kebodohan
+        primitif menuju sains. Ia adalah medan operasi antara dua
+        arsitektur: **Clean Architecture** (Tauhid, risalah yang sama sejak
+        Adam) dan **System Inversion** (pembalikan bertahap yang menggeser
+        endpoint ibadah dari Pencipta ke ciptaan). Diperkuat [REVELATION]
+        QS. Al-A'raf [7]:172 (blok di Part Fitrah - The Clean OS).
+    }
+}
+
+analogy analogy-dua-arsitektur-satu-medan {
+    body {
+        ```
+        [Clean Architecture: Tauhid] ---> [Infiltration] ---> [System Inversion: Syirik]
+                  ^                                                    |
+                  |_________ [System Restore: Nabi & Wahyu] ___________|
+        ```
+
+        Setiap Nabi tidak membawa agama baru. Setiap Nabi membawa *patch*
+        dan *update* untuk mengembalikan runtime ke *Source Code* yang
+        sama. Korpus induk sudah menetapkan landasannya: fitrah adalah
+        persistensi record Mitsaq Alast di partisi node, read-only
+        terhadap runtime (per 0.8). Serangan Iblis tidak pernah bisa
+        meng-erase record itu. Yang bisa di-attack adalah layer di
+        atasnya: interpretasi, narasi, orientasi.
+    }
+}

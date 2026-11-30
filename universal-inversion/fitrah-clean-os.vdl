@@ -1,0 +1,18 @@
+package soul.universal-inversion
+import soul.universal-inversion.fitrah-clean-os.*
+
+artifact fitrah-clean-os {
+    title "Part I: Fitrah - The Clean OS"
+    passages [
+        prose {
+            ### 1.1 Handshake Sebelum Runtime
+        },
+        revelation-mitsaq-alast-7-172-173,
+        synthesis-fitrah-config-bawaan,
+        prose {
+            ### 1.2 Status Manusia: Khalifah
+        },
+        revelation-status-khalifah-2-30,
+        synthesis-status-khalifah-target-inversion
+    ]
+}

@@ -1,0 +1,62 @@
+package soul.universal-inversion.system-restore
+
+revelation revelation-qad-aflaha-91-9-10 {
+    cites [soul.revelation.quran.91.9-10]
+    body {
+        QS. Asy-Syams [91]:9-10 — "qad aflaha man zakkaha, wa qad khaba
+        man dassaha": beruntung yang menyucikan jiwa, rugi yang
+        mengotorinya. Blok dalil penuh ada di modul dalil:
+        soul.revelation.quran.91.9-10.
+
+        Komentar tafsir: ayat menetapkan dua trajectory tunggal nafs —
+        sukses melalui tazkiyah, rugi melalui pengotoran. Para mufassir
+        menjelaskan bahwa keberuntungan di sini adalah keberhasilan
+        mengikuti taufik untuk membersihkan nafs dari akhlak tercela, dan
+        kekerugian adalah membiarkannya tenggelam dalam dosa. Ini dasar
+        operasional metodologi series: pemulihan tidak terjadi di level
+        informasi, melainkan di level media yang memproses informasi.
+    }
+}
+
+synthesis synthesis-system-restore-tiga-titik {
+    body {
+        (Per 0.8 dan vocabulary korpus: qalb = Alignment Engine, nafs =
+        Internal Noise Source.) Dokumentasi final (Al-Qur'an) sudah
+        terproteksi (15:9). Yang bisa di-corrupt setelah epoch 9 hanya
+        satu: lapisan interpretasi, dan lapisan itu diproses oleh qalb.
+        Qalb yang buram membaca kebatilan sebagai kebenaran, terlepas dari
+        seberapa murni teks yang dibacanya. Maka *System Restore* di era
+        pasca-deployment beroperasi di tiga titik:
+
+        | Penyakit | Instance Terdokumentasi | Ekor di Sistem |
+        |---|---|---|
+        | Hasad | Qabil (penolakan hukum kurban) | Memicu kibr untuk menolak hukum Allah |
+        | Kibr | Iblis; tradisi "ilmu rahasia" | Merasa di atas umum, membuka pintu kultus |
+        | Hubbud-dunya | Samiri (mengagungkan emas & teknik) | Teknik dan materi diagungkan di atas Penciptanya |
+    }
+}
+
+synthesis synthesis-tazkiyatun-nafs-tiga-langkah {
+    body {
+        (Dari tradisi tazkiyatun nafs dan struktur korpus: sholat = daily
+        sync, puasa = full system scan, tazkiyah = deep remediation.) Seri
+        menutup dengan protokol baca:
+
+        1. **Unlearning:** membongkar narasi pagan dan materialisme yang
+           menempel sebagai *default assumption* di layer interpretasi.
+           Tanpa langkah ini, membaca ulang sejarah hanya menambah data di
+           atas bug yang sama.
+        2. **Tazkiyatun Nafs:** pembersihan qalb (hasad, kibr,
+           hubbud-dunya) lewat protocol yang sudah dipetakan korpus:
+           muhasabah, zikr, sholat sebagai daily sync, puasa sebagai full
+           system scan. Ini bukan fatwa kegiatannya, ini arsitektur
+           fungsinya.
+        3. **Re-alignment ke Immutable Code:** kembali ke Al-Qur'an dan
+           Sunnah bukan sebagai data baru, melainkan sebagai
+           *re-acknowledgment* (per 0.8: dzikr = re-send terhadap
+           kesaksian Alast yang sama). Endpoint-nya kesadaran penuh atas
+           status diri: bukan keturunan tuhan, bukan budak materi,
+           melainkan hamba dan khalifah Allah di muka bumi (per QS.
+           Al-Baqarah [2]:30 dan 51:56).
+    }
+}

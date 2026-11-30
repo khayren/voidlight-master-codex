@@ -1,0 +1,14 @@
+package soul.universal-inversion
+import soul.universal-inversion.entity-mapping.*
+
+artifact entity-mapping {
+    title "Part V: Master Entity Mapping Matrix"
+    cites [
+        soul.revelation.quran.112.1-4,
+        soul.revelation.quran.53.49
+    ]
+    passages [
+        synthesis-entity-mapping-matrix,
+        analogy-entity-mapping-kamus
+    ]
+}

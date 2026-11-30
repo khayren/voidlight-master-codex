@@ -1,0 +1,25 @@
+package soul.universal-inversion
+import soul.universal-inversion.system-restore.*
+
+artifact system-restore {
+    title "Part VI: System Restore - Tazkiyatun Nafs sebagai Metodologi"
+    passages [
+        prose {
+            ### 6.1 Kenapa Teks Saja Tidak Cukup
+        },
+        revelation-qad-aflaha-91-9-10,
+        synthesis-system-restore-tiga-titik,
+        prose {
+            ### 6.2 Metodologi Tiga Langkah
+        },
+        synthesis-tazkiyatun-nafs-tiga-langkah,
+        prose {
+            > **Key Insight:** Inversion paling berbahaya bukan yang
+            > menyerang dokumen, karena dokumen final sudah terproteksi.
+            > Inversion paling berbahaya bekerja di cermin: membuat pembaca
+            > yang memegang teks murni tetap melihat dunia versi terbalik.
+            > Karena itu langkah terakhir series ini bukan pengetahuan,
+            > melainkan pembersihan media yang melihat.
+        }
+    ]
+}
