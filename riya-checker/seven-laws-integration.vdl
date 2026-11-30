@@ -1,0 +1,15 @@
+package soul.riya-checker
+
+artifact seven-laws-integration {
+    title "Voidlight Seven Laws Integration"
+    body {
+        | Law | Penerapan Audit |
+        |-----|-----------------|
+        | **I. Autonomy Is Mandatory** | Tiap taxonomy bertahan secara independen. Tanpa cross-contamination (mis. arsip spiritual jadi jualan, IG jadi promo). |
+        | **III. Meaning Precedes Scale** | Scale hanya setelah meaning solid. Jangan mengejar identitas "musisi komersial". |
+        | **IV. Structure Enables Compassion** | Batas taxonomy yang jelas menurunkan penderitaan ruhani (tanpa rasa bersalah soal commerce, tanpa kebingungan soal arsip). |
+        | **V. Discipline Before Intelligence** | Disiplin audit > kepintaran kreatif. Jangan outsmart niat sendiri. |
+        | **VI. The Creator Is Always Embedded** | Inner work tetap jalan terlepas dari external metrics. |
+        | **VII. Endurance Over Applause** | Umur arsip > viralitas satu post. |
+    }
+}

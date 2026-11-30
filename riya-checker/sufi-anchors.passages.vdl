@@ -1,0 +1,89 @@
+package soul.riya-checker.sufi-anchors
+
+synthesis synthesis-ghazali-sama {
+    body {
+        **Al-Ghazali tentang musik (samā'), basis tekstual: *Iḥyā' 'Ulūm
+        al-Dīn* (Kitab al-Samā' wa al-Raqs):**
+
+        > *"A strange verse of poetry will rouse the heart with more fervour
+        > than recitation of the Qur'an."* — Al-Ghazali
+        > *(Karena puisi diciptakan dan beresonansi dengan kondisi manusia;
+        > Al-Qur'an adalah kalam yang tidak diciptakan dan terlalu luas untuk
+        > hati yang belum siap.)*
+
+        Prinsip samā' menurut dokumen sumber, di atas basis itu:
+
+        - Bukan soal akustik atau instrumen — soal **efek pada hati**.
+        - Bukan soal tempat — soal **kondisi hati di saat itu**.
+        - Bukan soal teman duduk — soal **absennya ostentasi (riya)**.
+        - Level tertinggi ikhlas: **melupakan diri sendiri** (seperti
+          bernapas).
+
+        [Status basis: redaksi kutipan adalah parafrase-terjemahan dokumen
+        sumber atas materi *Iḥyā'*; belum diaudit verbatim ke edisi cetak.
+        Pustaka manusia, bukan dalil.]
+    }
+}
+
+synthesis synthesis-rabia {
+    body {
+        **Rabia al-Adawiyya:**
+
+        > *"Burn me in hell if I fear hell. Ban me from heaven if I hope for
+        > heaven. But if I worship You for You alone — don't hide Your beauty
+        > from me."*
+
+        Basis tekstual: doa klasik Rabia yang tersistasiasi di literatur
+        tasawuf (antara lain *Tadhkirat al-Awliyā'* Fariduddin Attar dan
+        kitab-kitab manaqib); redaksi antar sumber bervariasi dan versi di
+        sini adalah redaksi dokumen sumber. Pustaka manusia, bukan dalil.
+    }
+}
+
+synthesis synthesis-hallaj-bistami {
+    body {
+        **Hallaj / Bistami tentang keintiman:**
+
+        - "Sopan" adalah **kehadiran hati**, bukan register bahasa yang
+          tinggi.
+        - Doa yang paling jujur adalah doa yang **berantakan**, bukan yang
+          puitis.
+
+        Basis tekstual: aforisme-aforisme yang tersistasiasi di literatur
+        tasawuf tentang kedua tokoh; tanpa kitab tunggal pemegang redaksi,
+        dan versi di sini adalah redaksi dokumen sumber. Pustaka manusia,
+        bukan dalil.
+    }
+}
+
+synthesis synthesis-rumi {
+    body {
+        **Rumi:**
+
+        - Puisi cinta romantis sebagai **jembatan** menuju cinta Ilahi.
+        - Yang Kekasih (The Beloved) dengar adalah **kerinduan**, bukan
+          kosakata.
+
+        Basis tekstual: pembacaan atas genre diwan puisi Rumi (Mathnawi/
+        Divan-e Shams); kalimat di atas adalah redaksi dokumen sumber atas
+        tradisi itu, bukan kutipan lafaz tertentu. Pustaka manusia, bukan
+        dalil.
+    }
+}
+
+synthesis synthesis-ibn-arabi {
+    body {
+        **Ibn Arabi / Wahdat al-Wujud:**
+
+        - *"La maujuda illallah"* — tidak ada yang wujud kecuali Allah. The
+          void tidak kosong; ia **penuh dengan The Real**.
+        - Nafs (ego) adalah **musuh yang paling dekat**, dipanggil "kamu"
+          dalam combat internal.
+
+        Basis tekstual: konsep wahdat al-wujud dalam korpus Ibn Arabi
+        (*Futuhat al-Makkiyya*, *Fusus al-Hikam*); frasa "la maujuda
+        illallah" adalah tagihan populer atas gagasan itu yang beredar di
+        literatur tasawuf, dan dua butir di atas adalah redaksi dokumen
+        sumber. Pustaka manusia, bukan dalil.
+    }
+}

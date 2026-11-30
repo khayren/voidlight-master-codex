@@ -1,0 +1,22 @@
+package soul.riya-checker
+import soul.riya-checker.sufi-anchors.*
+
+artifact sufi-anchors {
+    title "Sufi Tradition Anchors"
+    passages [
+        prose {
+            Section ini mengikat protokol ke tradisi tasawuf yang menjadi
+            kerangka ruhani-nya. Semua kutipan di bawah adalah **pustaka
+            manusia**, bukan dalil: setiap blok SYNTHESIS menyatakan basis
+            tekstualnya secara eksplisit, dan protokol ini tidak mengutip
+            ayat atau hadits di bagian mana pun. Redaksi kutipan mengikuti
+            dokumen sumber (parafrase-terjemahan), belum diaudit verbatim ke
+            edisi cetak masing-masing; status itu melekat pada setiap blok.
+        },
+        synthesis-ghazali-sama,
+        synthesis-rabia,
+        synthesis-hallaj-bistami,
+        synthesis-rumi,
+        synthesis-ibn-arabi
+    ]
+}

@@ -1,0 +1,53 @@
+package soul.riya-checker
+
+artifact case-studies {
+    title "Case Studies & Mapping"
+    body {
+        ### "Pedagang Sorga" (Hipdut, Critical-Spiritual)
+
+        | Taxonomy | Verdict | Alasan |
+        |----------|---------|--------|
+        | **A — khayren.codex** | 🟢 KEEP | Arsip pribadi. Zero risk. Dokumentasi fase sadar riya. |
+        | **B1 — khayren.codex IG** | 🔴 JANGAN | Critical-spiritual + arsip publik = "gue paling sadar" di depan audience. Terlalu preachy untuk window-display. |
+        | **B2 — Khayren Artist** | 🔴 JANGAN | Critical-spiritual + nama melekat = "artist yang menggurui." |
+        | **C — AI Persona** | 🟡 BISA | Anonymous dari Khayren. Tapi lirik wajib di-abstraksi (tanpa Al-Ghazali, Rabia, hadits eksplisit). Tone cheeky, bukan "I am deep". |
+        | **D — Commercial** | ⚫ INVALID | Konten spiritual-critical tidak punya tempat di produk revenue. |
+
+        ### "Dunya dan Kehampaan Semu" (Dark Ambient, Munajat)
+
+        | Taxonomy | Verdict | Alasan |
+        |----------|---------|--------|
+        | **A — khayren.codex** | 🟢 KEEP | Arsip pribadi. Muraqabah valid. |
+        | **B1 — khayren.codex IG** | 🟢 PUBLISH | Snippet/Reel sebagai arsip fase. Inward energy (munajat). Vulnerable, bukan preachy. No CTA. |
+        | **B2 — Khayren Artist** | 🟢 PUBLISH | Full track di bawah EP *Tempat Hati Pulang*. Inward energy. Lolos 6-check. Verse 2 = self-address ke nafs (valid dalam tradisi sufi). |
+        | **C — AI Persona** | 🟡 MEH | Munajat kehilangan tenaga tanpa jiwa manusia yang menempel. Lebih cocok sebagai Tax B2. |
+        | **D — Commercial** | ⚫ INVALID | Terlalu personal untuk produk komersial. |
+
+        ### "Apakah Kau Dengar" (Munajat, Intimate)
+
+        | Taxonomy | Verdict | Alasan |
+        |----------|---------|--------|
+        | **A — khayren.codex** | 🟢 KEEP | Arsip pribadi. Muraqabah valid. |
+        | **B1 — khayren.codex IG** | 🟢 PUBLISH | Reel/carousel lirik sebagai arsip. Inward, vulnerable. |
+        | **B2 — Khayren Artist** | 🟢 PUBLISH | Full track. Munajat murni. Tanpa risiko preach. |
+        | **C — AI Persona** | 🟡 MEH | Doa intim butuh nama manusia. |
+        | **D — Commercial** | ⚫ INVALID | Terlalu personal untuk revenue. |
+
+        ### "Dunya" (Instrumental, Voiceless)
+
+        | Taxonomy | Verdict | Alasan |
+        |----------|---------|--------|
+        | **A — khayren.codex** | 🟢 KEEP | Arsip sonic. |
+        | **B1 — khayren.codex IG** | 🟢 PUBLISH | Reel audio-first. Tanpa lirik = tanpa risiko preach. |
+        | **B2 — Khayren Artist** | 🟢 PUBLISH | Instrumental general. Arsip sonic valid. |
+        | **C — AI Persona** | 🟢 PUBLISH | Utility instrumental general. Ideal untuk rilis anonymous. |
+        | **D — Commercial** | 🟢 PUBLISH | Lisensi beat/instrumental valid. General, tanpa muatan spiritual. |
+
+        ### Generic Hipdut Beat (Tanpa Lirik)
+
+        | Taxonomy | Verdict | Alasan |
+        |----------|---------|--------|
+        | **C — AI Persona** | 🟢 PUBLISH | Pure utility. Tanpa attachment. Copyright free. |
+        | **D — Commercial** | 🟢 PUBLISH | Beat yang bisa dilisensikan. Value jelas. |
+    }
+}

@@ -1,0 +1,54 @@
+package soul.riya-checker
+
+artifact decision-trees {
+    title "Decision Trees"
+    body {
+        ### Keputusan Cepat (3 Detik)
+
+        ```
+        1. Apakah ini untuk uang / value exchange?
+           → YES: masuk COMMERCIAL LAYER (Tax D)
+           → NO: lanjut
+
+        2. Apakah ini akan diposting di khayren.codex IG?
+           → YES: masuk PUBLIC ARCHIVE (Tax B1 — Strict Audit)
+           → NO: lanjut
+
+        3. Apakah ini akan dirilis atas nama Khayren di Voidlight Music?
+           → YES: masuk ARTIST LAYER (Tax B2 — Strict Audit)
+           → NO: lanjut
+
+        4. Apakah ini di bawah AI Persona / anonymous utility?
+           → YES: masuk UTILITY LAYER (Tax C — Attachment Check)
+           → NO: ini jurnal pribadi (Tax A — tanpa audit)
+        ```
+
+        ### Workflow Penuh (Sebelum Setiap Rilis)
+
+        ```
+        STEP 1: Tentukan Taksonomi
+          └─ A (Local) / B1 (IG Archive) / B2 (Artist Katalog) /
+             C (AI Persona) / D (Commercial)
+
+        STEP 2: Jalankan Audit
+          └─ A: None
+          └─ B1: 6-Question Strict Riya + CTA/Promo Firewall
+          └─ B2: 6-Question Strict Riya
+          └─ C: 1-Question Attachment
+          └─ D: 3-Question Business Integrity
+
+        STEP 3: Verdict
+          └─ 🟢 PUBLISH — Post sebagai artifact. No CTA. Blind metrics.
+          └─ 🟡 DRAFT — Reframe atau de-poeticize. Re-audit dalam 24-48 jam.
+          └─ 🔴 KEEP PRIVATE — Jurnal pribadi saja. Bukan untuk publik.
+          └─ ⚫ DROP — Pelanggaran konstitusi. Delete, jangan di-draft.
+
+        STEP 4: Framing & Distribusi
+          └─ B1: "Arsip transformasi" — no "dakwah gue", no "link in bio"
+          └─ B2: "Khayren — Tempat Hati Pulang" — katalog artist di bawah
+             Voidlight
+          └─ C: "Voidlight Music presents [Persona]" — tanpa menyebut Khayren
+          └─ D: Value-first, tanpa posisi spiritual sebagai selling point
+        ```
+    }
+}

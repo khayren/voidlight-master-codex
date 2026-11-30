@@ -1,0 +1,19 @@
+package soul.riya-checker
+
+artifact firewall {
+    title "Firewall: Cross-Contamination Prevention"
+    body {
+        | Risiko | Kontaminasi | Mitigasi |
+        |--------|-------------|----------|
+        | **IG sonic jadi promo** untuk Voidlight Music | *"Link in bio untuk full track"* | **No CTA.** Konstitusi section V & VI melarang. |
+        | **Metrics dari IG** jadi feedback loop | *"Reel ini 10k views, berarti lagu gue bagus"* | **Blind metrics.** Dashboard OFF. Insight OFF. |
+        | **IG audience mengira "artist Khayren"** | DM: *"Kapan EP rilis?"* | **Ignore atau redirect ke akun Voidlight Music**, bukan khayren.codex. |
+        | **khayren.codex jadi "marketing channel"** | Posting sonic buat "build hype" EP | **Pelanggaran konstitusi.** Section VI: no product/service jualan. |
+        | **Konten B1 jadi teaser B2** | Snippet di IG untuk "generate interest" | **Invalid.** B1 = arsip. B2 = katalog. Beda niat, beda waktu, beda framing. |
+
+        **Aturan:**
+
+        > **khayren.codex IG bukan corong (funnel). khayren.codex IG adalah jendela.**
+        > Orang bisa melihat dari luar, tapi kamu tidak mengundang mereka masuk.
+    }
+}

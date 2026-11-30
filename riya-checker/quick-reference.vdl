@@ -1,0 +1,30 @@
+package soul.riya-checker
+import soul.riya-checker.quick-reference.*
+
+artifact quick-reference {
+    title "One-Liner Quick Reference"
+    passages [
+        prose {
+            > *"khayren.codex bukan untuk audience. khayren.codex bukan untuk growth. khayren.codex adalah arsip transformasi."*
+
+            > *"Cermin nggak explain dirinya. Cermin cuma exist."*
+
+            > *"Silence is better than filler."*
+
+            > *"Pedagang sorga... lo jual apa? Surga? Pahala? Atau cuma validasi?"*
+
+            > *"Riya itu silent mode — nggak ada notifnya. Tapi di akhirat, invoice-nya datang juga."*
+
+            > *"Adab itu kehadiran hati, bukan register kata yang tinggi."*
+
+            > *"Lagu tentang riya itu paling gampang riya."*
+
+            > *"khayren.codex IG adalah jendela, bukan corong."*
+
+            > *"B1 dan B2 beda niat, bukan cuma beda platform."*
+
+            > *"Endurance Over Applause."*
+        },
+        changelog-riya-checker
+    ]
+}

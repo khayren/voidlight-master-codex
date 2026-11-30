@@ -1,0 +1,56 @@
+package soul.riya-checker
+
+artifact architecture {
+    title "The Architecture"
+    body {
+        ### 2 Layer, 5 Taksonomi
+
+        ```
+        ┌─────────────────────────────────────────────────────────────┐
+        │                    SOUL-DRIVEN LAYER                        │
+        │      (Niat: Transformasi, Dokumentasi, Surrender)           │
+        ├──────────────────────────┬──────────────────────────────────┤
+        │   Tax A: khayren.codex   │   Tax B1: khayren.codex IG       │
+        │   Arsip Pribadi          │   Public Archive Interface       │
+        │   (Local / Private)      │   (Instagram — Sonic Archive)    │
+        ├──────────────────────────┼──────────────────────────────────┤
+        │   Audit: None            │   Audit: Strict Riya (6)         │
+        │   Ini jurnal lo.         │   Arsip yang kebetulan publik.   │
+        └──────────────────────────┴──────────────────────────────────┘
+                                      │
+                                      ▼
+        ┌─────────────────────────────────────────────────────────────┐
+        │   Tax B2: Khayren Artist                                    │
+        │   Under Voidlight Music                                     │
+        │   (Spotify / Suno / Full Track)                             │
+        ├─────────────────────────────────────────────────────────────┤
+        │   Audit: Strict Riya (6)                                    │
+        │   Artist-as-medium under label.                             │
+        └─────────────────────────────────────────────────────────────┘
+                                      │
+                                      ▼
+        ┌─────────────────────────────────────────────────────────────┐
+        │                   UTILITY / COMMERCIAL LAYER                │
+        │         (Niat: Share, Value Exchange, Revenue)              │
+        ├──────────────────────────┬──────────────────────────────────┤
+        │   Tax C: AI Persona      │   Tax D: Commercial Product      │
+        │   Voidlight Music Free   │   Voidlight Music / Vision Paid  │
+        │   (Copyright Free)       │   (License / Service / Client)   │
+        ├──────────────────────────┼──────────────────────────────────┤
+        │   Audit: Attachment (1)  │   Audit: Business Integrity (3)  │
+        │   Anonymous from Khayren │   Value-first commerce.          │
+        └──────────────────────────┴──────────────────────────────────┘
+        ```
+
+        ### Aturan Model B: Semi-Anonymous
+
+        | Layer | Yang Dilihat Publik | Yang Dilihat Business/Client | Peran Khayren |
+        |-------|---------------------|------------------------------|---------------|
+        | Music Consumer | Khayren = artist di bawah Voidlight | N/A | Artist only |
+        | Vision Client | Khayren = artist | Khayren = founder (POC) | Lapisan bisnis |
+        | Internal | Khayren = founder + artist | Khayren = founder + artist | Identitas penuh |
+
+        **Firewall:** Artist Khayren **tidak pernah** posting "I built
+        Voidlight." Post seperti itu menghancurkan lapisan anonymous-nya.
+    }
+}
