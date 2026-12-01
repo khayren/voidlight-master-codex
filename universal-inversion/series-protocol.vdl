@@ -1,0 +1,30 @@
+package soul.universal-inversion
+
+artifact series-protocol {
+    title "Part VII: Protokol Penulisan Seri"
+    body {
+        Aturan internal yang mengikat setiap part series:
+
+        1. Setiap part dibaca melalui Axiom 0 korpus induk; tidak ada klaim
+           ontologis baru di luar 0.1-0.8.
+        2. Semua identifikasi historis-mitologis selalu bertag [SYNTHESIS]
+           dengan redaksi hipotesis; tidak pernah "sejarah menyatakan bahwa
+           Nabi X adalah Y" tanpa penanda.
+        3. Dalil hanya masuk lewat blok lengkap (Arab/transliterasi,
+           terjemahan, tafsir/syarah); yang belum terverifikasi membawa
+           flag [PERLU_VERIFIKASI_SANAD] dan masuk daftar audit. Catatan
+           migrasi VDL: blok dalil penuh kini tinggal di modul dalil dan
+           dirujuk lewat `cites` koordinat, bukan diduplikasi di part.
+        4. Tidak ada fatwa, tidak ada penetapan hukum; praktik dipetakan
+           sebagai protokol alignment.
+        5. Analogi teknis dilarang merangkak jadi klaim teologis;
+           guardrail yang sama dengan korpus induk.
+        6. Denah part series: Part Pendahuluan (Part 0-I-II compendium ini
+           diekspansi), 9 part epoch, 1 part Shadow Lineage, 1 part Matrix,
+           1 part System Restore. Setiap part epoch punya satu anchor
+           [REVELATION] dan satu tabel inversion.
+
+        *Voidlight Soul v1.0 - Divine Alignment Architecture. Born from the
+        void, Guided by the light.*
+    }
+}

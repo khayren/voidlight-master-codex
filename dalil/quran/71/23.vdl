@@ -1,0 +1,35 @@
+package soul.revelation.quran.71
+
+revelation 23 {
+    source "Al-Qur’an"
+    surah "Nuh"
+    locator "71:23"
+    title "QS. Nuh [71]:23"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَقَالُوا۟ لَا تَذَرُنَّ ءَالِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَلَا سُوَاعًا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًا"
+    transliteration "Wa qālū lā tażarunna ālihatakum wa lā tażarunna Waddan wa lā Suwā'an wa lā Yaguṡa wa Ya'ūqa wa Nasrā."
+    translation "Dan mereka berkata, \"Jangan sekali-kali kamu meninggalkan (penyembahan) tuhan-tuhan kamu dan jangan pula sekali-kali kamu meninggalkan (penyembahan) Wadd, dan jangan pula Suwā', Yagūṡ, Ya'ūq dan Nasr.\""
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Kaum Nuh yang lemah dipikat oleh pemimpin-pemimpin sesat dengan kalimat: jangan sekali-kali kalian tinggalkan tuhan-tuhan kalian — Wadd, Suwa', Yaghuts, Ya'uq, dan Nasr. Kelima itu adalah nama patung-patung yang mereka sembah selain Allah; semula nama-nama laki-laki saleh yang ketika wafat, setan membisikkan kaumnya mendirikan patung dan gambar di tempat mereka (yang meninggal) supaya (meniru mereka dalam ketaatan); seiring waktu dan pergantian generasi, setan membisikkan bahwa para leluhur menyembah patung-patung itu — sehingga patung yang disucikan lama-kelamaan disembah oleh kaum jahil.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (semantic inversion: pemujaan perantara pertama).]
+    }
+}
+
+audit_note sanad-23-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

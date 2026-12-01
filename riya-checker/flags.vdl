@@ -1,0 +1,33 @@
+package soul.riya-checker
+
+artifact flags {
+    title "Red Flags & Green Flags"
+    body {
+        ### Red Flags (Pause & Audit)
+
+        - [ ] Konten mengkritik spiritualitas/keagamaan orang lain (outward energy)
+        - [ ] Butuh audience yang "salah" supaya konten valid
+        - [ ] Dopamine loop: upload → notif → validasi → upload
+        - [ ] Bahasa terlalu puitis/sempurna — tameng dari kejujuran
+        - [ ] Diframe sebagai "dakwah gue" atau "proyek spiritual"
+        - [ ] Menghapus dari internet akan menghapus rasa diri
+        - [ ] Engagement metrics dipakai sebagai feedback ruhani
+        - [ ] Tone "gue paling sadar" — superioritas spiritual
+        - [ ] Revenue/streams sebagai metric "sukses"
+        - [ ] **khayren.codex IG dipakai sebagai funnel/promo untuk Voidlight Music**
+        - [ ] **Snippet diposting untuk "build hype" rilis yang akan datang**
+        - [ ] **Caption memuat "link in bio", "stream now", "full track"**
+
+        ### Green Flags (Clear to Proceed)
+
+        - [ ] Konten bermakna pada zero audience
+        - [ ] Niatnya dokumentasi, bukan mengubah orang
+        - [ ] Ada vulnerability/kerapuhan — tidak sempurna
+        - [ ] Bahasa natural, bukan "lagu rohani template"
+        - [ ] Diframe sebagai artifact, bukan message
+        - [ ] Creator oke jika konten "dilewati" oleh yang tidak butuh
+        - [ ] **khayren.codex IG adalah jendela, bukan corong**
+        - [ ] **B1 dan B2 dipisah oleh niat, bukan cuma platform**
+        - [ ] Selaras dengan Voidlight Seven Laws (lihat section berikut)
+    }
+}

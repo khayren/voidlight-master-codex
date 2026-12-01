@@ -1,0 +1,18 @@
+package soul.universal-inversion
+import soul.universal-inversion.shadow-lineage.*
+
+artifact shadow-lineage {
+    title "Part IV: The Shadow Lineage - Qabil, Samiri, Dajjal"
+    passages [
+        prose {
+            ### 4.1 Satu Pipeline, Tiga Instance
+        },
+        analogy-shadow-lineage-pipeline,
+        synthesis-shadow-lineage-silsilah-teknik,
+        prose {
+            ### 4.2 Dajjal: Instance yang Sudah Dikunci
+        },
+        revelation-hr-muslim-2942-dajjal-terbelenggu,
+        synthesis-dajjal-full-deployment
+    ]
+}

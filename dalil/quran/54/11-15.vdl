@@ -1,0 +1,35 @@
+package soul.revelation.quran.54
+
+revelation 11-15 {
+    source "Al-Qur’an"
+    surah "Al-Qamar"
+    locator "54:11-15"
+    title "QS. Al-Qamar [54]:11-15"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "فَفَتَحْنَآ أَبْوَٰبَ ٱلسَّمَآءِ بِمَآءٍ مُّنْهَمِرٍ، وَفَجَّرْنَا ٱلْأَرْضَ عُيُونًا فَٱلْتَقَى ٱلْمَآءُ عَلَىٰٓ أَمْرٍ قَدْ قُدِرَ، وَحَمَلْنَـٰهُ عَلَىٰ ذَاتِ أَلْوَٰحٍ وَدُسُرٍ، تَجْرِى بِأَعْيُنِنَا جَزَآءً لِّمَن كَانَ كُفِرَ، وَلَقَد تَّرَكْنَـٰهَآ ءَايَةً فَهَلْ مِن مُّدَّكِرٍ"
+    transliteration "Fa fataḥnā abwābas-samā'i bi-mā'in munhamir. Wa fajjarnal-arḍa 'uyūnan faltaqal-mā'u 'alā amrin qad qudir. Wa ḥamalnāhu 'alā żātil-alwāḥi wa dusur. Tajrī bi-a'yuninā jazā'an li-man kāna kufir. Wa laqad taraknāhā āyatan, fa hal min muddakir."
+    translation "Lalu Kami bukakan pintu-pintu langit dengan (menurunkan) air yang tercurah, dan Kami jadikan bumi menyemburkan mata-mata air maka bertemulah (air-air) itu sehinggga (meluap menimbulkan) keadaaan (bencana) yang telah ditetapkan. Dan Kami angkut dia (Nuh) ke atas (kapal) yang terbuat dari papan dan pasak, yang berlayar dengan pemeliharaan (pengawasan) Kami sebagai balasan bagi orang yang telah diingkari (kaumnya). Dan sungguh, kapal itu telah Kami jadikan sebagai tanda (pelajaran). Maka adakah orang yang mau mengambil pelajaran?"
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 11-15):** Pada ayat 11, doa Nuh dikabulkan: pintu-pintu langit dibuka dengan air yang tercurah deras. Pada ayat 12, bumi dipecahkan menyemburkan mata-mata air; air langit dan air bumi bertemu atas ketetapan yang sudah ditakdirkan (bagi kaum yang berbuat syirik). Pada ayat 13, Nuh diangkut ke atas kapal berpapan-papan dan berpasak-pasak. Pada ayat 14, kapal itu berlayar di bawah pengawasan Kami, sebagai balasan bagi orang yang didustakan (Nuh). Pada ayat 15, kapal itu dibiarkan menjadi tanda (pelajaran); adakah orang yang mengambil pelajaran?
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 2: keselamatan kapal Nuh).]
+    }
+}
+
+audit_note sanad-11-15-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

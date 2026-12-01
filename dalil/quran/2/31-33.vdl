@@ -1,0 +1,35 @@
+package soul.revelation.quran.2
+
+revelation 31-33 {
+    source "Al-Qur’an"
+    surah "Al-Baqarah"
+    locator "2:31-33"
+    title "QS. Al-Baqarah [2]:31-33"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَـٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَـٰٓؤُلَآءِ إِن كُنتُمْ صَـٰدِقِينَ، قَالُوا۟ سُبْحَـٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ ۖ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ، قَالَ يَـٰٓـَٔادَمُ أَنۢبِئْهُم بِأَسْمَآئِهِمْ ۖ فَلَمَّآ أَنۢبَأَهُم بِأَسْمَآئِهِمْ قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ غَيْبَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنتُمْ تَكْتُمُونَ"
+    transliteration "Wa 'allama Ādamal-asmā'a kullahā, żumma 'araḍahum 'alal-malā'ikati fa qāla anbi'ūnī bi-asmā'i hā'ulā'i in kuntum ṣādiqīn. Qālū subḥānaka lā 'ilma lanā illā mā 'allamtanā, innaka antal-'alīmul-ḥakīm. Qāla yā Ādamu anbi'hum bi-asmā'ihim, fa lammā anba'ahum bi-asmā'ihim qāla alam aqul lakum innī a'lamu gaibas-samāwāti wal-arḍi wa a'lamu mā tubdūna wa mā kuntum taktumūn."
+    translation "Dan Dia ajarkan kepada Adam nama-nama (benda) semuanya, kemudian Dia perlihatkan kepada para malaikat, seraya berfirman, \"Sebutkan kepada-Ku nama semua benda ini, jika kalian yang benar!\" Mereka menjawab, \"Mahasuci Engkau, tidak ada yang kami ketahui selain apa yang telah Engkau ajarkan kepada kami. Sungguh, Engkaulah Yang Maha Mengetahui, Mahabijaksana.\" Dia (Allah) berfirman, \"Wahai Adam! Beritahukanlah kepada mereka nama-nama itu!\" Setelah dia (Adam) menyebutkan nama-namanya, Dia berfirman, \"Bukankah telah Aku katakan kepada kalian, bahwa Aku mengetahui rahasia langit dan bumi, dan Aku mengetahui apa yang kalian nyatakan dan apa yang kalian sembunyikan?\""
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 31-33):** Pada ayat 31, untuk menunjukkan keistimewaan Adam, Allah mengajarkan kepadanya nama-nama segala sesuatu, lalu memperlihatkan benda-benda itu kepada malaikat dan menantang mereka menyebutkan namanya jika memang mereka lebih berhak dijadikan khalifah. Pada ayat 32, para malaikat mensesucikan Allah dan mengakui: tidak ada ilmu bagi kami selain apa yang Engkau ajarkan; Engkaulah Yang Maha Mengetahui segala urusan makhluk-Mu dan Maha Bijaksana dalam pengaturan-Nya. Pada ayat 33, Allah memerintahkan Adam menyebutkan nama-nama itu; setelah Adam menyebutkannya, Allah menegaskan kepada malaikat bahwa Dia mengetahui yang gaib di langit dan bumi serta yang mereka tampakkan dan sembunyikan.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Adam sebagai penginstal standard definitions).]
+    }
+}
+
+audit_note sanad-31-33-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

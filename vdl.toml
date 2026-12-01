@@ -155,3 +155,135 @@ root = "soul.human-os.final-insight"
 output = "soul/human-os/final-insight.md"
 number_headings = true
 cites = "short"
+
+# ===== Dokumen penuh: module migrasi soul-vault =====
+
+[[build.markdown]]
+root = "soul.riya-checker"
+output = "soul/riya-checker/riya-checker.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion"
+output = "soul/universal-inversion/universal-inversion.md"
+number_headings = true
+cites = "short"
+
+# ===== Per-section: riya-checker =====
+
+[[build.markdown]]
+root = "soul.riya-checker.philosophy"
+output = "soul/riya-checker/philosophy.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.architecture"
+output = "soul/riya-checker/architecture.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.audit-protocols"
+output = "soul/riya-checker/audit-protocols.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.decision-trees"
+output = "soul/riya-checker/decision-trees.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.firewall"
+output = "soul/riya-checker/firewall.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.case-studies"
+output = "soul/riya-checker/case-studies.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.flags"
+output = "soul/riya-checker/flags.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.seven-laws-integration"
+output = "soul/riya-checker/seven-laws-integration.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.sufi-anchors"
+output = "soul/riya-checker/sufi-anchors.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.riya-checker.quick-reference"
+output = "soul/riya-checker/quick-reference.md"
+number_headings = true
+cites = "short"
+
+# ===== Per-section: universal-inversion =====
+
+[[build.markdown]]
+root = "soul.universal-inversion.disclaimer"
+output = "soul/universal-inversion/disclaimer.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.premis-series"
+output = "soul/universal-inversion/premis-series.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.fitrah-clean-os"
+output = "soul/universal-inversion/fitrah-clean-os.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.semantic-inversion"
+output = "soul/universal-inversion/semantic-inversion.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.nine-epochs"
+output = "soul/universal-inversion/nine-epochs.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.shadow-lineage"
+output = "soul/universal-inversion/shadow-lineage.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.entity-mapping"
+output = "soul/universal-inversion/entity-mapping.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.system-restore"
+output = "soul/universal-inversion/system-restore.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.universal-inversion.series-protocol"
+output = "soul/universal-inversion/series-protocol.md"
+number_headings = true
+cites = "short"

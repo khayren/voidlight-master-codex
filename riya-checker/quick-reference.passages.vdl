@@ -1,0 +1,28 @@
+package soul.riya-checker.quick-reference
+
+audit_note changelog-riya-checker {
+    auditor "owner"
+    date "2026-11-30"
+    body {
+        **Changelog Riya Checker Protocol** (section XI dokumen sumber,
+        migrasi dari vault):
+
+        | Versi | Tanggal | Perubahan |
+        |-------|---------|-----------|
+        | v1.0 | 2026-05-02 | Riya Checker awal — 9 section, framework umum |
+        | v2.0 | 2026-05-02 | Integrasi khayren.codex Constitution — 2 Layer, 7 checkpoints |
+        | v3.0 | 2026-05-02 | Penambahan Voidlight Free lane — 2 Layer, 3 Lane |
+        | v4.0 | 2026-05-09 | Model B Semi-Anonymous — 2 Layer, 4 Taxonomy, arsitektur firewall |
+        | v4.1 | 2026-05-09 | **Pemecahan Tax B menjadi B1 (IG Public Archive) dan B2 (Artist Katalog)**. Penambahan firewall cross-contamination. Penegasan "bukan untuk audience ≠ nggak boleh publik." |
+        | v4.2 | 2026-09-12 | Handle rename: khayren.v0 → khayren.codex di seluruh dokumen. |
+
+        **Ratifikasi:** 2026-05-09, oleh Khayren. Status: Active Constitution
+        — Voidlight Vision, Voidlight Music, khayren.codex.
+
+        Catatan migrasi (2026-11-30): dokumen berversi penuh di vault
+        (v4.1 di judul, changelog sampai v4.2 handle-rename); versi module
+        mengikuti judul dokumen sumber, yaitu "4.1", sesuai keputusan owner.
+        Terjemahan penuh Bahasa Indonesia dilakukan saat migrasi ke module
+        ini; istilah teknis protokol dipertahankan dalam bahasa Inggris.
+    }
+}

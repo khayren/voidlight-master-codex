@@ -1,0 +1,73 @@
+package soul.universal-inversion.shadow-lineage
+
+analogy analogy-shadow-lineage-pipeline {
+    body {
+        ```
+        [QABIL]                    [SAMIRI]                     [DAJJAL]
+        Pembangkang pertama        Beta-Tester                  Instance puncak
+        Peradaban materi & benteng Manipulasi ghaib x materi   Sistem global materialis
+        Objek pemujaan pertama     Hukuman "la misas"           Dibelenggu di pulau
+              |                         |                            |
+              +-------------------------+----------------------------+
+                          (satu pipeline kejahatan)
+        ```
+    }
+}
+
+synthesis synthesis-shadow-lineage-silsilah-teknik {
+    cites [
+        soul.revelation.quran.20.88,
+        soul.revelation.quran.20.97,
+        soul.revelation.hadith.muslim.2942
+    ]
+    body {
+        Garis ini bukan silsilah darah melainkan silsilah *teknik*:
+        (1) menjadikan materi pembawa penghormatan, (2) menyuntikkan efek
+        ghaib ke materi, (3) memindahkan endpoint ibadah ke entitas
+        berwujud. Dajjal dibaca sebagai *full deployment* dari ketiganya
+        sekaligus. (Dari [REVELATION] QS. Ta-Ha [20]:88, 20:97 dan pola
+        hadits Muslim 2942.)
+    }
+}
+
+revelation revelation-hr-muslim-2942-dajjal-terbelenggu {
+    cites [soul.revelation.hadith.muslim.2942]
+    body {
+        Hadits riwayat Muslim no. 2942, dari Tamim ad-Dari radhiyallahu
+        'anhu (disampaikan Fatimah bint Qais). Catatan dokumen sumber
+        dipertahankan: nomor, tempat (Kitab al-Fitan), dan substansi
+        terverifikasi via sunnah.com/muslim:2942a, 2942c dan
+        islamqa.info/answers/82643. Matn Arab verbatim dan terjemahan
+        penuh kini ada di modul dalil: soul.revelation.hadith.muslim.2942.
+
+        Isi pokok: Tamim ad-Dari bercerita bahwa ia dan tiga puluh orang
+        dari Lakhm dan Judzam terombang-ambing di laut, tiba di sebuah
+        pulau, bertemu makhluk berbulu lebat bernama al-Jassasah, lalu
+        dibawa kepada seorang laki-laki bertubuh besar yang dibelenggu
+        dengan belenggu besi berat di sebuah biara. Ia bertanya-tanya
+        kepada mereka tentang berbagai keadaan bumi, mengaku sebagai
+        Dajjal, mengabarkan bahwa ia keluar dalam waktu dekat, lalu
+        Rasulullah ﷺ menegaskan kesaksian Tamim itu dan mengingatkan
+        bahwa Dajjal ada di timur.
+
+        Syarah (Shahih Muslim, Kitab al-Fitan): hadits ini adalah sumber
+        autentik bahwa Dajjal, pada masa kenabian, sudah ada dalam kondisi
+        terkurung dan terbelenggu di sebuah pulau, bukan entitas murni
+        mitologis. Poin strukturalnya: kejahatan terbesar akhir zaman tidak
+        datang sebagai gagasan abstrak, melainkan sebagai *instance* dengan
+        kondisi fisik, yang dilepaskan dengan izin Allah pada waktunya.
+        Kebelengguan itu bukan hapus; ia *quarantine*.
+    }
+}
+
+synthesis synthesis-dajjal-full-deployment {
+    body {
+        Serangan Dajjal yang disebut dalam hadits-hadits fitnah
+        (penguasaan rezeki, gugur hujan, surga-neraka palsu yang
+        ditampilkan) dibaca sebagai eskalasi teknik Samiri: bukan lagi
+        satu patung di satu komunitas, tapi satu sistem ekonomi-alam
+        semesta yang seluruh endpoint-nya dialihkan ke dirinya. "Surga dan
+        neraka palsu" adalah versi paling total dari *Interface
+        Redirection*: bahkan akhirat yang dipalsukan.
+    }
+}

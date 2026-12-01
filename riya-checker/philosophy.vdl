@@ -1,0 +1,23 @@
+package soul.riya-checker
+
+artifact philosophy {
+    title "Philosophy"
+    body {
+        > *"Bukan genre, instrumen, atau lirik literal yang menentukan. Yang menentukan adalah: arah energi, niat distribusi, dan kejujuran hati saat karya dibuat."*
+
+        Protokol ini **bukan fatwa** soal medium halal/haram. Protokol ini
+        adalah **audit ruhani** atas kondisi hati yang membawa medium,
+        berpijak pada *Iḥyā' 'Ulūm al-Dīn* karya Al-Ghazali dan tradisi
+        *samā'* sufi.
+
+        **Prinsip inti:**
+
+        - khayren.codex **bukan untuk audience**. Bukan untuk growth.
+          khayren.codex adalah **arsip transformasi**.
+        - Voidlight Music adalah **entitas label/utility** — Khayren ada di
+          dalamnya sebagai artist, bukan sebagai founder yang memamerkan
+          label.
+        - **"Bukan untuk audience" ≠ "nggak boleh publik."** Publik = saksi
+          yang kebetulan lewat, bukan target.
+    }
+}

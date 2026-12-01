@@ -1,0 +1,35 @@
+package soul.revelation.quran.15
+
+revelation 80-84 {
+    source "Al-Qur’an"
+    surah "Al-Hijr"
+    locator "15:80-84"
+    title "QS. Al-Hijr [15]:80-84"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَلَقَدْ كَذَّبَ أَصْحَـٰبُ ٱلْحِجْرِ ٱلْمُرْسَلِينَ، وَءَاتَيْنَـٰهُمْ ءَايَـٰتِنَا فَكَانُوا۟ عَنْهَا مُعْرِضِينَ، وَكَانُوا۟ يَنْحِتُونَ مِنَ ٱلْجِبَالِ بُيُوتًا ءَامِنِينَ، فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُصْبِحِينَ، فَمَآ أَغْنَىٰ عَنْهُم مَّا كَانُوا۟ يَكْسِبُونَ"
+    transliteration "Wa laqad każżaba aṣḥābul-Ḥijril-mursalīn. Wa ātaināhum āyātinā fa kānū 'anhā mu'riḍīn. Wa kānū yanḥitūna minal-jibāli buyūtan āminīn. Fa akhażat-humuṣ-ṣaiḥatu muṣbiḥīn. Fa mā agnā 'anhum mā kānū yaksibūn."
+    translation "Dan sesungguhnya penduduk negeri Hijr benar-benar telah mendustakan para rasul (mereka), dan Kami telah mendatangkan kepada mereka tanda-tanda (kekuasaan) Kami, tetapi mereka selalu berpaling darinya, dan mereka memahat rumah-rumah dari gunung batu, (yang didiami) dengan rasa aman. Kemudian mereka dibinasakan oleh suara keras yang mengguntur pada pagi hari, sehingga tidak berguna bagi mereka, apa yang telah mereka usahakan."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 80-84):** Pada ayat 80, penduduk Wadi al-Hijr (Tsamud) mendustakan para rasul; mendustakan satu nabi berarti mendustakan semua nabi karena semuanya membawa satu agama. Pada ayat 81, Kami datangkan tanda-tanda (termasuk unta betina) yang membuktikan kebenaran Saleh, tetapi mereka berpaling dan tidak mengambil pelajaran. Pada ayat 82, mereka memahat rumah-rumah di gunung dengan rasa aman dari runtuh. Pada ayat 83, suara keras (azab) menimpa mereka pada pagi hari. Pada ayat 84, tidak berguna bagi mereka harta, benteng di gunung, atau kekuatan dan kehormatan yang diberikan kepada mereka.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 3: peradaban pemahat gunung).]
+    }
+}
+
+audit_note sanad-80-84-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

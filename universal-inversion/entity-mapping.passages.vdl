@@ -1,0 +1,33 @@
+package soul.universal-inversion.entity-mapping
+
+synthesis synthesis-entity-mapping-matrix {
+    body {
+        SELURUH tabel ini berstatus hipotesis pola interpretatif, bukan
+        identifikasi historis dan bukan akidah. Fungsi diagnostiknya:
+        mengenali *signature* inversion yang berulang, bukan menetapkan
+        riwayat.
+
+        | Fungsi Struktural | True Source (Tauhid) | Inverted Entity (mitologi) | Signature Pembalikan |
+        |---|---|---|---|
+        | Pencipta | Allah SWT, Al-Ahad (per QS. Al-Ikhlas [112]:1-4) | Tuhan-tuhan purba abstrak/jauh | Didistansikan dari manusia |
+        | Manusia Pertama | Nabi Adam 'alaihissalam, khalifah | Atum, Adapa | Didewakan |
+        | Penjaga Tauhid | Nabi Syits 'alaihissalam | Dewa kekacauan | Label swap: pelindung jadi pengacau |
+        | Pembangkang | Qabil (pembunuh pertama) | Raja yang dikorbankan, dewa kebangkitan | Label swap: pembangkang jadi martir |
+        | Pembawa Ilmu | Nabi Idris 'alaihissalam | Dewa pengetahuan | Nabi jadi dewa |
+        | Pemberi Rahmat | Rahmat Allah | Dewa sihir pemberi teknologi | Rahmat di-rebrand jadi ilmu terlarang |
+        | Keadilan | Sifat Jalal Allah | Tuhan yang kejam & benci manusia | Keadilan dicitrakan sebagai kekejaman |
+        | Objek Langit | Ciptaan Allah (per QS. An-Najm [53]:49) | Bintang pencerahan | Proxy ibadah |
+        | Manipulator Ghaib | Iblis, jin kafir | Dewi sihir | Sihir menggantikan mukjizat |
+        | Beta-Tester | Samiri | Pembuat patung ibadah | Ghaib x materi |
+        | Full Deployment | Dajjal | Figur fitnah akhir zaman | Sistem global |
+    }
+}
+
+analogy analogy-entity-mapping-kamus {
+    body {
+        Tabel ini adalah kamus penerjemah dua arah: saat membaca mitologi,
+        terjemahkan fungsinya ke struktur Tauhid yang dibalik; saat membaca
+        wahyu, cek fungsinya tidak terbalik di pemahaman kita sendiri.
+        Yang dipetakan adalah *fungsi*, bukan *identitas pribadi*.
+    }
+}

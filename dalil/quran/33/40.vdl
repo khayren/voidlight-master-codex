@@ -1,0 +1,35 @@
+package soul.revelation.quran.33
+
+revelation 40 {
+    source "Al-Qur’an"
+    surah "Al-Ahzab"
+    locator "33:40"
+    title "QS. Al-Ahzab [33]:40"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍ مِّن رِّجَالِكُمْ وَلَـٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًا"
+    transliteration "Mā kāna Muḥammadun abā aḥadin mir-rijālikum wa lākin rasūlallāhi wa khātaman-nabiyyīn, wa kānallāhu bi-kulli syai'in 'alīmā."
+    translation "Muhammad itu bukanlah bapak dari seseorang di antara kamu, tetapi dia adalah utusan Allah dan penutup para nabi. Dan Allah Maha Mengetahui segala sesuatu."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Muhammad bukan bapak dari seseorang di antara kalian (ayah bagi laki-laki kalian), melainkan rasul Allah dan penutup para nabi: tidak ada kenabian setelahnya sampai hari kiamat. Allah Maha Mengetahui segala perbuatan kalian.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 9: tidak ada patch baru setelah release final).]
+    }
+}
+
+audit_note sanad-40-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

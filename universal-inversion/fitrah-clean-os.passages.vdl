@@ -1,0 +1,66 @@
+package soul.universal-inversion.fitrah-clean-os
+
+revelation revelation-mitsaq-alast-7-172-173 {
+    cites [soul.revelation.quran.7.172-173]
+    body {
+        QS. Al-A'raf [7]:172-173 — Mitsaq Alast: kesaksian fitrah diambil
+        dari seluruh keturunan Adam ("Alastu bi rabbikum?" - "Balā
+        syahidnā"). Blok dalil penuh (Arab Uthmani, transliterasi,
+        terjemahan Kemenag, ringkasan Al-Muyassar) ada di modul dalil:
+        soul.revelation.quran.7.172-173.
+
+        Komentar tafsir (dokumen sumber, parafrase Ibnu Katsir — flag
+        [PERLU_VERIFIKASI_SANAD] pada dokumen sumber dipertahankan untuk
+        parafrase ini; ringkasan Al-Muyassar hasil fetch verbatim ada di
+        modul dalil): ayat menjelaskan pengambilan mitsaq dari Bani Adam;
+        Allah memunculkan seluruh dzurriyyat dari punggung para leluhur
+        mereka, lalu mengambil kesaksian dengan firman "Alastu bi
+        rabbikum?" dan mereka menjawab "Balā syahidna". Ibnu Katsir
+        mengutip hadits Ibnu Abbas bahwa kesaksian itu diambil dari
+        punggung Adam. Jawaban yang dipakai bukan "na'am" biasa melainkan
+        "syahidna": jawaban itu sendiri berstatus kesaksian. Tujuannya
+        eksplisit: menutup dua dalih di hari kiamat, yaitu dalih tidak
+        tahu dan dalih mewarisi syirik leluhur.
+    }
+}
+
+synthesis synthesis-fitrah-config-bawaan {
+    body {
+        Ini fondasi seluruh series: setiap manusia dibangun dengan *config*
+        bawaan yang sudah mengakui Sang Source. Tidak ada yang butuh
+        "diberi tahu" untuk pertama kalinya, hanya butuh di-*remind*. Itu
+        sebabnya Al-Qur'an dinamai *dzikr* (pengingat), bukan sekadar
+        *ta'lim* (pengajaran). Sistem operasi dasarnya murni; korupsinya
+        selalu di layer runtime.
+    }
+}
+
+revelation revelation-status-khalifah-2-30 {
+    cites [soul.revelation.quran.2.30]
+    body {
+        QS. Al-Baqarah [2]:30 — penetapan status asal manusia sebagai
+        khalifah di bumi. Blok dalil penuh ada di modul dalil:
+        soul.revelation.quran.2.30.
+
+        Komentar tafsir (dokumen sumber, parafrase Ibnu Katsir — flag
+        [PERLU_VERIFIKASI_SANAD] dokumen sumber dipertahankan): malaikat
+        bertanya karena pengalaman — sebelum Adam, penghuni bumi dari
+        kalangan jin telah merusaknya. Jawaban Allah menegaskan bahwa dari
+        keturunan Adam akan lahir kebaikan yang tidak mereka ketahui: para
+        nabi, para wali, dan para ahli kesaksian. Ayat ini menetapkan
+        status asal manusia: khalifah, pengelola, bukan produk kebetulan
+        dan bukan properti pihak ketiga.
+    }
+}
+
+synthesis synthesis-status-khalifah-target-inversion {
+    body {
+        Status khalifah inilah target utama pembalikan. Inversion tidak
+        butuh membunuh manusia; cukup menggeser statusnya: dari khalifah
+        yang berdaulat di hadapan Allah menjadi entitas yang merasa
+        diperbudak oleh kekuatan lain, dikendalikan pihak lain, atau
+        (versi ekstremnya) diperbudak oleh materinya sendiri. Gagalnya
+        adalah memutus *direct connection* antara qalb dan Allah, lalu
+        menjual kembali koneksinya lewat perantara-perantara palsu.
+    }
+}

@@ -1,0 +1,79 @@
+package soul.universal-inversion
+import soul.universal-inversion.nine-epochs.*
+
+artifact nine-epochs {
+    title "Part III: Sembilan Epoch - Arc Sejarah Seri"
+    passages [
+        prose {
+            ### 3.0 Arc Overview
+
+            Series membagi sejarah risalah ke dalam sembilan epoch. Setiap
+            epoch punya dua lapis: **Dev Team** (rasul dan risalah, dengan
+            anchor wahyu yang eksplisit) dan **Inversion** (pembalikan yang
+            terekam di mitologi, dibaca sebagai hipotesis pola).
+
+            | Epoch | Nama Arc | Dev Team (anchor [REVELATION]) | Vektor Inversion ([SYNTHESIS] hipotesis) |
+            |---|---|---|---|
+            | 1 | Root Installation | Adam, Syits, Idris | Pemujaan leluhur pertama |
+            | 2 | The Hard Reset | Nuh, banjir | Mitologi pascabanjir (Anunnaki) |
+            | 3 | Tech-Giants | Hud ('Ad), Saleh (Tsamud) | Degradasi peradaban cipta ke pemujaan alam |
+            | 4 | Patriarch & Branching | Ibrahim, Luth, Ismail, Ishaq | Fragmentasi nama (Brahma, Shangdi) |
+            | 5 | Egyptian OS & Law | Yusuf, Syuaib, Musa, Harun | Anak Lembu Emas (Samiri), kultus Firaun |
+            | 6 | Golden Age of Governance | Daud, Sulaiman | Geser fokus dari Tauhid ke pemujaan alam (Shinto purba) |
+            | 7 | Axial Age | Ilyas, Ilyasa, Yunus, Uzair | Kultus "anak Allah" (Uzair); kebijaksanaan terputus dari Source |
+            | 8 | Spiritual Heart Update | Zakaria, Yahya, Isa | Overlay Trinitas |
+            | 9 | Final Deployment | Muhammad ﷺ | Sisa-sisa inversion yang dibatalkan eksplisit |
+        },
+        prose {
+            ### 3.1 EPOCH 1: Root Installation
+        },
+        revelation-standard-definitions-2-31-33,
+        synthesis-epoch-1-root-installation,
+        synthesis-epoch-1-ancestor-worship,
+        prose {
+            ### 3.2 EPOCH 2: The Hard Reset
+        },
+        revelation-banjir-nuh-11-36-48-54-11-15,
+        analogy-system-wipe-planet,
+        synthesis-epoch-2-anunnaki,
+        prose {
+            ### 3.3 EPOCH 3 dan 4: Tech-Giants dan Branching
+        },
+        revelation-ad-tsamud-89-6-8-7-73-79-15-80-84,
+        synthesis-epoch-3-4-branching,
+        prose {
+            ### 3.4 EPOCH 5: Egyptian OS, Law Module, dan Samiri
+        },
+        revelation-putusan-samiri-20-97,
+        synthesis-epoch-5-samiri-beta-tester,
+        synthesis-epoch-5-akhenaten,
+        prose {
+            ### 3.5 EPOCH 6: Golden Age of Governance
+        },
+        revelation-kekuasaan-daud-sulaiman-38-30-40-34-12-14,
+        synthesis-epoch-6-shinto-purba,
+        prose {
+            ### 3.6 EPOCH 7: Axial Age dan Uzair
+        },
+        revelation-uzair-anak-allah-9-30,
+        synthesis-epoch-7-dying-god-axial,
+        prose {
+            ### 3.7 EPOCH 8: Spiritual Heart Update
+        },
+        revelation-misi-isa-4-171-5-116-117-4-157,
+        analogy-spiritual-heart-update,
+        synthesis-epoch-8-overlay-trinitas,
+        prose {
+            ### 3.8 EPOCH 9: Final Deployment / The Great Merge
+        },
+        revelation-dokumentasi-terproteksi-15-9,
+        synthesis-epoch-9-the-great-merge,
+        revelation-khaataman-nabiyyeen-33-40,
+        prose {
+            QS. Al-Ahzab [33]:40 menutup barisan: "wa Khaataman Nabiyyeen"
+            (Dia adalah penutup para nabi). Tidak ada nabi setelah yang
+            terakhir, sehingga tidak akan ada *patch* baru; sistem
+            beroperasi pada *release* final sampai akhir waktu.
+        }
+    ]
+}

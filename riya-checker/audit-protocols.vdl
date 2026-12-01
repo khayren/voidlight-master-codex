@@ -1,0 +1,111 @@
+package soul.riya-checker
+
+artifact audit-protocols {
+    title "Audit Protocols"
+    body {
+        ### Taxonomy A — khayren.codex (Arsip Pribadi)
+
+        **Audit: NONE**
+
+        Ini jurnal lokal, diary, voice memo, catatan pribadi. Tanpa
+        distribusi. Tanpa audience. Tanpa audit.
+
+        **Trigger:** kejelasan emosi, insight yang selesai, milestone
+        pribadi.
+        **Storage:** local drive, private git repo, tidak di-cloud-sync ke
+        publik.
+
+        ### Taxonomy B1 — khayren.codex IG (Public Archive Interface)
+
+        **6 Pertanyaan — SEMUA harus YES untuk posting**
+
+        | # | Pertanyaan | Kalau NO |
+        |---|------------|----------|
+        | 1 | **5-Year Test:** *"Akankah aku masih ingin membaca/mendengar ini 5 tahun lagi?"* | → DRAFT atau DROP |
+        | 2 | **Archive Match:** Apakah ini masuk 🏗 Build / 🎵 Sonic / 🕌 Tafsir saja? | → DROP |
+        | 3 | **Exclusion Hit:** Apakah ini melanggar Section VI Constitution (repost, reaction, tips, quote tanpa reframing, daily life, politik, keluarga tanpa konteks)? | → DROP |
+        | 4 | **0-Audience Test:** *"Kalau zero likes, zero comments, zero recognition, apakah aku masih ingin ini ada?"* | → KEEP PRIVATE |
+        | 5 | **Outward Energy:** *"Apakah ini butuh orang lain 'salah' supaya valid?"* (nyindir, dakwah, menggurui) | → Audit ekstra atau KEEP PRIVATE |
+        | 6 | **CTA / Promo Check:** *"Apakah aku memakai ini untuk menarik traffic ke Voidlight Music / EP / product?"* | → DROP — pelanggaran konstitusi |
+
+        **Filter tambahan (khayren.codex Constitution):**
+
+        - No hybrid archive. Satu post = satu pilar.
+        - No engagement bait (poll, "komen kalau setuju", dll.)
+        - No face reveal kecuali eksplisit soal presence/kehadiran.
+        - Maksimal 1 post per hari. Minimal 1 per week jika ada material.
+        - **Silence is better than filler.**
+        - **Blind metrics.** Professional Dashboard OFF. Insight OFF.
+
+        **Struktur caption:**
+
+        ```
+        [Hook — 1 baris, no clickbait]
+        [Body — paragraf padat, anggap pembaca bisa handle]
+        [No hashtag atau maksimal 1: #arsipvoidlight]
+        [No CTA — no "link in bio", no "full track di bio", no "stream now"]
+        ```
+
+        **Framing:**
+        *"Ini arsip fase gue. Bukan dakwah. Bukan pamer. Bukan promo. Cuma arsip yang kebetulan lo lihat."*
+
+        ### Taxonomy B2 — Khayren Artist (Under Voidlight Music)
+
+        **6 Pertanyaan — SEMUA harus YES untuk rilis**
+
+        | # | Pertanyaan | Kalau NO |
+        |---|------------|----------|
+        | 1 | **5-Year Test:** *"Akankah aku masih ingin ini ada 5 tahun lagi?"* | → DRAFT atau DROP |
+        | 2 | **Archive Match:** Apakah ini masuk 🎵 Sonic (sebagai katalog artist)? | → DROP |
+        | 3 | **Exclusion Hit:** Apakah ini melanggar larangan cross-contamination komersial/rohani? | → DROP |
+        | 4 | **0-Audience Test:** *"Kalau zero streams, zero playlisting, apakah aku masih ingin ini rilis?"* | → KEEP PRIVATE |
+        | 5 | **Outward Energy:** *"Apakah ini butuh orang lain 'salah' supaya valid?"* | → Audit ekstra atau pindah ke Tax C |
+        | 6 | **Recognition Need:** *"Apakah aku butuh orang tahu ini 'karya Khayren'?"* | → DRAFT atau pindah ke Tax C |
+
+        **Perbedaan dari B1:**
+
+        - B1 = **snippet/archive moment** (Reel 30-60 detik, carousel lirik,
+          single image).
+        - B2 = **katalog penuh** (track, EP, album) di bawah Voidlight Music.
+        - Relasi audience B1 = **menyaksikan transformasi**.
+        - Relasi audience B2 = **mengonsumsi karya**.
+        - Keduanya Tax B (Strict Riya), tetapi **eksekusi dan intent
+          platformnya berbeda**.
+
+        ### Taxonomy C — AI Persona (Attachment Audit)
+
+        **1 pertanyaan saja**
+
+        > *"Apakah aku masih melacak performance, download count, atau engagement untuk rilis ini?"*
+
+        - **YES** → 🔴 Attachment tinggi. Jangan rilis. Periksa ulang niat.
+        - **NO** → 🟢 Rilis sebagai utility. Zero tracking. Zero metrics.
+
+        **Aturan:**
+
+        - Copyright free. Tanpa atribusi wajib.
+        - Tanpa nama Khayren menempel.
+        - Konten general/abstrak diutamakan daripada personal-critical.
+        - Kalau konten spiritual-critical (gaya "Pedagang Sorga"), lirik
+          wajib **di-abstraksi** — tanpa kutipan sufi eksplisit, tanpa hadits
+          eksplisit, tanpa tone preachy.
+        - Tone: cheeky, Gen Z, universal. Bukan "I am deep."
+
+        ### Taxonomy D — Commercial (Business Integrity Audit)
+
+        **3 pertanyaan**
+
+        | # | Pertanyaan | Tujuan |
+        |---|------------|--------|
+        | 1 | **Value Test:** *"Apakah ini menyelesaikan masalah atau memberi value ke pembeli, atau cuma memuaskan ego?"* | Memastikan product-market fit, bukan brand flexing |
+        | 2 | **Scale Test:** *"Apakah aku scaling karena ada demand, atau karena aku ingin jadi 'musisi komersial'?"* | Meaning precedes scale (Law III) |
+        | 3 | **Embedded Test:** *"Apakah inner work-ku tetap jalan meskipun revenue naik atau turun?"* | Revenue ≠ self-worth (Law VI) |
+
+        **Aturan:**
+
+        - Lirik general. Tanpa konten spiritual-critical di produk komersial.
+        - No lifestyle flexing (studio mahal, gear, dll.) sebagai konten.
+        - Pricing berbasis value yang diberikan, bukan "apa yang layak untuk
+          Khayren".
+    }
+}

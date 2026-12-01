@@ -1,0 +1,35 @@
+package soul.revelation.quran.7
+
+revelation 73-79 {
+    source "Al-Qur’an"
+    surah "Al-A'raf"
+    locator "7:73-79"
+    title "QS. Al-A'raf [7]:73-79"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ قَدْ جَآءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ ۖ هَـٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةً ۖ فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌ، وَٱذْكُرُوٓا۟ إِذْ جَعَلَكُمْ خُلَفَآءَ مِنۢ بَعْدِ عَادٍ وَبَوَّأَكُمْ فِى ٱلْأَرْضِ تَتَّخِذُونَ مِن سُهُولِهَا قُصُورًا وَتَنْحِتُونَ ٱلْجِبَالَ بُيُوتًا ۖ فَٱذْكُرُوٓا۟ ءَالَآءَ ٱللَّهِ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ، قَالَ ٱلْمَلَأُ ٱلَّذِينَ ٱسْتَكْبَرُوا۟ مِن قَوْمِهِۦ لِلَّذِينَ ٱسْتُضْعِفُوا۟ لِمَنْ ءَامَنَ مِنْهُمْ أَتَعْلَمُونَ أَنَّ صَـٰلِحًا مُّرْسَلٌ مِّن رَّبِّهِۦ ۚ قَالُوٓا۟ إِنَّا بِمَآ أُرْسِلَ بِهِۦ مُؤْمِنُونَ، قَالَ ٱلَّذِينَ ٱسْتَكْبَرُوٓا۟ إِنَّا بِٱلَّذِىٓ ءَامَنتُم بِهِۦ كَـٰفِرُونَ، فَعَقَرُوا۟ ٱلنَّاقَةَ وَعَتَوْا۟ عَنْ أَمْرِ رَبِّهِمْ وَقَالُوا۟ يَـٰصَـٰلِحُ ٱئْتِنَا بِمَا تَعِدُنَآ إِن كُنتَ مِنَ ٱلْمُرْسَلِينَ، فَأَخَذَتْهُمُ ٱلرَّجْفَةُ فَأَصْبَحُوا۟ فِى دَارِهِمْ جَـٰثِمِينَ، فَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰقَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَالَةَ رَبِّى وَنَصَحْتُ لَكُمْ وَلَـٰكِن لَّا تُحِبُّونَ ٱلنَّـٰصِحِينَ"
+    transliteration "Wa ilā Tsamūda akhāhum Ṣāliḥā, qāla yā qaumi'budullāha mā lakum min ilāhin gairuhū, qad jā'atkum baiyyatun min rabbikum, hāżihī nāqatullāhi lakum āyah, fa żarūhā ta'kul fī arḍillāhi wa lā tamasūhā bisū'in fa ya'khużakum 'ażābun alīm. Wa żkurū iż ja'alakum khulafā'a min ba'di 'Ādin wa bawwa'akum fil-arḍi tattaḡidzūna min suhūlihā quṣūran wa tanḥitūnal-jibāla buyūtā, fa żkurū ālā'allāhi wa lā ta'tsau fil-arḍi mufsidīn. Qālal-mala'ulladzinas-takbarū min qaumihii lil-ladzinas-tuḍ'ifū liman āmana minhum ata'lamūna anna Ṣāliḥan mursalan min rabbih, qālū innā bimā ursila bihī mu'minūn. Qālal-ladzinas-takbarū innā billażī āmantum bihī kāfirūn. Fa 'aqarun-nāqah wa 'atau 'an amri rabbihim wa qālū yā Ṣāliḥu i'tinā bimā ta'idunā in kunta minal-mursalīn. Fa akhażat-humur-rajfah fa aṣbaḥū fī dārihim jātsimīn. Fa tawallā 'anhum wa qāla yā qaumi laqad ablaghtukum risālata rabbī wa naṣahtu lakum wa lākin lā tuḥibbūnan-nāṣiḥīn."
+    translation "Dan kepada kaum Samud (Kami utus) saudara mereka Saleh. Dia berkata, \"Wahai kaumku! Sembahlah Allah! Tidak ada tuhan (sembahan) bagimu selain Dia. Sesungguhnya telah datang kepadamu bukti yang nyata dari Tuhanmu. Ini (seekor) Unta betina dari Allah sebagai tanda untukmu. Biarkanlah ia makan di bumi Allah, janganlah disakiti, nanti akibatnya kamu akan mendapatkan siksaan yang pedih.\" Dan ingatlah ketika Dia menjadikan kamu khalifah-khalifah setelah kaum 'Ad dan menempatkan kamu di bumi. Di tempat yang datar kamu dirikan istana-istana dan di bukit-bukit kamu pahat menjadi rumah-rumah. Maka ingatlah nikmat-nikmat Allah dan janganlah kamu membuat kerusakan di bumi. Pemuka-pemuka yang menyombongkan diri berkata kepada orang-orang yang dianggap lemah, yaitu orang-orang yang telah beriman di antara kaumnya, \"Tahukah kamu bahwa Saleh adalah seorang Rasul dari Tuhannya?\" Mereka menjawab, \"Sesungguhnya kami percaya kepada apa yang disampaikannya.\" Orang-orang yang menyombongkan diri berkata, \"Sesungguhnya kami mengingkari apa yang kamu percayai.\" Kemudian mereka sembelih unta betina itu, dan berlaku angkuh terhadap perintah Tuhannya. Mereka berkata, \"Wahai Saleh! Buktikanlah ancaman kamu kepada kami, jika benar engkau termasuk salah seorang rasul.\" Lalu datanglah gempa menimpa mereka, dan mereka pun mati bergelimpangan di dalam reruntuhan rumah mereka. Kemudian dia (Saleh) pergi meninggalkan mereka sambil berkata, \"Wahai kaumku! Sungguh, aku telah menyampaikan amanat Tuhanku kepadamu dan aku telah menasihati kamu. Tetapi kamu tidak menyukai orang yang memberi nasehat.\""
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 73-79):** Pada ayat 73, kepada Tsamud diutus saudara mereka Saleh: sembahlah Allah, tidak ada tuhan selain Dia; telah datang bukti nyata dari Tuhan — unta betina dari Allah sebagai tanda — biarkan ia makan di bumi Allah dan jangan disakiti agar tidak ditimpa azab pedih. Pada ayat 74, mereka diingatkan bahwa Allah menjadikan mereka pengganti kaum 'Ad dan menempatkan mereka di bumi: di dataran mereka membangun istana dan di gunung mereka memahat rumah; ingatlah nikmat Allah dan jangan berbuat kerusakan. Pada ayat 75, pemuka yang sombong bertanya kepada orang-orang lemah yang beriman apakah mereka yakin Saleh diutus Tuhannya; para mukmin menjawab bahwa mereka beriman kepada apa yang dibawa (dutuskan) Saleh. Pada ayat 76, golongan sombong itu menolak: kami mengingkari apa yang kalian percayai. Pada ayat 77, mereka menyembelih unta itu dengan menganggap remeh ancaman Saleh, angkuh terhadap perintah Tuhan, dan menantang Saleh mendatangkan ancamannya jika memang rasul. Pada ayat 78, gempa dahsyat menimpa mereka sehingga mati bergelimpangan di rumah-rumah mereka. Pada ayat 79, Saleh berpaling dari mereka dan berkata: aku telah menyampaikan risalah Tuhanku dan menasihati kalian, tetapi kalian tidak menyukai pemberi nasihat.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 3: kaum Tsamud dan degradasi peradaban).]
+    }
+}
+
+audit_note sanad-73-79-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

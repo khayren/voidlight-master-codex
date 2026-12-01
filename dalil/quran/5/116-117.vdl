@@ -1,0 +1,35 @@
+package soul.revelation.quran.5
+
+revelation 116-117 {
+    source "Al-Qur’an"
+    surah "Al-Ma'idah"
+    locator "5:116-117"
+    title "QS. Al-Ma'idah [5]:116-117"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَإِذْ قَالَ ٱللَّهُ يَـٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَـٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَـٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّـٰمُ ٱلْغُيُوبِ، مَا قُلْتُ لَهُمْ إِلَّا مَآ أَمَرْتَنِى بِهِۦٓ أَنِ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۚ وَكُنتُ عَلَيْهِمْ شَهِيدًا مَّا دُمْتُ فِيهِمْ ۖ فَلَمَّا تَوَفَّيْتَنِى كُنتَ أَنتَ ٱلرَّقِيبَ عَلَيْهِمْ ۚ وَأَنتَ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ"
+    transliteration "Wa iż qālallāhu yā 'Īsabna Maryama a-anta qulta lin-nāsit-takhidzūnī wa ummiya ilāhaini min dūnillāh, qāla subḥānaka mā yakūnu lī an aqūla mā laisa lī biḥaqq, in kuntu qultuhū fa qad 'alimtah, ta'lamu mā fī nafsī wa lā a'lamu mā fī nafsik, innaka anta 'allāmul-guyūb. Mā qultu lahum illā mā amartanī bihī ani'budullāha rabbī wa rabbakum, wa kuntu 'alaihim syahīdan mā dumtu fīhim, fa lammā tawaffaitanī kunta antar-raqība 'alaihim, wa anta 'alā kulli syai'in syahīd."
+    translation "Dan (ingatlah) ketika Allah berfirman, \"Wahai Isa putra Maryam! Engkaukah yang mengatakan kepada orang-orang, Jadikanlah aku dan ibuku sebagai dua Tuhan selain Allah?\" (Isa) menjawab, \"Maha Suci Engkau, tidak patut bagiku mengatakan apa yang bukan hakku. Jika aku pernah mengatakannya tentulah Engkau telah mengetahuinya. Engkau mengetahui apa yang ada pada diriku dan aku tidak mengetahui apa yang ada pada-Mu. Sungguh, Engkaulah Yang Maha Mengetahui segala yang gaib.\" Aku tidak pernah mengatakan kepada mereka kecuali apa yang Engkau perintahkan kepadaku (yaitu), \"Sembahlah Allah, Tuhanku dan Tuhanmu,\" dan aku menjadi saksi terhadap mereka, selama aku berada di tengah-tengah mereka. Maka setelah Engkau mewafatkan aku, Engkaulah yang mengawasi mereka. Dan Engkaulah Yang Maha Menyaksikan atas segala sesuatu."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 116-117):** Pada ayat 116, Allah tanya kepada Isa pada hari kiamat apakah ia yang menyuruh orang menjadikan dirinya dan ibunya dua tuhan selain Allah; Isa menjawab dengan mensesucikan Allah: tidak patut bagiku mengatakan yang bukan hakku; kalau aku berkata demikian pasti Engkau mengetahuinya; Engkau mengetahui isi diriku dan aku tidak mengetahui isi diri-Mu; Engkaulah Yang Maha Mengetahui segala gaib. Pada ayat 117, Isa menjelaskan bahwa ia hanya mengatakan apa yang diperintahkan Allah — sembahlah Allah, Tuhanku dan Tuhan kalian — dan ia menjadi saksi atas mereka selama berada di tengah mereka; setelah Allah mewafatkannya, Allah-lah pengawas mereka, dan Allah atas segala sesuatu adalah saksi.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 8: penafian Isa atas pemujaan dirinya dan ibunya).]
+    }
+}
+
+audit_note sanad-116-117-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

@@ -1,0 +1,35 @@
+package soul.revelation.quran.34
+
+revelation 12-14 {
+    source "Al-Qur’an"
+    surah "Saba'"
+    locator "34:12-14"
+    title "QS. Saba' [34]:12-14"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَلِسُلَيْمَـٰنَ ٱلرِّيحَ غُدُوُّهَا شَهْرٌ وَرَوَاحُهَا شَهْرٌ ۖ وَأَسَلْنَا لَهُۥ عَيْنَ ٱلْقِطْرِ ۖ وَمِنَ ٱلْجِنِّ مَن يَعْمَلُ بَيْنَ يَدَيْهِ بِإِذْنِ رَبِّهِۦ ۖ وَمَن يَزِغْ مِنْهُمْ عَنْ أَمْرِنَا نُذِقْهُ مِنْ عَذَابِ ٱلسَّعِيرِ، يَعْمَلُونَ لَهُۥ مَا يَشَآءُ مِن مَّحَـٰرِيبَ وَتَمَـٰثِيلَ وَجِفَانٍ كَٱلْجَوَابِ وَقُدُورٍ رَّاسِيَـٰتٍ ۚ ٱعْمَلُوٓا۟ ءَالَ دَاوُۥدَ شُكْرًا ۚ وَقَلِيلٌ مِّنْ عِبَادِىَ ٱلشَّكُورُ، فَلَمَّا قَضَيْنَا عَلَيْهِ ٱلْمَوْتَ مَا دَلَّهُمْ عَلَىٰ مَوْتِهِۦٓ إِلَّا دَآبَّةُ ٱلْأَرْضِ تَأْكُلُ مِنسَأَتَهُۥ ۖ فَلَمَّا خَرَّ تَبَيَّنَتِ ٱلْجِنُّ أَن لَّوْ كَانُوا۟ يَعْلَمُونَ ٱلْغَيْبَ مَا لَبِثُوا۟ فِى ٱلْعَذَابِ ٱلْمُهِينِ"
+    transliteration "Wa li-Sulaimānar-rīḥu guduwuhā syahrun wa rawāḥuhā syahrun, wa asalnā lahū 'ainal-qiṭr, wa minal-jinni mai ya'malu baina yadaihi bi-iżni rabbih, wa mai yaziḡ minhum 'an amrinā nużiqhu min 'ażābis-sa'īr. Ya'malūna lahū mā yasā'u min maḥārība wa tamātsīla wa jifānin kal-jawābi wa qudūrin rāsiyāt, i'malū āla Dāwūda syukrā, wa qalīlun min 'ibādisy-syakūr. Fa lammā qaḍainā 'alaihil-mauta mā dallahum 'alā mautihī illā dābbatul-arḍi ta'kulu mins-a'tahū, fa lammā kharra tabayyanatil-jinnu allau kānū ya'lamūnal-gaiba mā labiṡū fil-'ażābil-muhīn."
+    translation "Dan Kami (tundukkan) angin bagi Sulaiman, yang perjalanannya pada waktu pagi sama dengan perjalanan sebulan dan perjalanannya pada waktu sore sama dengan perjalanan sebulan (pula) dan Kami alirkan cairan tembaga baginya. Dan sebagian dari jin ada yang bekerja di hadapannya (di bawah kekuasaannya) dengan izin Tuhannya. Dan siapa yang menyimpang di antara mereka dari perintah Kami, Kami rasakan kepadanya azab neraka yang apinya menyala-nyala. Mereka (para jin itu) bekerja untuk Sulaiman sesuai dengan apa yang dikehendakinya di antaranya (membuat) gedung-gedung yang tinggi, patung-patung, piring-piring yang (besarnya) seperti kolam dan periuk-periuk yang tetap (berada di atas tungku). Bekerjalah wahai keluarga Dawud untuk bersyukur (kepada Allah). Dan sedikit sekali dari hamba-hamba-Ku yang bersyukur. Maka ketika Kami telah menetapkan kematian atasnya (Sulaiman), tidak ada yang menunjukkan kepada mereka kematiannya itu kecuali rayap yang memakan tongkatnya. Maka ketika dia telah tersungkur, tahulah jin itu bahwa sekiranya mereka mengetahui hal yang gaib tentu mereka tidak menetap dalam siksa yang menghinakan."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 12-14):** Pada ayat 12, angin ditundukkan bagi Sulaiman: perjalanannya pagi hari dan sore hari masing-masing setara sebulan perjalanan biasa; cairan tembaga dialirkan baginya; sebagian jin bekerja di hadapannya dengan izin Tuhannya, dan siapa yang menyimpang dari perintah Kami akan Kami rasakan azab Sa'ir. Pada ayat 13, jin-jin itu membuat bagi Sulaiman apa yang dikehendakinya: bangunan ibadah, patung-patung, piring besar seperti kolam, dan periuk tetap; Kami perintahkan keluarga Daud bersyukur — dan sedikit hamba-Ku yang bersyukur. Pada ayat 14, ketika kematian ditetapkan atas Sulaiman, tidak ada yang menunjukkan kematiannya kepada jin itu kecuali rayap yang memakan tongkat sandarannya; setelah ia tersungkur, jin-jin sadar bahwa seandainya mereka mengetahui yang gaib, mereka tidak akan tetap dalam azab yang menghinakan.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 6: kekuasaan Sulaiman atas jin).]
+    }
+}
+
+audit_note sanad-12-14-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

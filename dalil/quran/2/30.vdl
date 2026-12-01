@@ -1,0 +1,35 @@
+package soul.revelation.quran.2
+
+revelation 30 {
+    source "Al-Qur’an"
+    surah "Al-Baqarah"
+    locator "2:30"
+    title "QS. Al-Baqarah [2]:30"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "وَإِذْ قَالَ رَبُّكَ لِلْمَلَـٰٓئِكَةِ إِنِّى جَاعِلٌ فِى ٱلْأَرْضِ خَلِيفَةً ۖ قَالُوٓا۟ أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا وَيَسْفِكُ ٱلدِّمَآءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ ۖ قَالَ إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ"
+    transliteration "Wa iż qāla rabbuka lil-malā'ikati innī jā'ilun fil-arḍi khalīfah, qālū ataj'alu fīhā mai yufsidu fīhā wa yasfikud-dimā'a, wa naḥnu nusabbihu bihamdika wa nuqaddisu laka, qāla innī a'lamu mā lā ta'lamūn."
+    translation "Dan (ingatlah) ketika Tuhanmu berfirman kepada para Malaikat, \"Aku hendak menjadikan khalifah di bumi\". Mereka berkata, \"Apakah Engkau hendak menjadikan orang yang merusak dan menumpahkan darah di sana, sedangkan kami bertasbih memuji-Mu dan menyucikan nama-Mu?\" Dia berfirman, \"Sungguh, Aku mengetahui apa yang tidak kalian ketahui.\""
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Allah kabarkan kepada malaikat akan menjadikan di bumi kaum yang saling menggantikan untuk memakmurkannya. Para malaikat bertanya — berdasar pengalaman bahwa penghuni bumi sebelumnya (dari kalangan jin) merusak bumi dan menumpahkan darah dengan zalim dan permusuhan — mengapa Dia hendak menciptakan makhluk yang demikian, padahal mereka bertasbih dan mensucikan nama-Nya. Allah menjawab: Sesungguhnya Aku mengetahui kemaslahatan dalam penciptaan mereka yang tidak kalian ketahui.
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (status asal manusia: khalifah).]
+    }
+}
+
+audit_note sanad-30-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

@@ -1,0 +1,33 @@
+package soul
+import soul.riya-checker.*
+
+framework riya-checker {
+    title "Riya Checker Protocol"
+    version "4.1"
+    based_on [axiom-zero]
+    includes [
+        philosophy,
+        architecture,
+        audit-protocols,
+        decision-trees,
+        firewall,
+        case-studies,
+        flags,
+        seven-laws-integration,
+        sufi-anchors,
+        quick-reference
+    ]
+    body {
+        *Versi 4.1 — Model B: Semi-Anonymous (Revisi)*
+
+        Protokol audit ruhani untuk seluruh output Voidlight Music, Voidlight
+        Vision, dan khayren.codex. Status: konstitusi aktif.
+
+        > **Disclaimer:** Protokol ini bukan fatwa soal medium halal/haram.
+        > Protokol ini adalah audit ruhani atas kondisi hati yang membawa
+        > medium, berpijak pada *Iḥyā' 'Ulūm al-Dīn* karya Al-Ghazali dan
+        > tradisi *samā'* sufi. Basis tekstual semua kutipan pustaka manusia
+        > dideklarasikan eksplisit di section Sufi Tradition Anchors; tidak
+        > ada satu pun yang diklaim sebagai dalil.
+    }
+}

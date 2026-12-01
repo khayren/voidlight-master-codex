@@ -1,0 +1,35 @@
+package soul.revelation.quran.89
+
+revelation 6-8 {
+    source "Al-Qur’an"
+    surah "Al-Fajr"
+    locator "89:6-8"
+    title "QS. Al-Fajr [89]:6-8"
+    numbering "Mushaf Uthmani (quran.com text_uthmani) / terjemahan Kemenag RI (resource 33)"
+    sanad_status "menunggu audit"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ، إِرَمَ ذَاتِ ٱلْعِمَادِ، ٱلَّتِى لَمْ يُخْلَقْ مِثْلُهَا فِى ٱلْبِلَـٰدِ"
+    transliteration "A lam tarai kaifa fa'ala rabbuka bi-'Ād. Iramun żātil-'imād. Allatī lam yukhlaq mitsluhā fil-bilād."
+    translation "Tidakkah engkau (Muhammad) memperhatikan bagaimana Tuhanmu berbuat terhadap (kaum) 'Ād? (yaitu) penduduk Iram (ibukota kaum 'Ād) yang mempunyai bangunan-bangunan yang tinggi, yang belum pernah dibangun (suatu kota) seperti itu, di negeri-negeri lain,"
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas) (gabungan ayat 6-8):** Nabi ditanya: tidakkah engkau memperhatikan bagaimana Tuhanmu memperlakukan 'Ad, kaum Iram yang memiliki kekuatan dan bangunan-bangunan berpilar tinggi, yang tidak pernah dibuat semacamnya di negeri-negeri lain, dalam besar badan dan kuat daya mereka?
+
+        [Konteks pemakaian di dokumen: dicite di module universal-inversion (Epoch 3: peradaban 'Ad dan Iram Zaatil 'Imad).]
+    }
+}
+
+audit_note sanad-6-8-2026-11-30 {
+    auditor "pending sanad-auditor"
+    date "2026-11-30"
+    body {
+        STATUS: MENUNGGU AUDIT. Teks Arab dari field text_uthmani Quran.com;
+        terjemahan Kemenag RI (resource 33) via Quran.com; tafsir ringkas
+        Indonesia dari Al-Tafsir al-Muyassar (resource 16). Semua koordinat
+        ayat diambil verbatim lewat dalil-fetch.py (batch migrasi
+        soul-vault-migration, 2026-11-30); fidelity check programatik memastikan
+        original_text dan translation identik dengan hasil fetch (markup
+        footnote <sup> terjemahan API dibersihkan; gabungan ayat disambung
+        verbatim ayat-per-ayat). Auditor: pending sanad-auditor, belum
+        diberi verdict.
+    }
+}

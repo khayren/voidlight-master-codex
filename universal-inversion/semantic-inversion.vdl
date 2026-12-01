@@ -1,0 +1,23 @@
+package soul.universal-inversion
+import soul.universal-inversion.semantic-inversion.*
+
+artifact semantic-inversion {
+    title "Part II: Semantic Inversion - Tiga Vektor Serangan"
+    passages [
+        prose {
+            ### 2.1 Vektor Serangan dan Kasus Dasarnya
+        },
+        analogy-tiga-vektor-serangan,
+        prose {
+            Kasus dasar yang terdokumentasi langsung di wahyu:
+        },
+        revelation-nama-berhala-71-23,
+        revelation-hr-bukhari-4920-tafsir-nabi,
+        analogy-pipeline-semantic-inversion,
+        prose {
+            ### 2.2 Celestial Proxy
+        },
+        revelation-rabbus-syira-53-49,
+        synthesis-sirius-celestial-proxy
+    ]
+}

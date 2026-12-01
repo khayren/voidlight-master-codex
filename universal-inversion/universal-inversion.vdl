@@ -1,0 +1,26 @@
+package soul
+import soul.universal-inversion.*
+import soul.revelation.quran.7.172-173 as fitrah-pact
+
+framework universal-inversion {
+    title "Architecture of the Universal Inversion"
+    version "1.0"
+    based_on [axiom-zero]
+    grounded_in [fitrah-pact]
+    includes [
+        disclaimer,
+        premis-series,
+        fitrah-clean-os,
+        semantic-inversion,
+        nine-epochs,
+        shadow-lineage,
+        entity-mapping,
+        system-restore,
+        series-protocol
+    ]
+    body {
+        *Series Master Compendium*
+
+        > **Tagline series:** *"Sejarah bukan evolusi dari kebodohan menuju pencerahan. Sejarah adalah satu instalasi bersih, ribuan injeksi, dan sembilan operasi restore. Series ini membaca ulang catatan itu dari sumber yang tidak bisa di-corrupt."*
+    }
+}
