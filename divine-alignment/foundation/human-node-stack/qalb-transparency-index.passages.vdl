@@ -1,6 +1,6 @@
 package soul.alignment.foundation.human-node-stack.qalb-transparency-index
-import soul.revelation.hadith.ibnmajah.4216 as hadith-ibnmajah-4216
-import soul.revelation.quran.2.7 as quran-2-7
+import soul.revelation.hadith.ibnmajah.4216 as hadits-makhmum-qalb
+import soul.revelation.quran.2.7 as ayat-qalb-terkunci
 
 synthesis synthesis-qalb-dimensi {
     body {
@@ -9,7 +9,7 @@ synthesis synthesis-qalb-dimensi {
 }
 
 revelation revelation-qs-al-baqarah-2-7 {
-    cites [quran-2-7]
+    cites [ayat-qalb-terkunci]
     body {
         QS. Al-Baqarah [2]:7 —
         > *"Khatama Allahu 'alaa quluubihim wa 'alaa sam'ihim wa 'alaa absaarihim gishaawatun wa lahum 'adzaabun 'azhiim"*
@@ -20,7 +20,7 @@ revelation revelation-qs-al-baqarah-2-7 {
 }
 
 revelation revelation-hadits-ibnmajah-4216 {
-    cites [hadith-ibnmajah-4216]
+    cites [hadits-makhmum-qalb]
     body {
         Hadits riwayat Ibnu Majah no. 4216 (Kitab az-Zuhd), dari Abdullah bin 'Amr — kepada Rasulullah SAW ditanya, siapa manusia yang paling utama:
         > *"Kullu makhmum al-qalbi, shaduq al-lisan."*

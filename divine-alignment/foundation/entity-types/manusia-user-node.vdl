@@ -1,10 +1,10 @@
 package soul.alignment.foundation.entity-types
 import soul.alignment.foundation.entity-types.manusia-user-node.*
-import soul.revelation.quran.30.30 as quran-30-30
+import soul.revelation.quran.30.30 as ayat-fitrah
 
 artifact manusia-user-node {
     title "Manusia — Primary User Node (Alignment Training Mode)"
-    cites [quran-30-30]
+    cites [ayat-fitrah]
     passages [
         synthesis-karakteristik-arsitektural-equivalent,
         prose {

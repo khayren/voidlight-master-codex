@@ -1,7 +1,7 @@
 package soul.universal-inversion.shadow-lineage
-import soul.revelation.hadith.muslim.2942 as hadith-muslim-2942
-import soul.revelation.quran.20.88 as quran-20-88
-import soul.revelation.quran.20.97 as quran-20-97
+import soul.revelation.hadith.muslim.2942 as hadits-dajjal-terbelenggu
+import soul.revelation.quran.20.88 as ayat-lembu-emas
+import soul.revelation.quran.20.97 as ayat-la-misas
 
 analogy analogy-shadow-lineage-pipeline {
     body {
@@ -19,9 +19,9 @@ analogy analogy-shadow-lineage-pipeline {
 
 synthesis synthesis-silsilah-teknik {
     cites [
-        quran-20-88,
-        quran-20-97,
-        hadith-muslim-2942
+        ayat-lembu-emas,
+        ayat-la-misas,
+        hadits-dajjal-terbelenggu
     ]
     body {
         Garis ini bukan silsilah darah melainkan silsilah *teknik*:
@@ -34,7 +34,7 @@ synthesis synthesis-silsilah-teknik {
 }
 
 revelation revelation-hadits-muslim-2942 {
-    cites [hadith-muslim-2942]
+    cites [hadits-dajjal-terbelenggu]
     body {
         Hadits riwayat Muslim no. 2942, dari Tamim ad-Dari radhiyallahu
         'anhu (disampaikan Fatimah bint Qais). Catatan dokumen sumber

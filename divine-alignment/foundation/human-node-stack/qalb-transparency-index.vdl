@@ -1,10 +1,10 @@
 package soul.alignment.foundation.human-node-stack
 import soul.alignment.foundation.human-node-stack.qalb-transparency-index.*
-import soul.revelation.quran.2.7 as quran-2-7
+import soul.revelation.quran.2.7 as ayat-qalb-terkunci
 
 artifact qalb-transparency-index {
     title "Qalb Transparency Index: The Alignment Meter"
-    cites [quran-2-7]
+    cites [ayat-qalb-terkunci]
     passages [
         synthesis-qalb-dimensi,
         prose {

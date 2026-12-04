@@ -1,6 +1,6 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.sholat-daily-sync
-import soul.revelation.quran.107.4-5 as quran-107-4-5
-import soul.revelation.quran.29.45 as quran-29-45
+import soul.revelation.quran.107.4-5 as ayat-sholat-lalai
+import soul.revelation.quran.29.45 as ayat-sholat-munkar
 
 synthesis synthesis-sholat-heartbeat {
     body {
@@ -9,7 +9,7 @@ synthesis synthesis-sholat-heartbeat {
 }
 
 revelation revelation-qs-al-ankabut-29-45 {
-    cites [quran-29-45, quran-107-4-5]
+    cites [ayat-sholat-munkar, ayat-sholat-lalai]
     body {
         QS. Al-Ankabut [29]:45 —
         > *"Innas-shalaata tanha 'anil-fahsyaa-i wal-munkar"*

@@ -1,10 +1,10 @@
 package soul.alignment.agency-and-qadar.qadar-qada-branching
 import soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.*
-import soul.revelation.quran.2.286 as quran-2-286
+import soul.revelation.quran.2.286 as ayat-wus
 
 artifact exact-sufficiency-protocol {
     title "Exact Sufficiency Protocol"
-    cites [quran-2-286]
+    cites [ayat-wus]
     includes [soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.exact-sufficiency-vs-barakah, soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.threshold-10v]
     passages [
         synthesis-qadar-precision,

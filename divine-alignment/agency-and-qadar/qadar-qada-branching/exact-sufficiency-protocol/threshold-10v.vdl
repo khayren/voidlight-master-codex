@@ -1,10 +1,10 @@
 package soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol
 import soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.threshold-10v.*
-import soul.revelation.quran.94.5-6 as quran-94-5-6
+import soul.revelation.quran.94.5-6 as ayat-usri-yusra
 
 artifact threshold-10v {
     title "The 10V Threshold"
-    cites [quran-94-5-6]
+    cites [ayat-usri-yusra]
     passages [
         analogy-10v-definition,
         prose {

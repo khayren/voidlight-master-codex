@@ -1,5 +1,5 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.tazkiyah-remediation
-import soul.revelation.quran.91.9-10 as quran-91-9-10
+import soul.revelation.quran.91.9-10 as ayat-qad-aflaha
 
 synthesis synthesis-nafs-rootkit {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-nafs-rootkit {
 }
 
 revelation revelation-qs-asy-syams-91-9-10 {
-    cites [quran-91-9-10]
+    cites [ayat-qad-aflaha]
     body {
         QS. Asy-Syams [91]:9-10 —
         > *"Qad aflaha man zakkaahaa, wa qad khaaba man dassaahaa"*

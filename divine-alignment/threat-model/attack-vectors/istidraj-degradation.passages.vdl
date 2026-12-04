@@ -1,5 +1,5 @@
 package soul.alignment.threat-model.attack-vectors.istidraj-degradation
-import soul.revelation.quran.6.44 as quran-6-44
+import soul.revelation.quran.6.44 as ayat-istidraj
 
 synthesis synthesis-istidraj-valid-branch {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-istidraj-valid-branch {
 }
 
 revelation revelation-qs-al-an-am-6-44 {
-    cites [quran-6-44]
+    cites [ayat-istidraj]
     body {
         QS. Al-An'am [6]:44 —
         > *"Falammaa nasuu maa dzukkiruu bihi fatahnaa 'alaihim abwaaba kulli shai'in hattaa izaa farihuu bimaa uutuu, akhadznaahum baghtatan fa-idzaa hum mublisiin"*

@@ -1,5 +1,5 @@
 package soul.alignment.foundation.core-philosophy.lauhul-mahfuzh-map
-import soul.revelation.hadith.muslim.2653 as hadith-muslim-2653
+import soul.revelation.hadith.muslim.2653 as hadits-maqadir-awal
 
 synthesis synthesis-mahfuzh-graph {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-mahfuzh-graph {
 }
 
 revelation revelation-hadits-muslim-2653 {
-    cites [hadith-muslim-2653]
+    cites [hadits-maqadir-awal]
     body {
         Hadits Shahih riwayat Muslim no. 2653, dari Abdullah bin Amr bin Al-As — [Catatan audit 2026-11-14 (sanad-auditor): koordinat sebelumnya tanpa nomor edisi; nomor 2653 terverifikasi via sunnah.com/muslim:2653b; lafaz dikoreksi dari "taqādīr" ke "maqādīr" sesuai redaksi sumber.]
         > *"Kataba Allāhu maqādīral-khalā'iqi qabla an yakhluqas-samāwāti wal-arḍa bi-khamsīna alfa sana, wa 'Arsyuhu 'alal-mā'i"* [Catatan audit 2026-11-15: transliterasi sebelumnya "maqādīral-khalāqi" kehilangan lafaz "al-khalā'iq" — dikoreksi sesuai matn verbatim hasil dalil-fetch.py (auditor batch hadits 2026-11-15, SAHIH_TERVERIFIKASI HIGH; matn lengkap di module dalil/hadith/muslim/2653.vdl, varian sunnah.com 2653b).]

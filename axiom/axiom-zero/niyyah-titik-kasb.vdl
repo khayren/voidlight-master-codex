@@ -1,11 +1,11 @@
 package soul.axiom-zero
 import soul.axiom-zero.niyyah-titik-kasb.*
-import soul.revelation.hadith.bukhari.4205 as hadith-bukhari-4205
-import soul.revelation.quran.18.39 as quran-18-39
+import soul.revelation.hadith.bukhari.4205 as hadits-la-quwwata
+import soul.revelation.quran.18.39 as ayat-masya-allah
 
 artifact niyyah-titik-kasb {
     title "Niyyah Sebagai Titik Kasb — Bukan Action"
-    cites [quran-18-39, hadith-bukhari-4205]
+    cites [ayat-masya-allah, hadits-la-quwwata]
     passages [
         revelation-hadits-bukhari-1-muslim-1907,
         revelation-qs-al-kahfi-18-39,

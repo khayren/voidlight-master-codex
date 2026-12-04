@@ -1,5 +1,5 @@
 package soul.alignment.threat-model.attack-vectors.malaikat-logging
-import soul.revelation.quran.82.10-11 as quran-82-10-11
+import soul.revelation.quran.82.10-11 as ayat-kiraman-katibin
 
 synthesis synthesis-malaikat-monitoring {
     body {
@@ -11,7 +11,7 @@ synthesis synthesis-malaikat-monitoring {
 }
 
 revelation revelation-qs-al-infitar-82-10-11 {
-    cites [quran-82-10-11]
+    cites [ayat-kiraman-katibin]
     body {
         QS. Al-Infitar [82]:10-11 —
         > *"Wa inna 'alaikum lahafizhiin, kiraaman kaatibiin"*

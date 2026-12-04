@@ -1,5 +1,5 @@
 package soul.axiom-zero.implikasi-awal
-import soul.revelation.quran.112.1-4 as quran-112-1-4
+import soul.revelation.quran.112.1-4 as ayat-tawhid-ikhlas
 
 synthesis synthesis-operasi-selamanya {
     body {
@@ -10,7 +10,7 @@ synthesis synthesis-operasi-selamanya {
 }
 
 revelation revelation-qs-al-ikhlas-112-1-4 {
-    cites [quran-112-1-4]
+    cites [ayat-tawhid-ikhlas]
     body {
         QS. Al-Ikhlas [112]:1-4 — Surat ini adalah anchor tertinggi tawhid di seluruh dokumen. Dipanggil ulang secara eksplisit di sini, bukan diasumsikan implisit di background.
         >

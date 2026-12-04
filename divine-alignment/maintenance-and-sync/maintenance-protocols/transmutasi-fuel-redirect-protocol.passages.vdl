@@ -1,5 +1,5 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol
-import soul.revelation.quran.2.156 as quran-2-156
+import soul.revelation.quran.2.156 as ayat-innalillah
 
 synthesis synthesis-tazkiyah-quarantine {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-tazkiyah-quarantine {
 }
 
 revelation revelation-qs-al-baqarah-2-156 {
-    cites [quran-2-156]
+    cites [ayat-innalillah]
     body {
         QS. Al-Baqarah [2]:156 —
         > *"Innaa lillaahi wa innaa ilaihi raaji'uun"*

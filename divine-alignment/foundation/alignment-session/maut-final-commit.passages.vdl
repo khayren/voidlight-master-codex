@@ -1,11 +1,11 @@
 package soul.alignment.foundation.alignment-session.maut-final-commit
-import soul.revelation.hadith.bukhari.3321 as hadith-bukhari-3321
-import soul.revelation.hadith.bukhari.595 as hadith-bukhari-595
-import soul.revelation.hadith.bukhari.6320 as hadith-bukhari-6320
-import soul.revelation.hadith.bukhari.7471 as hadith-bukhari-7471
-import soul.revelation.hadith.muslim.2245 as hadith-muslim-2245
-import soul.revelation.hadith.muslim.2714a as hadith-muslim-2714a
-import soul.revelation.quran.39.42 as quran-39-42
+import soul.revelation.hadith.bukhari.3321 as hadits-ampunan-anjing
+import soul.revelation.hadith.bukhari.595 as hadits-qabdh-ruh
+import soul.revelation.hadith.bukhari.6320 as hadits-doa-tidur
+import soul.revelation.hadith.bukhari.7471 as hadits-ruh-dikembalikan
+import soul.revelation.hadith.muslim.2245 as hadits-anjing-haus
+import soul.revelation.hadith.muslim.2714a as hadits-doa-ampunan
+import soul.revelation.quran.39.42 as ayat-tawaffi
 
 synthesis synthesis-token-revocation {
     body {
@@ -14,7 +14,7 @@ synthesis synthesis-token-revocation {
 }
 
 revelation revelation-qs-az-zumar-39-42 {
-    cites [quran-39-42, hadith-bukhari-595, hadith-bukhari-7471, hadith-bukhari-6320, hadith-muslim-2714a]
+    cites [ayat-tawaffi, hadits-qabdh-ruh, hadits-ruh-dikembalikan, hadits-doa-tidur, hadits-doa-ampunan]
     body {
         QS. Az-Zumar [39]:42 —
         > *"Allahu yatawaffal anfusa hina mautiha wallati lam tamut fi manamiha, fa yumsiku allati qada 'alaihal mauta wa yursilu ukhra ila ajalin musamma, inna fi dzalika la ayatil liqaumin yatafakkarun"*
@@ -56,7 +56,7 @@ audit_note sanad-re-audit-2026-11-15 {
 }
 
 revelation revelation-hadits-bukhari-3321-muslim-2245 {
-    cites [hadith-bukhari-3321, hadith-muslim-2245]
+    cites [hadits-ampunan-anjing, hadits-anjing-haus]
     body {
         Hadits riwayat Bukhari no. 3321 dan Muslim no. 2245, dari Abu Hurairah — Nabi SAW bersabda:
         > *"...Allah mengampuni seorang pelacur karena dia memberi minum seekor anjing yang kehausan."*

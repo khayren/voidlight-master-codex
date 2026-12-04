@@ -1,11 +1,11 @@
 package soul.alignment.case-studies.firaun-umar-istidraj
 import soul.alignment.case-studies.firaun-umar-istidraj.firaun-tobat-rejected.*
-import soul.revelation.quran.10.90 as quran-10-90
-import soul.revelation.quran.10.91 as quran-10-91
+import soul.revelation.quran.10.90 as ayat-firaun-tenggelam
+import soul.revelation.quran.10.91 as ayat-firaun-durhaka
 
 artifact firaun-tobat-rejected {
     title "Why Firaun's \"Tobat\" Wasn't Accepted"
-    cites [quran-10-91, quran-10-90]
+    cites [ayat-firaun-durhaka, ayat-firaun-tenggelam]
     passages [
         revelation-qs-yunus-10-91,
         prose {

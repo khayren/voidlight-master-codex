@@ -1,10 +1,10 @@
 package soul.alignment.threat-model.attack-vectors
 import soul.alignment.threat-model.attack-vectors.jin-sihir-attack.*
-import soul.revelation.quran.2.102 as quran-2-102
+import soul.revelation.quran.2.102 as ayat-sihir-babil
 
 artifact jin-sihir-attack {
     title "Jin Exploit / Sihir — Collaborative Attack Model"
-    cites [quran-2-102]
+    cites [ayat-sihir-babil]
     passages [
         revelation-party-contribution,
         prose {

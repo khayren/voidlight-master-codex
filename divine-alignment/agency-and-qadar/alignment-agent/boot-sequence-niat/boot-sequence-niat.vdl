@@ -1,10 +1,10 @@
 package soul.alignment.agency-and-qadar.alignment-agent
 import soul.alignment.agency-and-qadar.alignment-agent.boot-sequence-niat.*
-import soul.revelation.hadith.bukhari.1 as hadith-bukhari-1
+import soul.revelation.hadith.bukhari.1 as hadits-niyyah
 
 artifact boot-sequence-niat {
     title "Boot Sequence: Niat as Alignment Activation Protocol"
-    cites [hadith-bukhari-1]
+    cites [hadits-niyyah]
     includes [soul.alignment.agency-and-qadar.alignment-agent.boot-sequence-niat.hold-out-vs-boot, soul.alignment.agency-and-qadar.alignment-agent.boot-sequence-niat.statement-vs-transaction]
     passages [
         synthesis-niat-titik-kasb,

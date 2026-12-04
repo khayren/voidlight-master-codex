@@ -1,15 +1,15 @@
 package soul.alignment.foundation.entity-types
 import soul.alignment.foundation.entity-types.jin-user-node.*
-import soul.revelation.hadith.bukhari.773 as hadith-bukhari-773
-import soul.revelation.quran.2.102 as quran-2-102
-import soul.revelation.quran.72.1 as quran-72-1
+import soul.revelation.hadith.bukhari.773 as hadits-jin-mendengar
+import soul.revelation.quran.2.102 as ayat-sihir-babil
+import soul.revelation.quran.72.1 as ayat-jin-mendengar
 
 artifact jin-user-node {
     title "Jin — Parallel User Node (Different Vessel)"
     cites [
-        quran-2-102,
-        quran-72-1,
-        hadith-bukhari-773
+        ayat-sihir-babil,
+        ayat-jin-mendengar,
+        hadits-jin-mendengar
     ]
     passages [
         synthesis-karakteristik-jin,

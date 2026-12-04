@@ -1,14 +1,14 @@
 package soul.alignment.foundation.alignment-session
 import soul.alignment.foundation.alignment-session.maut-final-commit.*
-import soul.revelation.hadith.bukhari.595 as hadith-bukhari-595
-import soul.revelation.hadith.bukhari.6320 as hadith-bukhari-6320
-import soul.revelation.hadith.bukhari.7471 as hadith-bukhari-7471
-import soul.revelation.hadith.muslim.2714a as hadith-muslim-2714a
-import soul.revelation.quran.39.42 as quran-39-42
+import soul.revelation.hadith.bukhari.595 as hadits-qabdh-ruh
+import soul.revelation.hadith.bukhari.6320 as hadits-doa-tidur
+import soul.revelation.hadith.bukhari.7471 as hadits-ruh-dikembalikan
+import soul.revelation.hadith.muslim.2714a as hadits-doa-ampunan
+import soul.revelation.quran.39.42 as ayat-tawaffi
 
 artifact maut-final-commit {
     title "Termination (Maut): Final State Commit"
-    cites [quran-39-42, hadith-bukhari-595, hadith-bukhari-7471, hadith-bukhari-6320, hadith-muslim-2714a]
+    cites [ayat-tawaffi, hadits-qabdh-ruh, hadits-ruh-dikembalikan, hadits-doa-tidur, hadits-doa-ampunan]
     passages [
         synthesis-token-revocation,
         prose {

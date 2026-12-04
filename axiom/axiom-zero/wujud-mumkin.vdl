@@ -1,10 +1,10 @@
 package soul.axiom-zero
 import soul.axiom-zero.wujud-mumkin.*
-import soul.revelation.quran.50.15 as quran-50-15
+import soul.revelation.quran.50.15 as ayat-cipta-ulang
 
 artifact wujud-mumkin {
     title "Wujud Mumkin: Disustain, Bukan Dilaunch"
-    cites [quran-50-15]
+    cites [ayat-cipta-ulang]
     passages [
         revelation-qs-qaf-50-15,
         synthesis-sustain-tick,

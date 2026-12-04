@@ -1,10 +1,10 @@
 package soul.alignment.sleep-and-death.finalization
 import soul.alignment.sleep-and-death.finalization.tidur-suspension.*
-import soul.revelation.quran.39.42 as quran-39-42
+import soul.revelation.quran.39.42 as ayat-tawaffi
 
 artifact tidur-suspension {
     title "Tidur — Minor Death / Temporary Alignment State Suspension"
-    cites [quran-39-42]
+    cites [ayat-tawaffi]
     passages [
         synthesis-token-scope-tidur,
         prose {

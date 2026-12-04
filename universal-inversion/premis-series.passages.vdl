@@ -1,8 +1,8 @@
 package soul.universal-inversion.premis-series
-import soul.revelation.quran.7.172 as quran-7-172
+import soul.revelation.quran.7.172 as ayat-alastu
 
 synthesis synthesis-premis-dua-arsitektur {
-    cites [quran-7-172]
+    cites [ayat-alastu]
     body {
         Premis series: sejarah peradaban bukan evolusi linier dari kebodohan
         primitif menuju sains. Ia adalah medan operasi antara dua

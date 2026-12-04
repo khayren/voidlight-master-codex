@@ -1,8 +1,8 @@
 package soul.axiom-zero.mitsaq-alast
-import soul.revelation.quran.7.172-173 as quran-7-172-173
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 revelation revelation-qs-al-a-raf-7-172-173 {
-    cites [quran-7-172-173]
+    cites [ayat-mitsaq-alast]
     body {
         QS. Al-A'raf [7]:172-173 —
         > *"Wa idz akhadza Rabbuka min bani Adama min zhuhurihim dzurriyyatahum wa asyhadahum 'ala anfusihim alastu bi rabbikum, qalu bala syahidna, an taqulu yauma al-qiyamati inna kunna 'an hadza ghafilin. Au taqulu innama asyraka abauna min qablu wa kunna dzurriyyatan mim ba'dihim, afa antum iliqina 'amila ahlil bathil"*

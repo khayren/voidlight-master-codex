@@ -1,11 +1,11 @@
 package soul.axiom-zero.mitsaq-alast
 import soul.axiom-zero.mitsaq-alast.memory-config-semantics.*
-import soul.revelation.quran.20.115 as quran-20-115
-import soul.revelation.quran.20.14 as quran-20-14
+import soul.revelation.quran.20.115 as ayat-ahd-adam
+import soul.revelation.quran.20.14 as ayat-sholat-dzikr
 
 artifact memory-config-semantics {
     title "Memory Semantics: Config, Bukan Episodic"
-    cites [quran-20-14, quran-20-115]
+    cites [ayat-sholat-dzikr, ayat-ahd-adam]
     passages [
         synthesis-record-non-episodic,
         prose {

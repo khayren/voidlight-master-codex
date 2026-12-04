@@ -1,5 +1,5 @@
 package soul.alignment.threat-model.attack-vectors.jin-bypass-injection
-import soul.revelation.quran.114.5 as quran-114-5
+import soul.revelation.quran.114.5 as ayat-waswas-dada
 
 synthesis synthesis-jin-non-coexist {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-jin-non-coexist {
 }
 
 revelation revelation-qs-an-nas-114-5 {
-    cites [quran-114-5]
+    cites [ayat-waswas-dada]
     body {
         QS. An-Nas [114]:5 —
         > *"Alladzii yuwaswisu fi shuduurin-naas"*

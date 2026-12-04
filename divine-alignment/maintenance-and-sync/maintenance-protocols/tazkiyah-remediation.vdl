@@ -1,10 +1,10 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols
 import soul.alignment.maintenance-and-sync.maintenance-protocols.tazkiyah-remediation.*
-import soul.revelation.quran.91.9-10 as quran-91-9-10
+import soul.revelation.quran.91.9-10 as ayat-qad-aflaha
 
 artifact tazkiyah-remediation {
     title "Tazkiyah — Deep Alignment Remediation"
-    cites [quran-91-9-10]
+    cites [ayat-qad-aflaha]
     passages [
         synthesis-nafs-rootkit,
         prose {

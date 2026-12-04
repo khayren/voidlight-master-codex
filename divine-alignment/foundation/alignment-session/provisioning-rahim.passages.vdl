@@ -1,7 +1,7 @@
 package soul.alignment.foundation.alignment-session.provisioning-rahim
-import soul.revelation.quran.17.85 as quran-17-85
-import soul.revelation.quran.32.7-9 as quran-32-7-9
-import soul.revelation.quran.32.9 as quran-32-9
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+import soul.revelation.quran.32.7-9 as ayat-khalq-adam
+import soul.revelation.quran.32.9 as ayat-tiupan-ruh
 
 synthesis synthesis-injection-ruh {
     body {
@@ -10,7 +10,7 @@ synthesis synthesis-injection-ruh {
 }
 
 revelation revelation-qs-as-sajdah-32-9 {
-    cites [quran-32-9, quran-32-7-9, quran-17-85]
+    cites [ayat-tiupan-ruh, ayat-khalq-adam, ayat-ruh-amr]
     body {
         QS. As-Sajdah [32]:9 — (kutipan dari ayat yang lebih panjang)
         > *"...thumma sawwāhu wa nafakha fīhi mir rūḥihī"*

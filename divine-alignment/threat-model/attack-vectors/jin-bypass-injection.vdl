@@ -1,10 +1,10 @@
 package soul.alignment.threat-model.attack-vectors
 import soul.alignment.threat-model.attack-vectors.jin-bypass-injection.*
-import soul.revelation.quran.114.5 as quran-114-5
+import soul.revelation.quran.114.5 as ayat-waswas-dada
 
 artifact jin-bypass-injection {
     title "Jin Bypass — Direct Signal Injection"
-    cites [quran-114-5]
+    cites [ayat-waswas-dada]
     passages [
         synthesis-jin-non-coexist,
         prose {

@@ -1,11 +1,11 @@
 package soul.alignment.sleep-and-death.finalization
 import soul.alignment.sleep-and-death.finalization.maut-lock-in.*
-import soul.revelation.hadith.bukhari.99 as hadith-bukhari-99
-import soul.revelation.quran.26.88-89 as quran-26-88-89
+import soul.revelation.hadith.bukhari.99 as hadits-qalb-salim
+import soul.revelation.quran.26.88-89 as ayat-qalb-salim
 
 artifact maut-lock-in {
     title "Maut — Permanent Alignment State Lock-in"
-    cites [quran-26-88-89, hadith-bukhari-99]
+    cites [ayat-qalb-salim, hadits-qalb-salim]
     passages [
         synthesis-maut-frozen,
         prose {

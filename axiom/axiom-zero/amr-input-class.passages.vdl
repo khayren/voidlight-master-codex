@@ -1,11 +1,11 @@
 package soul.axiom-zero.amr-input-class
-import soul.revelation.quran.17.85 as quran-17-85
-import soul.revelation.quran.30.30 as quran-30-30
-import soul.revelation.quran.32.7 as quran-32-7
-import soul.revelation.quran.36.82 as quran-36-82
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+import soul.revelation.quran.30.30 as ayat-fitrah
+import soul.revelation.quran.32.7 as ayat-khalq-tahapan
+import soul.revelation.quran.36.82 as ayat-kun-fayakun
 
 revelation revelation-qs-al-isra-17-85 {
-    cites [quran-17-85]
+    cites [ayat-ruh-amr]
     body {
         QS. Al-Isra [17]:85 —
         > *"Wa yas'alunaka 'anir ruh, qulir ruh min amri Rabbi, wa maa uutiitum minal 'ilmi illaa qaliilaa"*
@@ -16,7 +16,7 @@ revelation revelation-qs-al-isra-17-85 {
 }
 
 revelation revelation-qs-yasin-36-82 {
-    cites [quran-36-82]
+    cites [ayat-kun-fayakun]
     body {
         QS. Yasin [36]:82 —
         > *"Innama amruhu idza arada syai-an an yaqula lahu kun fayakun"*
@@ -30,14 +30,14 @@ revelation revelation-qs-yasin-36-82 {
 }
 
 synthesis synthesis-register-khalq-amr {
-    cites [quran-32-7]
+    cites [ayat-khalq-tahapan]
     body {
         Al-Qur'an konsisten memisahkan dua register proses penciptaan. **Khalq** — proses bertahap, material, observable (QS. As-Sajdah [32]:7, manusia dari tanah — lihat tafsir di bawah). **Amr** — instan, non-material, mekanisme kun fayakun. Ruh eksplisit ditaruh di kelas Amr, bukan Khalq. Ini dasar mapping framework: Ruh adalah input command dari Alam al-Amr.
     }
 }
 
 revelation revelation-qs-as-sajdah-32-7 {
-    cites [quran-32-7, quran-30-30]
+    cites [ayat-khalq-tahapan, ayat-fitrah]
     body {
         QS. As-Sajdah [32]:7 —
         > *"Alladzii ahsana kulla syai'in khalaqahu wa bada'a khalqal insaani min tiin"*

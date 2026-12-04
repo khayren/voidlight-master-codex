@@ -1,10 +1,10 @@
 package soul.axiom-zero
 import soul.axiom-zero.dua-kelas-wujud.*
-import soul.revelation.quran.55.26-27 as quran-55-26-27
+import soul.revelation.quran.55.26-27 as ayat-wajh-kekal
 
 artifact dua-kelas-wujud {
     title "Dua Kelas Wujud"
-    cites [quran-55-26-27]
+    cites [ayat-wajh-kekal]
     passages [
         revelation-qs-ar-rahman-55-26-27,
         prose {

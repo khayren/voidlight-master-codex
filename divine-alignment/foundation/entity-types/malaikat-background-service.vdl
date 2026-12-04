@@ -1,10 +1,10 @@
 package soul.alignment.foundation.entity-types
 import soul.alignment.foundation.entity-types.malaikat-background-service.*
-import soul.revelation.quran.66.6 as quran-66-6
+import soul.revelation.quran.66.6 as ayat-malaikat-taat
 
 artifact malaikat-background-service {
     title "Malaikat — Immutable Background Service"
-    cites [quran-66-6]
+    cites [ayat-malaikat-taat]
     passages [
         synthesis-karakteristik-malaikat,
         prose {

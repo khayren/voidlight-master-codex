@@ -1,10 +1,10 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols
 import soul.alignment.maintenance-and-sync.maintenance-protocols.puasa-realignment-scan.*
-import soul.revelation.quran.2.183 as quran-2-183
+import soul.revelation.quran.2.183 as ayat-puasa-taqwa
 
 artifact puasa-realignment-scan {
     title "Puasa — Full System Realignment Scan"
-    cites [quran-2-183]
+    cites [ayat-puasa-taqwa]
     passages [
         synthesis-puasa-safe-mode,
         prose {

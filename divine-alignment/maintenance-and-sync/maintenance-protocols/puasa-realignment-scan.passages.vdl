@@ -1,5 +1,5 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.puasa-realignment-scan
-import soul.revelation.quran.2.183 as quran-2-183
+import soul.revelation.quran.2.183 as ayat-puasa-taqwa
 
 synthesis synthesis-puasa-safe-mode {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-puasa-safe-mode {
 }
 
 revelation revelation-qs-al-baqarah-2-183 {
-    cites [quran-2-183]
+    cites [ayat-puasa-taqwa]
     body {
         QS. Al-Baqarah [2]:183 —
         > *"Yaa ayyuhalladzina aamanuu kutiba 'alaikumus-siyaamu kamaa kutiba 'alalladzina min qablikum la'allakum tattaquun"*

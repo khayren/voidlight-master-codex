@@ -1,9 +1,9 @@
 package soul.human-os.immutable-core
-import soul.revelation.quran.30.30 as quran-30-30
+import soul.revelation.quran.30.30 as ayat-fitrah
 
 artifact fitrah {
     title "Fitrah - The Factory Firmware"
-    cites [quran-30-30]
+    cites [ayat-fitrah]
     body {
         Inside as-sirr sits **`fitrah`** — the default spiritual orientation toward tawḥīd.
 

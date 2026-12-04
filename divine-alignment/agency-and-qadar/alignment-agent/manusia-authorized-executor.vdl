@@ -1,10 +1,10 @@
 package soul.alignment.agency-and-qadar.alignment-agent
 import soul.alignment.agency-and-qadar.alignment-agent.manusia-authorized-executor.*
-import soul.revelation.quran.2.286 as quran-2-286
+import soul.revelation.quran.2.286 as ayat-wus
 
 artifact manusia-authorized-executor {
     title "Manusia as Authorized Executor, Not Independent Actor"
-    cites [quran-2-286]
+    cites [ayat-wus]
     passages [
         synthesis-kasib-bukan-creator,
         prose {

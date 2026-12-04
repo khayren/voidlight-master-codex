@@ -1,10 +1,10 @@
 package soul.alignment.agency-and-qadar.qadar-qada-branching
 import soul.alignment.agency-and-qadar.qadar-qada-branching.only-way-in.*
-import soul.revelation.quran.26.88-89 as quran-26-88-89
+import soul.revelation.quran.26.88-89 as ayat-qalb-salim
 
 artifact only-way-in {
     title "The Only Way In Is In"
-    cites [quran-26-88-89]
+    cites [ayat-qalb-salim]
     passages [
         synthesis-pencarian-vertikal,
         prose {

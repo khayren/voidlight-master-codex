@@ -1,5 +1,5 @@
 package soul.alignment.foundation.cosmic-architecture
-import soul.revelation.quran.21.33 as quran-21-33
+import soul.revelation.quran.21.33 as ayat-falak-masing
 
 synthesis synthesis-tiga-tier-alam {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-tiga-tier-alam {
 }
 
 revelation revelation-qs-al-anbiya-21-33 {
-    cites [quran-21-33]
+    cites [ayat-falak-masing]
     body {
         QS. Al-Anbiya [21]:33 —
         > *"Wa Huwa alladhī khalaqa allayla wan-nahāra wash-shamsa wal-qamara kullun fī falakin yasbaḥūn"*

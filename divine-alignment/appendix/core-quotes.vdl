@@ -1,9 +1,9 @@
 package soul.alignment.appendix
-import soul.revelation.quran.10.91 as quran-10-91
+import soul.revelation.quran.10.91 as ayat-firaun-durhaka
 
 artifact core-quotes {
     title "CORE QUOTES (Updated)"
-    cites [quran-10-91]
+    cites [ayat-firaun-durhaka]
     body {
 
         > *"The purpose of Islam is maintaining Divine Alignment. Not transaction. Not reward-chasing. But an architecture where the heart is oriented toward Allah as Al-Haqq, Al-Mabda', Al-Muntaha."*

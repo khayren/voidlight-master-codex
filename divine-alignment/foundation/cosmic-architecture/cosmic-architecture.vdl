@@ -1,10 +1,10 @@
 package soul.alignment.foundation
 import soul.alignment.foundation.cosmic-architecture.*
-import soul.revelation.quran.21.33 as quran-21-33
+import soul.revelation.quran.21.33 as ayat-falak-masing
 
 artifact cosmic-architecture {
     title "COSMIC ARCHITECTURE — MULTI-TIER SIGNAL NETWORK"
-    cites [quran-21-33]
+    cites [ayat-falak-masing]
     includes [soul.alignment.foundation.cosmic-architecture.layer-stack, soul.alignment.foundation.cosmic-architecture.parallel-tiers]
     passages [
         synthesis-tiga-tier-alam,

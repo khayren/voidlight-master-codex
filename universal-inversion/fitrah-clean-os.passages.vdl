@@ -1,9 +1,9 @@
 package soul.universal-inversion.fitrah-clean-os
-import soul.revelation.quran.2.30 as quran-2-30
-import soul.revelation.quran.7.172-173 as quran-7-172-173
+import soul.revelation.quran.2.30 as ayat-khalifah
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 revelation revelation-mitsaq-alast-7-172-173 {
-    cites [quran-7-172-173]
+    cites [ayat-mitsaq-alast]
     body {
         QS. Al-A'raf [7]:172-173 — Mitsaq Alast: kesaksian fitrah diambil
         dari seluruh keturunan Adam ("Alastu bi rabbikum?" - "Balā
@@ -38,7 +38,7 @@ synthesis synthesis-fitrah-config-bawaan {
 }
 
 revelation revelation-status-khalifah-2-30 {
-    cites [quran-2-30]
+    cites [ayat-khalifah]
     body {
         QS. Al-Baqarah [2]:30 — penetapan status asal manusia sebagai
         khalifah di bumi. Blok dalil penuh ada di modul dalil:

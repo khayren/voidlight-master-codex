@@ -1,5 +1,5 @@
 package soul.alignment.foundation.entity-types.manusia-user-node
-import soul.revelation.quran.30.30 as quran-30-30
+import soul.revelation.quran.30.30 as ayat-fitrah
 
 synthesis synthesis-karakteristik-arsitektural-equivalent {
     body {
@@ -14,7 +14,7 @@ synthesis synthesis-karakteristik-arsitektural-equivalent {
 }
 
 revelation revelation-qs-ar-rum-30-30 {
-    cites [quran-30-30]
+    cites [ayat-fitrah]
     body {
         QS. Ar-Rum [30]:30 —
         > *"Fa-aqim wajhaka li-d-dīni ḥanīfā, fiṭrata Allāhi allatī faṭaran-nāsa 'alayhā, lā tabdīla li-khalqi Allāh"*

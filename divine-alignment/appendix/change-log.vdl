@@ -1,24 +1,24 @@
 package soul.alignment.appendix
-import soul.revelation.quran.11.44 as quran-11-44
-import soul.revelation.quran.17.85 as quran-17-85
-import soul.revelation.quran.2.7 as quran-2-7
-import soul.revelation.quran.32.7 as quran-32-7
-import soul.revelation.quran.35.16-17 as quran-35-16-17
-import soul.revelation.quran.36.82 as quran-36-82
-import soul.revelation.quran.55.26-27 as quran-55-26-27
-import soul.revelation.quran.7.172-173 as quran-7-172-173
+import soul.revelation.quran.11.44 as ayat-qada-amru
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+import soul.revelation.quran.2.7 as ayat-qalb-terkunci
+import soul.revelation.quran.32.7 as ayat-khalq-tahapan
+import soul.revelation.quran.35.16-17 as ayat-khalq-jadid
+import soul.revelation.quran.36.82 as ayat-kun-fayakun
+import soul.revelation.quran.55.26-27 as ayat-wajh-kekal
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 artifact change-log {
     title "CHANGE LOG: v3.1 → v5.0.7"
     cites [
-        quran-2-7,
-        quran-32-7,
-        quran-11-44,
-        quran-55-26-27,
-        quran-17-85,
-        quran-36-82,
-        quran-7-172-173,
-        quran-35-16-17
+        ayat-qalb-terkunci,
+        ayat-khalq-tahapan,
+        ayat-qada-amru,
+        ayat-wajh-kekal,
+        ayat-ruh-amr,
+        ayat-kun-fayakun,
+        ayat-mitsaq-alast,
+        ayat-khalq-jadid
     ]
     body {
 

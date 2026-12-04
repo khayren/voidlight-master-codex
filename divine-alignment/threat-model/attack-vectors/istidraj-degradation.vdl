@@ -1,10 +1,10 @@
 package soul.alignment.threat-model.attack-vectors
 import soul.alignment.threat-model.attack-vectors.istidraj-degradation.*
-import soul.revelation.quran.6.44 as quran-6-44
+import soul.revelation.quran.6.44 as ayat-istidraj
 
 artifact istidraj-degradation {
     title "Istidraj — Self-Selected Degradation Path"
-    cites [quran-6-44]
+    cites [ayat-istidraj]
     passages [
         synthesis-istidraj-valid-branch,
         prose {

@@ -1,10 +1,10 @@
 package soul.alignment.foundation.core-philosophy
 import soul.alignment.foundation.core-philosophy.ontological-problem.*
-import soul.revelation.quran.20.14 as quran-20-14
+import soul.revelation.quran.20.14 as ayat-sholat-dzikr
 
 artifact ontological-problem {
     title "The Central Problem Is Ontological — Read Through Axiom 0"
-    cites [quran-20-14]
+    cites [ayat-sholat-dzikr]
     passages [
         synthesis-v3-framing,
         prose {

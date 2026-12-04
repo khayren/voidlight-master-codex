@@ -1,11 +1,11 @@
 package soul.alignment.foundation.core-philosophy
 import soul.alignment.foundation.core-philosophy.lauhul-mahfuzh-map.*
-import soul.revelation.quran.11.44 as quran-11-44
-import soul.revelation.quran.25.2 as quran-25-2
+import soul.revelation.quran.11.44 as ayat-qada-amru
+import soul.revelation.quran.25.2 as ayat-taqdir-terukur
 
 artifact lauhul-mahfuzh-map {
     title "Lauhul Mahfuzh as Alignment Map"
-    cites [quran-11-44, quran-25-2]
+    cites [ayat-qada-amru, ayat-taqdir-terukur]
     passages [
         synthesis-mahfuzh-graph,
         prose {

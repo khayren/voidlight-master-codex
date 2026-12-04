@@ -1,5 +1,5 @@
 package soul.alignment.foundation.entity-types.malaikat-background-service
-import soul.revelation.quran.66.6 as quran-66-6
+import soul.revelation.quran.66.6 as ayat-malaikat-taat
 
 synthesis synthesis-karakteristik-malaikat {
     body {
@@ -14,7 +14,7 @@ analogy analogy-malaikat-service {
 }
 
 revelation revelation-qs-at-tahrim-66-6 {
-    cites [quran-66-6]
+    cites [ayat-malaikat-taat]
     body {
         QS. At-Tahrim [66]:6 — (kutipan dari ayat yang lebih panjang)
         > *"...lā ya'ṣūna Allāha mā amarahum wa yaf'alūna mā yu'marūn"*

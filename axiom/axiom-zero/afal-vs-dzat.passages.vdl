@@ -1,5 +1,5 @@
 package soul.axiom-zero.afal-vs-dzat
-import soul.revelation.quran.35.16-17 as quran-35-16-17
+import soul.revelation.quran.35.16-17 as ayat-khalq-jadid
 
 synthesis synthesis-lokus-manifestasi {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-lokus-manifestasi {
 }
 
 revelation revelation-qs-fatir-35-16-17 {
-    cites [quran-35-16-17]
+    cites [ayat-khalq-jadid]
     body {
         QS. Fatir [35]:16-17 —
         > *"In yasha' yuzhibkum wa ya'ti bi-khalqin jadid, wa ma dzalika 'alallahi bi 'aziz"*

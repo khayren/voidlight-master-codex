@@ -1,17 +1,17 @@
 package soul.alignment.foundation.core-philosophy
 import soul.alignment.foundation.core-philosophy.alignment-stack.*
-import soul.revelation.quran.2.285 as quran-2-285
-import soul.revelation.quran.51.56 as quran-51-56
-import soul.revelation.quran.55.26 as quran-55-26
-import soul.revelation.quran.9.104 as quran-9-104
+import soul.revelation.quran.2.285 as ayat-iman
+import soul.revelation.quran.51.56 as ayat-tujuan-ibadah
+import soul.revelation.quran.55.26 as ayat-kullu-faan
+import soul.revelation.quran.9.104 as ayat-taubat
 
 artifact alignment-stack {
     title "The Alignment Stack"
     cites [
-        quran-55-26,
-        quran-51-56,
-        quran-9-104,
-        quran-2-285
+        ayat-kullu-faan,
+        ayat-tujuan-ibadah,
+        ayat-taubat,
+        ayat-iman
     ]
     passages [
         synthesis-arsitektur-wujud-mumkin,

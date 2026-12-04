@@ -1,5 +1,5 @@
 package soul.alignment.foundation.core-philosophy.ontological-problem
-import soul.revelation.quran.20.14 as quran-20-14
+import soul.revelation.quran.20.14 as ayat-sholat-dzikr
 
 synthesis synthesis-v3-framing {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-v3-framing {
 }
 
 revelation revelation-qs-taha-20-14 {
-    cites [quran-20-14]
+    cites [ayat-sholat-dzikr]
     body {
         QS. Taha [20]:14 —
         > *"Innanī Anā Allāhu lā ilāha illā Ana fa-'budnī wa aqimiṣ-ṣalāta li-dzikrī"*

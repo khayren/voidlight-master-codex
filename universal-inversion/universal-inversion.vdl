@@ -1,12 +1,12 @@
 package soul
 import soul.universal-inversion.*
-import soul.revelation.quran.7.172-173 as fitrah-pact
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 framework universal-inversion {
     title "Architecture of the Universal Inversion"
     version "1.0"
     based_on [axiom-zero]
-    grounded_in [fitrah-pact]
+    grounded_in [ayat-mitsaq-alast]
     includes [
         disclaimer,
         premis-series,

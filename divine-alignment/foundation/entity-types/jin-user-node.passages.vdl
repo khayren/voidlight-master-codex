@@ -1,7 +1,7 @@
 package soul.alignment.foundation.entity-types.jin-user-node
-import soul.revelation.hadith.bukhari.773 as hadith-bukhari-773
-import soul.revelation.quran.2.102 as quran-2-102
-import soul.revelation.quran.72.1 as quran-72-1
+import soul.revelation.hadith.bukhari.773 as hadits-jin-mendengar
+import soul.revelation.quran.2.102 as ayat-sihir-babil
+import soul.revelation.quran.72.1 as ayat-jin-mendengar
 
 synthesis synthesis-karakteristik-jin {
     body {
@@ -19,14 +19,14 @@ analogy analogy-jin-node-stack {
 }
 
 synthesis synthesis-jin-read-malakut {
-    cites [quran-2-102, quran-72-1]
+    cites [ayat-sihir-babil, ayat-jin-mendengar]
     body {
         — Jin punya Read Access ke Malakut dan tidak bisa write Dunya langsung (turunan dari QS. Al-Baqarah [2]:102 dan QS. Al-Jinn [72]:1). Tidak ada dalil tunggal yang eksplisit; konsep ini disintesis dari keterbatasan Jin berinteraksi dengan Dunya. Lihat Section 8.3.
     }
 }
 
 revelation revelation-qs-al-jinn-72-1 {
-    cites [quran-72-1, hadith-bukhari-773]
+    cites [ayat-jin-mendengar, hadits-jin-mendengar]
     body {
         QS. Al-Jinn [72]:1 —
         > *"Qul ūḥiya ilayya annahu istama'a nafarun minal-jinni fa-qālū innā sami'nā Qur'ānan 'ajabā"*

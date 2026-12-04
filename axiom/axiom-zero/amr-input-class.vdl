@@ -1,17 +1,17 @@
 package soul.axiom-zero
 import soul.axiom-zero.amr-input-class.*
-import soul.revelation.quran.17.85 as quran-17-85
-import soul.revelation.quran.30.30 as quran-30-30
-import soul.revelation.quran.32.7 as quran-32-7
-import soul.revelation.quran.36.82 as quran-36-82
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+import soul.revelation.quran.30.30 as ayat-fitrah
+import soul.revelation.quran.32.7 as ayat-khalq-tahapan
+import soul.revelation.quran.36.82 as ayat-kun-fayakun
 
 artifact amr-input-class {
     title "Amr Sebagai Input Class, Bukan Substance Transfer"
     cites [
-        quran-17-85,
-        quran-36-82,
-        quran-32-7,
-        quran-30-30
+        ayat-ruh-amr,
+        ayat-kun-fayakun,
+        ayat-khalq-tahapan,
+        ayat-fitrah
     ]
     passages [
         revelation-qs-al-isra-17-85,

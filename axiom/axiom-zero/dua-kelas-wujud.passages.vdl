@@ -1,8 +1,8 @@
 package soul.axiom-zero.dua-kelas-wujud
-import soul.revelation.quran.55.26-27 as quran-55-26-27
+import soul.revelation.quran.55.26-27 as ayat-wajh-kekal
 
 revelation revelation-qs-ar-rahman-55-26-27 {
-    cites [quran-55-26-27]
+    cites [ayat-wajh-kekal]
     body {
         QS. Ar-Rahman [55]:26-27 —
         > *"Kullu man 'alaiha faan, wa yabqa wajhu Rabbika dzul jalali wal ikram"*

@@ -1,5 +1,5 @@
 package soul.alignment.agency-and-qadar.alignment-agent.manusia-authorized-executor
-import soul.revelation.quran.2.286 as quran-2-286
+import soul.revelation.quran.2.286 as ayat-wus
 
 synthesis synthesis-kasib-bukan-creator {
     body {
@@ -8,7 +8,7 @@ synthesis synthesis-kasib-bukan-creator {
 }
 
 revelation revelation-qs-al-baqarah-2-286 {
-    cites [quran-2-286]
+    cites [ayat-wus]
     body {
         QS. Al-Baqarah [2]:286 —
         > *"Laa yukallifullahu nafsan illa wus'ahaa, laha ma kasabat wa 'alaiha maktasabat..."*

@@ -1,6 +1,6 @@
 package soul.alignment.sleep-and-death.finalization.maut-lock-in
-import soul.revelation.hadith.bukhari.99 as hadith-bukhari-99
-import soul.revelation.quran.26.88-89 as quran-26-88-89
+import soul.revelation.hadith.bukhari.99 as hadits-qalb-salim
+import soul.revelation.quran.26.88-89 as ayat-qalb-salim
 
 synthesis synthesis-maut-frozen {
     body {
@@ -15,7 +15,7 @@ synthesis synthesis-final-commit-defense {
 }
 
 revelation revelation-qs-asy-syu-ara-26-88-89 {
-    cites [quran-26-88-89, hadith-bukhari-99]
+    cites [ayat-qalb-salim, hadits-qalb-salim]
     body {
         QS. Asy-Syu'ara [26]:88-89 —
         > *"Yauma lā yanfa'u mālun wa lā banūna, illā man atā Allāha biqalbin salīmin"*

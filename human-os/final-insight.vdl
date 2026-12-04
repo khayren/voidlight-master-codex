@@ -1,9 +1,9 @@
 package soul.human-os
-import soul.revelation.quran.13.28 as quran-13-28
+import soul.revelation.quran.13.28 as ayat-dhikr-qalb
 
 artifact final-insight {
     title "The Final Insight"
-    cites [quran-13-28]
+    cites [ayat-dhikr-qalb]
     body {
         > **You do not "find" yourself. You maintain a system.**
 

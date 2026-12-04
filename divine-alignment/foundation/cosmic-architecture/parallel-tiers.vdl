@@ -1,10 +1,10 @@
 package soul.alignment.foundation.cosmic-architecture
 import soul.alignment.foundation.cosmic-architecture.parallel-tiers.*
-import soul.revelation.quran.17.85 as quran-17-85
+import soul.revelation.quran.17.85 as ayat-ruh-amr
 
 artifact parallel-tiers {
     title "Parallel Tiers (Same Source, Different Filter Configs)"
-    cites [quran-17-85]
+    cites [ayat-ruh-amr]
     passages [
         analogy-tier-filter,
         prose {

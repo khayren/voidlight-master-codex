@@ -1,10 +1,10 @@
 package soul.axiom-zero
 import soul.axiom-zero.mitsaq-alast.*
-import soul.revelation.quran.7.172-173 as quran-7-172-173
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 artifact mitsaq-alast {
     title "Mitsaq Alast: Provisioning Handshake Record"
-    cites [quran-7-172-173]
+    cites [ayat-mitsaq-alast]
     includes [
         fitrah-provenance,
         memory-config-semantics,
