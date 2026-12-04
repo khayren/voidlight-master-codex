@@ -4,7 +4,7 @@ import soul.alignment.secure-by-alignment.introduction.*
 artifact introduction {
     title "INTRODUCTION: FROM DEFENSE IN DEPTH TO SECURE BY ALIGNMENT"
     passages [
-        synthesis-part-i-viii-mendefinisikan-arsitektur-wujud-mumkin-per,
+        synthesis-intro-recap,
         prose {
             Tapi threat model itu valid **hanya untuk node yang alignment-nya belum fully active.** Untuk wujud mumkin (per 0.1) dengan single-target niyyah (per 0.7) yang benar-benar clean, **threat surface-nya bukan zero karena di-defend. Threat surface-nya zero karena arsitekturnya tidak punya entry point untuk ego-driven attacks.**
         },

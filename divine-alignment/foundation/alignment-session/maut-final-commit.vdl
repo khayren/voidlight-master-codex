@@ -1,16 +1,21 @@
 package soul.alignment.foundation.alignment-session
 import soul.alignment.foundation.alignment-session.maut-final-commit.*
+import soul.revelation.hadith.bukhari.595 as hadits-qabdh-ruh
+import soul.revelation.hadith.bukhari.6320 as hadits-doa-tidur
+import soul.revelation.hadith.bukhari.7471 as hadits-ruh-dikembalikan
+import soul.revelation.hadith.muslim.2714a as hadits-doa-ampunan
+import soul.revelation.quran.39.42 as ayat-tawaffi
 
 artifact maut-final-commit {
     title "Termination (Maut): Final State Commit"
-    cites [soul.revelation.quran.39.42, soul.revelation.hadith.bukhari.595, soul.revelation.hadith.bukhari.7471, soul.revelation.hadith.bukhari.6320, soul.revelation.hadith.muslim.2714a]
+    cites [ayat-tawaffi, hadits-qabdh-ruh, hadits-ruh-dikembalikan, hadits-doa-tidur, hadits-doa-ampunan]
     passages [
-        synthesis-proses-token-revocation-alignment-token-ruh-ditarik,
+        synthesis-token-revocation,
         prose {
             Yang di-evaluate bukan "berapa banyak request yang sukses" — tapi **state of the Qalb at session end** (per 0.1: wujud mumkin, bukan shift ke wajib). Alignment adalah state operasional, bukan ontological upgrade.
         },
         revelation-qs-az-zumar-39-42,
-        revelation-hadits-riwayat-bukhari-no-3321-dan-muslim,
-        analogy-termination-final-state-commit-ke-immutable,
+        revelation-hadits-bukhari-3321-muslim-2245,
+        analogy-final-commit,
     ]
 }

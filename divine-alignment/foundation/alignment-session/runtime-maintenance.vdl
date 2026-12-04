@@ -4,7 +4,7 @@ import soul.alignment.foundation.alignment-session.runtime-maintenance.*
 artifact runtime-maintenance {
     title "Runtime (Life): Alignment Maintenance"
     passages [
-        synthesis-input-sistem-menerima-divine-signal-amr-terus-menerus,
+        synthesis-input-amr,
         prose {
             **Filtering:** Alignment Engine (Qalb) melakukan inspeksi paket terhadap bisikan ego atau malware.
 

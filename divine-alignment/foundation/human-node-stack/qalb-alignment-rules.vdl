@@ -4,7 +4,7 @@ import soul.alignment.foundation.human-node-stack.qalb-alignment-rules.*
 artifact qalb-alignment-rules {
     title "Qalb Alignment Rules"
     passages [
-        synthesis-qalb-bukan-sekadar-firewall-yang-nge-block-malware,
+        synthesis-qalb-engine,
         prose {
             | Rule | Tipe | Deskripsi |
             |---|---|---|

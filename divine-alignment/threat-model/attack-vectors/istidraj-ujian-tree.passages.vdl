@@ -1,6 +1,6 @@
 package soul.alignment.threat-model.attack-vectors.istidraj-ujian-tree
 
-synthesis synthesis-nikmat-bisa-jadi-ujian-bisa-jadi-istidraj {
+synthesis synthesis-nikmat-ujian-istidraj {
     body {
         Nikmat bisa jadi ujian, bisa jadi Istidraj — **bedanya di response, bukan di event.**
     }

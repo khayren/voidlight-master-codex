@@ -4,8 +4,8 @@ import soul.alignment.agency-and-qadar.qadar-qada-branching.muallaq-ports.*
 artifact muallaq-ports {
     title "Node Config, Mu'allaq Ports, and Realized Path"
     passages [
-        analogy-qadar-node-config-taqdir-mu-allaq-ports,
-        synthesis-qadar-node-config-per-individu-yang,
+        analogy-qadar-diagram,
+        synthesis-mubram-muallaq,
         prose {
             Bukan "baik" vs "buruk" dalam moralistic sense. Tapi "aligned" vs "drifted" dalam architectural sense.
         }

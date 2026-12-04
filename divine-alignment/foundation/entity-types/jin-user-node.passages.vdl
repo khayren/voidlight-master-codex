@@ -1,12 +1,15 @@
 package soul.alignment.foundation.entity-types.jin-user-node
+import soul.revelation.hadith.bukhari.773 as hadits-jin-mendengar
+import soul.revelation.quran.2.102 as ayat-sihir-babil
+import soul.revelation.quran.72.1 as ayat-jin-mendengar
 
-revelation revelation-karakteristik-teologis-punya-free-will-diuji {
+synthesis synthesis-karakteristik-jin {
     body {
         — Karakteristik teologis: punya free will, diuji, punya nafs, bisa taat atau rebel.
     }
 }
 
-analogy analogy-jin-node-ruh-niyyah-qalb {
+analogy analogy-jin-node-stack {
     body {
         ```
         Jin Node:   Ruh → Niyyah → Qalb → Aql ↔ Nafs → Qada → Qadar → Jasad (Smoke/Fire-Vessel)
@@ -15,15 +18,15 @@ analogy analogy-jin-node-ruh-niyyah-qalb {
     }
 }
 
-synthesis synthesis-jin-punya-read-access-ke-malakut {
-    cites [soul.revelation.quran.2.102, soul.revelation.quran.72.1]
+synthesis synthesis-jin-read-malakut {
+    cites [ayat-sihir-babil, ayat-jin-mendengar]
     body {
         — Jin punya Read Access ke Malakut dan tidak bisa write Dunya langsung (turunan dari QS. Al-Baqarah [2]:102 dan QS. Al-Jinn [72]:1). Tidak ada dalil tunggal yang eksplisit; konsep ini disintesis dari keterbatasan Jin berinteraksi dengan Dunya. Lihat Section 8.3.
     }
 }
 
 revelation revelation-qs-al-jinn-72-1 {
-    cites [soul.revelation.quran.72.1, soul.revelation.hadith.bukhari.773]
+    cites [ayat-jin-mendengar, hadits-jin-mendengar]
     body {
         QS. Al-Jinn [72]:1 —
         > *"Qul ūḥiya ilayya annahu istama'a nafarun minal-jinni fa-qālū innā sami'nā Qur'ānan 'ajabā"*

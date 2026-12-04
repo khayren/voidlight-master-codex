@@ -1,11 +1,13 @@
 package soul.alignment.sleep-and-death.finalization
 import soul.alignment.sleep-and-death.finalization.maut-lock-in.*
+import soul.revelation.hadith.bukhari.99 as hadits-qalb-salim
+import soul.revelation.quran.26.88-89 as ayat-qalb-salim
 
 artifact maut-lock-in {
     title "Maut — Permanent Alignment State Lock-in"
-    cites [soul.revelation.quran.26.88-89, soul.revelation.hadith.bukhari.99]
+    cites [ayat-qalb-salim, hadits-qalb-salim]
     passages [
-        synthesis-kalau-tidur-temporary-preview-tier-lain,
+        synthesis-maut-frozen,
         prose {
             | State Qalb saat Maut | Alam Kubur Experience |
             |---|---|
@@ -13,8 +15,8 @@ artifact maut-lock-in {
             | Neutral (Mariidh ringan) | Waiting room, gray, limited signal — alignment pending evaluation |
             | Kotor, ego dominant (Aghlaf) | Contraction, dark, noise amplification — drift state locked |
         },
-        synthesis-dua-defense-audit-sudah-structurally-invalid-sejak-iss,
+        synthesis-final-commit-defense,
         revelation-qs-asy-syu-ara-26-88-89,
-        revelation-ayat-ini-adalah-alignment-finalization-principle-hany,
+        synthesis-finalization-principle,
     ]
 }

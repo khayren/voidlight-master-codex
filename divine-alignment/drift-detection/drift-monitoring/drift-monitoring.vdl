@@ -9,6 +9,6 @@ artifact drift-monitoring {
         counter-drift-protocols
     ]
     passages [
-        synthesis-syirik-nggak-instan-tapi-drift-bertahap
+        synthesis-drift-bertahap
     ]
 }

@@ -7,8 +7,8 @@ artifact premis-series {
         prose {
             ### 0.1 Sistem yang Bersih dan Sistem yang Dibalik
         },
-        synthesis-premis-dua-arsitektur-satu-medan,
-        analogy-dua-arsitektur-satu-medan,
+        synthesis-premis-dua-arsitektur,
+        analogy-dua-arsitektur,
         prose {
             ### 0.2 Key Insight Premis
 

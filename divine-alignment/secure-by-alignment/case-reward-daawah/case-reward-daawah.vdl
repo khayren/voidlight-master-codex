@@ -5,7 +5,7 @@ artifact case-reward-daawah {
     title "CASE STUDY: REWARD-CENTRIC DAAWAH AS INVALID SYSTEM CALL"
     includes [
         phenomenon-drift,
-        why-it-fails,
+        why-reward-fails,
         auto-routing
     ]
 }

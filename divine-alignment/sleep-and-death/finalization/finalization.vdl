@@ -5,7 +5,7 @@ artifact finalization {
     title "SLEEP, DEATH & ALIGNMENT FINALIZATION"
     includes [
         tidur-suspension,
-        tier-access-during-sleep,
+        tier-access-tidur,
         maut-lock-in
     ]
 }

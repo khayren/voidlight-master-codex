@@ -1,6 +1,7 @@
 package soul.axiom-zero.implikasi-awal
+import soul.revelation.quran.112.1-4 as ayat-tawhid-ikhlas
 
-synthesis synthesis-1-node-beroperasi-selamanya-di-wujud-mumkin {
+synthesis synthesis-operasi-selamanya {
     body {
         1. Node beroperasi selamanya di Wujud Mumkin — direinstansiasi tiap saat oleh Source, bukan eksis mandiri.
         2. Node bisa menerima Amr-class input (Ruh) dari Alam al-Amr tanpa itu berarti node berbagi substansi dengan Source.
@@ -8,8 +9,8 @@ synthesis synthesis-1-node-beroperasi-selamanya-di-wujud-mumkin {
     }
 }
 
-revelation revelation-qs-al-ikhlas-112-1-4-surat-ini-adalah {
-    cites [soul.revelation.quran.112.1-4]
+revelation revelation-qs-al-ikhlas-112-1-4 {
+    cites [ayat-tawhid-ikhlas]
     body {
         QS. Al-Ikhlas [112]:1-4 — Surat ini adalah anchor tertinggi tawhid di seluruh dokumen. Dipanggil ulang secara eksplisit di sini, bukan diasumsikan implisit di background.
         >

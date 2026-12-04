@@ -1,6 +1,6 @@
 package soul.alignment.drift-detection.drift-monitoring.drift-cascade-pattern
 
-analogy analogy-step-1-minor-ego-bruise-auto-defensive {
+analogy analogy-cascade-steps {
     body {
         ```
         Step 1: Minor ego bruise → Auto-defensive

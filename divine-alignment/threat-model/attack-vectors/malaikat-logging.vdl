@@ -1,11 +1,12 @@
 package soul.alignment.threat-model.attack-vectors
 import soul.alignment.threat-model.attack-vectors.malaikat-logging.*
+import soul.revelation.quran.82.10-11 as ayat-kiraman-katibin
 
 artifact malaikat-logging {
     title "Malaikat as Network Security & Alignment Logging"
-    cites [soul.revelation.quran.82.10-11]
+    cites [ayat-kiraman-katibin]
     passages [
-        revelation-monitor-dunya-untuk-setan-intrusion,
+        synthesis-malaikat-monitoring,
         revelation-qs-al-infitar-82-10-11
     ]
 }

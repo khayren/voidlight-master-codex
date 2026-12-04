@@ -1,8 +1,9 @@
 package soul.human-os
+import soul.revelation.quran.55.33 as ayat-batas-kuasa
 
 artifact overview {
     title "What Is This?"
-    cites [soul.revelation.quran.55.33]
+    cites [ayat-batas-kuasa]
     body {
         This is not an app. Not a productivity system. Not a life hack.
 

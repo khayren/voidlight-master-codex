@@ -1,6 +1,6 @@
-package soul.alignment.sleep-and-death.finalization.tier-access-during-sleep
+package soul.alignment.sleep-and-death.finalization.tier-access-tidur
 
-synthesis synthesis-qalb-state-tier-access {
+synthesis synthesis-qalb-tier {
     body {
         | Qalb State | Tier Access |
         |---|---|
@@ -10,7 +10,7 @@ synthesis synthesis-qalb-state-tier-access {
     }
 }
 
-analogy analogy-tidur-temporary-firewall-relaxation-node-dengan {
+analogy analogy-firewall-relaxation {
     body {
         Tidur = temporary firewall relaxation. Node dengan Qalb bersih = relaxed tapi tetap secure (signal bersih masuk). Node dengan Qalb kotor = relaxed dan vulnerable (noise masuk lebih gampang).
     }

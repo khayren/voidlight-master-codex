@@ -1,6 +1,7 @@
 package soul.alignment.threat-model.attack-vectors.malaikat-logging
+import soul.revelation.quran.82.10-11 as ayat-kiraman-katibin
 
-revelation revelation-monitor-dunya-untuk-setan-intrusion {
+synthesis synthesis-malaikat-monitoring {
     body {
         - **Monitor** Dunya untuk setan intrusion — deteksi alignment attack
         - **Log** seluruh aktivitas node (amal baik & buruk) — alignment state tracking
@@ -10,7 +11,7 @@ revelation revelation-monitor-dunya-untuk-setan-intrusion {
 }
 
 revelation revelation-qs-al-infitar-82-10-11 {
-    cites [soul.revelation.quran.82.10-11]
+    cites [ayat-kiraman-katibin]
     body {
         QS. Al-Infitar [82]:10-11 —
         > *"Wa inna 'alaikum lahafizhiin, kiraaman kaatibiin"*

@@ -1,13 +1,14 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol
+import soul.revelation.quran.2.156 as ayat-innalillah
 
-synthesis synthesis-tazkiyah-adalah-quarantine-delete-noise {
+synthesis synthesis-tazkiyah-quarantine {
     body {
         Tazkiyah adalah **quarantine + delete** — noise sources di-identify, di-isolate, di-purge. Tapi ada layer di atas Tazkiyah: **Transmutasi** — energy dari Nafs Ammarah nggak di-delete, tapi di-**redirect** jadi fuel untuk alignment (cinta Ilahi).
     }
 }
 
 revelation revelation-qs-al-baqarah-2-156 {
-    cites [soul.revelation.quran.2.156]
+    cites [ayat-innalillah]
     body {
         QS. Al-Baqarah [2]:156 —
         > *"Innaa lillaahi wa innaa ilaihi raaji'uun"*
@@ -17,7 +18,7 @@ revelation revelation-qs-al-baqarah-2-156 {
     }
 }
 
-revelation revelation-ayat-ini-adalah-ownership-dissolution-command-yang {
+synthesis synthesis-ownership-dissolution {
     body {
         Ayat ini adalah **ownership dissolution command** yang enable transmutasi. Semua energy di node (nafsu, keinginan duniawi, bahkan trauma) adalah **derivative signals dari Source.** Node nggak own apapun. Node cuma host yang redirect energy ke alignment target.
     }

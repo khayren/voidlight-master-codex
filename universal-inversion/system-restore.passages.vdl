@@ -1,7 +1,8 @@
 package soul.universal-inversion.system-restore
+import soul.revelation.quran.91.9-10 as ayat-qad-aflaha
 
 revelation revelation-qad-aflaha-91-9-10 {
-    cites [soul.revelation.quran.91.9-10]
+    cites [ayat-qad-aflaha]
     body {
         QS. Asy-Syams [91]:9-10 — "qad aflaha man zakkaha, wa qad khaba
         man dassaha": beruntung yang menyucikan jiwa, rugi yang
@@ -18,7 +19,7 @@ revelation revelation-qad-aflaha-91-9-10 {
     }
 }
 
-synthesis synthesis-system-restore-tiga-titik {
+synthesis synthesis-restore-tiga-titik {
     body {
         (Per 0.8 dan vocabulary korpus: qalb = Alignment Engine, nafs =
         Internal Noise Source.) Dokumentasi final (Al-Qur'an) sudah

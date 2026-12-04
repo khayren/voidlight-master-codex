@@ -1,7 +1,8 @@
 package soul.axiom-zero.dua-kelas-wujud
+import soul.revelation.quran.55.26-27 as ayat-wajh-kekal
 
 revelation revelation-qs-ar-rahman-55-26-27 {
-    cites [soul.revelation.quran.55.26-27]
+    cites [ayat-wajh-kekal]
     body {
         QS. Ar-Rahman [55]:26-27 —
         > *"Kullu man 'alaiha faan, wa yabqa wajhu Rabbika dzul jalali wal ikram"*
@@ -11,7 +12,7 @@ revelation revelation-qs-ar-rahman-55-26-27 {
     }
 }
 
-synthesis synthesis-ini-bukan-gradasi-bukan-makin-align-makin {
+synthesis synthesis-bukan-gradasi {
     body {
         Ini bukan gradasi. Bukan "makin align makin deket ke wujud wajib." Dua kelas ini terpisah kategoris — tidak ada jalur upgrade dari mumkin ke wajib, seberapa pun tinggi alignment sebuah node. Framework ini menolak setiap pembacaan yang menyiratkan sebaliknya.
     }

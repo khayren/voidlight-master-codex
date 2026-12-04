@@ -1,9 +1,10 @@
 package soul.alignment.case-studies.firaun-umar-istidraj.istidraj-test-vs-degradation
 import soul.alignment.case-studies.firaun-umar-istidraj.istidraj-test-vs-degradation.scenario-istidraj.*
+import soul.revelation.quran.42.27 as ayat-rezeki-terukur
 
 artifact scenario-istidraj {
     title "Scenario B: Istidraj (Degradation Path)"
-    cites [soul.revelation.quran.42.27]
+    cites [ayat-rezeki-terukur]
     passages [
         synthesis-orang-miskin-yang-diberi-harta-response-lupa,
         prose {

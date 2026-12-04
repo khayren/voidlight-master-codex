@@ -1,6 +1,6 @@
-package soul.alignment.secure-by-alignment.translation-protocol.the-problem
+package soul.alignment.secure-by-alignment.translation-protocol.masalah-translasi
 
-synthesis synthesis-framework-wujud-mumkin-per-0-1-nggak-bisa {
+synthesis synthesis-translasi-panic {
     body {
         Framework wujud mumkin (per 0.1) nggak bisa di-translate ke bahasa transaksional ("amal supaya dapat pahala") tanpa **alignment truncation**. Tapi node dengan layer rendah nggak bisa process bahasa alignment langsung — bakal kernel panic.
     }

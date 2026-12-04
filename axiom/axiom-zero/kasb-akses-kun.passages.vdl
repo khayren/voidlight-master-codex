@@ -1,7 +1,9 @@
 package soul.axiom-zero.kasb-akses-kun
+import soul.revelation.quran.37.96 as ayat-khalq-afal
+import soul.revelation.quran.8.17 as ayat-kasb-badar
 
 revelation revelation-qs-al-anfal-8-17 {
-    cites [soul.revelation.quran.8.17]
+    cites [ayat-kasb-badar]
     body {
         QS. Al-Anfal [8]:17 —
         > *"Falam taqtuluhum wa lakinnallaha qatalahum, wa ma ramaita idz ramaita wa lakinnallaha rama, wa li yubliya al-mu'minina minhu balaan hasanan, innallaha sami'un 'alim"*
@@ -16,7 +18,7 @@ revelation revelation-qs-al-anfal-8-17 {
 }
 
 revelation revelation-qs-as-saffat-37-96 {
-    cites [soul.revelation.quran.37.96]
+    cites [ayat-khalq-afal]
     body {
         QS. As-Saffat [37]:96 —
         > *"Wallahu khalaqakum wa ma ta'malun"*
@@ -30,7 +32,7 @@ revelation revelation-qs-as-saffat-37-96 {
     }
 }
 
-synthesis synthesis-posisi-kalam-framework-kasb-khalq-afal {
+synthesis synthesis-posisi-kasb-khalq {
     body {
         [Posisi doktrinal framework — deklarasi eksplisit, dengan basis tekstual tertelusur:] Framework ini mengambil posisi kerja kalam Asy'ari: perbuatan makhluk adalah ciptaan Allah (khalq al-af'al), sementara perbuatan itu dikasbkan — diatribusikan — kepada manusia (kasb). Pemetaan teknis "akses Kun" adalah sintesis arsitektur framework atas posisi ini. Basis sumbernya:
 
@@ -42,7 +44,7 @@ synthesis synthesis-posisi-kalam-framework-kasb-khalq-afal {
     }
 }
 
-synthesis synthesis-manusia-mengakses-abstraksi-kun-dalam-scope-terbatas {
+synthesis synthesis-akses-kun-terbatas {
     body {
         Manusia mengakses abstraksi Kun dalam scope terbatas — berjalan, melihat, bernafas, berpikir — lewat koneksi Amr yang disediakan Source secara terus-menerus. Ini bukan agency di level daya cipta. Ini layer sistem yang terhubung, dan koneksi itu bukan fitur opsional: tanpanya, tidak ada eksekusi sama sekali, sebagaimana thread tanpa scheduler access tidak bisa jalan meski kodenya lengkap.
     }

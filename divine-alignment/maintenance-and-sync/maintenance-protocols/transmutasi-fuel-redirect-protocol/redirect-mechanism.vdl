@@ -1,10 +1,10 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol
-import soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol.the-redirect-mechanism.*
+import soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol.redirect-mechanism.*
 
-artifact the-redirect-mechanism {
+artifact redirect-mechanism {
     title "The Redirect Mechanism"
     passages [
-        analogy-saat-ownership-illusion-di-break-qs-2-156-energy,
+        analogy-auto-route-ridha,
         prose {
             Ini bukan willpower. Ini **architecture behavior** yang terjadi setelah ownership dissolution.
 

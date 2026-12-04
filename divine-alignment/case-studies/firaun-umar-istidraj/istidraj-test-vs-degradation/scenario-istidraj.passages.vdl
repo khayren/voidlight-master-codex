@@ -1,4 +1,5 @@
 package soul.alignment.case-studies.firaun-umar-istidraj.istidraj-test-vs-degradation.scenario-istidraj
+import soul.revelation.quran.42.27 as ayat-rezeki-terukur
 
 synthesis synthesis-orang-miskin-yang-diberi-harta-response-lupa {
     body {
@@ -7,7 +8,7 @@ synthesis synthesis-orang-miskin-yang-diberi-harta-response-lupa {
 }
 
 revelation revelation-qs-asy-syura-42-27 {
-    cites [soul.revelation.quran.42.27]
+    cites [ayat-rezeki-terukur]
     body {
         QS. Asy-Syura [42]:27 —
         > *"Wa law basaṭallāhur-rizqa li'ibādihī labaghau fil-arḍi wa lākin yunazzilu biqadarin mā yasyā'u, innahū bi'ibādihī khabīrun baṣīr."*

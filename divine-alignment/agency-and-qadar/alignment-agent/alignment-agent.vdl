@@ -4,7 +4,7 @@ import soul.alignment.agency-and-qadar.alignment-agent.*
 artifact alignment-agent {
     title "AGENCY ARCHITECTURE: THE ALIGNMENT AGENT"
     includes [
-        manusia-as-authorized-executor-not-independent-actor,
+        manusia-authorized-executor,
         agency-vs-fatalisme,
         alignment-recovery-protocol,
         boot-sequence-niat

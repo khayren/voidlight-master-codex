@@ -1,11 +1,12 @@
 package soul.axiom-zero
 import soul.axiom-zero.implikasi-awal.*
+import soul.revelation.quran.112.1-4 as ayat-tawhid-ikhlas
 
 artifact implikasi-awal {
     title "Implikasi Awal"
-    cites [soul.revelation.quran.112.1-4]
+    cites [ayat-tawhid-ikhlas]
     passages [
-        synthesis-1-node-beroperasi-selamanya-di-wujud-mumkin,
-        revelation-qs-al-ikhlas-112-1-4-surat-ini-adalah,
+        synthesis-operasi-selamanya,
+        revelation-qs-al-ikhlas-112-1-4,
     ]
 }

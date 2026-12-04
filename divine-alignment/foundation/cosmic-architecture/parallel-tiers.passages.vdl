@@ -1,6 +1,6 @@
 package soul.alignment.foundation.cosmic-architecture.parallel-tiers
 
-analogy analogy-tier-signal-manifestation-filter {
+analogy analogy-tier-filter {
     body {
         | Tier | Signal Manifestation | Filter Config | Entities |
         |---|---|---|---|

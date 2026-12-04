@@ -1,13 +1,14 @@
 package soul.axiom-zero.afal-vs-dzat
+import soul.revelation.quran.35.16-17 as ayat-khalq-jadid
 
-synthesis synthesis-manusia-sebagai-location-of-manifestation-makna {
+synthesis synthesis-lokus-manifestasi {
     body {
         Manusia sebagai *location of manifestation* — makna literalnya adalah tempat sesuatu diwujudkan oleh Allah. Bukan shared wujud. Allah tidak "muncul jadi" manusia; Allah *menyebabkan* manusia berwujud (majazi), dan manusia adalah lokasi tempat penyebaban itu terjadi — bukan lokasi tempat substansi Allah muncul.
     }
 }
 
 revelation revelation-qs-fatir-35-16-17 {
-    cites [soul.revelation.quran.35.16-17]
+    cites [ayat-khalq-jadid]
     body {
         QS. Fatir [35]:16-17 —
         > *"In yasha' yuzhibkum wa ya'ti bi-khalqin jadid, wa ma dzalika 'alallahi bi 'aziz"*

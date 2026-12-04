@@ -1,0 +1,10 @@
+package soul.alignment.sleep-and-death.finalization
+import soul.alignment.sleep-and-death.finalization.tier-access-tidur.*
+
+artifact tier-access-tidur {
+    title "Tier Access During Sleep"
+    passages [
+        synthesis-qalb-tier,
+        analogy-firewall-relaxation
+    ]
+}

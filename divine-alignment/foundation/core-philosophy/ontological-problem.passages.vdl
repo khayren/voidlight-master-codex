@@ -1,13 +1,14 @@
 package soul.alignment.foundation.core-philosophy.ontological-problem
+import soul.revelation.quran.20.14 as ayat-sholat-dzikr
 
-synthesis synthesis-framework-lama-v3-x-membingkai-masalah-utama-sebagai {
+synthesis synthesis-v3-framing {
     body {
         Framework lama (v3.x) membingkai masalah utama sebagai: *"Apa yang benar-benar ada?"* — sebuah pertanyaan ontologis yang membuka risiko interpretasi pantheist, incarnation, atau pengaburan batasan antara Khalik dan makhluk.
     }
 }
 
 revelation revelation-qs-taha-20-14 {
-    cites [soul.revelation.quran.20.14]
+    cites [ayat-sholat-dzikr]
     body {
         QS. Taha [20]:14 —
         > *"Innanī Anā Allāhu lā ilāha illā Ana fa-'budnī wa aqimiṣ-ṣalāta li-dzikrī"*
@@ -17,7 +18,7 @@ revelation revelation-qs-taha-20-14 {
     }
 }
 
-analogy analogy-framework-ini-menjawab-client-wujud-mumkin-per {
+analogy analogy-client-server {
     body {
         Framework ini menjawab: "Client (wujud mumkin, per 0.1) eksis hanya karena terus menerima sustain signal dari server (Wujud Wajib, per 0.2). Bukan pertanyaan apakah client dan server "satu" — tapi bagaimana client, sebagai eksistensi penuh yang contingent, menavigasi ketergantungan penuhnya pada server."
     }

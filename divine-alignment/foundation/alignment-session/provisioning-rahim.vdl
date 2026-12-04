@@ -1,0 +1,19 @@
+package soul.alignment.foundation.alignment-session
+import soul.alignment.foundation.alignment-session.provisioning-rahim.*
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+import soul.revelation.quran.32.7-9 as ayat-khalq-adam
+import soul.revelation.quran.32.9 as ayat-tiupan-ruh
+
+artifact provisioning-rahim {
+    title "Provisioning (Rahim): Token Injection"
+    cites [
+        ayat-tiupan-ruh,
+        ayat-khalq-adam,
+        ayat-ruh-amr
+    ]
+    passages [
+        synthesis-injection-ruh,
+        revelation-qs-as-sajdah-32-9,
+        analogy-provisioning-os
+    ]
+}

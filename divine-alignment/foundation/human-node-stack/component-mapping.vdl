@@ -4,7 +4,7 @@ import soul.alignment.foundation.human-node-stack.component-mapping.*
 artifact component-mapping {
     title "Component Mapping"
     passages [
-        synthesis-setiap-komponen-spiritual-dalam-human-node-adalah,
+        synthesis-komponen-infra,
         prose {
             | Komponen Spiritual | Analogi Technical | Fungsi dalam Alignment Architecture |
             |---|---|---|

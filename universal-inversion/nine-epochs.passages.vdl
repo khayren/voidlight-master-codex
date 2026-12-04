@@ -1,7 +1,23 @@
 package soul.universal-inversion.nine-epochs
+import soul.revelation.quran.11.36-48 as ayat-kapal-nuh
+import soul.revelation.quran.15.80-84 as ayat-tsamud-gunung
+import soul.revelation.quran.15.9 as ayat-wahyu-terproteksi
+import soul.revelation.quran.2.31-33 as ayat-nama-adam
+import soul.revelation.quran.20.88 as ayat-lembu-emas
+import soul.revelation.quran.20.97 as ayat-la-misas
+import soul.revelation.quran.33.40 as ayat-khataman-nabi
+import soul.revelation.quran.34.12-14 as ayat-sulaiman-kuasa
+import soul.revelation.quran.38.30-40 as ayat-daud-sulaiman
+import soul.revelation.quran.4.157 as ayat-bantahan-salib
+import soul.revelation.quran.4.171 as ayat-isa-tauhid
+import soul.revelation.quran.5.116-117 as ayat-isa-bantahan
+import soul.revelation.quran.54.11-15 as ayat-pintu-taufan
+import soul.revelation.quran.7.73-79 as ayat-tsamud-unta
+import soul.revelation.quran.89.6-8 as ayat-iram-ad
+import soul.revelation.quran.9.30 as ayat-anak-allah
 
 revelation revelation-standard-definitions-2-31-33 {
-    cites [soul.revelation.quran.2.31-33]
+    cites [ayat-nama-adam]
     body {
         QS. Al-Baqarah [2]:31-33 — Allah mengajari Adam nama-nama segala
         sesuatu dan mengalahkan tantangan malaikat lewat Adam. Blok dalil
@@ -40,7 +56,7 @@ synthesis synthesis-epoch-1-ancestor-worship {
 }
 
 revelation revelation-banjir-nuh-11-36-48-54-11-15 {
-    cites [soul.revelation.quran.11.36-48, soul.revelation.quran.54.11-15]
+    cites [ayat-kapal-nuh, ayat-pintu-taufan]
     body {
         Banjir Nuh dan keselamatan kapal adalah kejadian yang ditegaskan
         Qur'an: QS. Hud [11]:36-48 dan QS. Al-Qamar [54]:11-15. Blok dalil
@@ -72,9 +88,9 @@ synthesis synthesis-epoch-2-anunnaki {
 
 revelation revelation-ad-tsamud-89-6-8-7-73-79-15-80-84 {
     cites [
-        soul.revelation.quran.89.6-8,
-        soul.revelation.quran.7.73-79,
-        soul.revelation.quran.15.80-84
+        ayat-iram-ad,
+        ayat-tsamud-unta,
+        ayat-tsamud-gunung
     ]
     body {
         Kaum 'Ad dan Iram Zaatil 'Imaad (QS. Al-Fajr [89]:6-8), serta
@@ -100,7 +116,7 @@ synthesis synthesis-epoch-3-4-branching {
 }
 
 revelation revelation-putusan-samiri-20-97 {
-    cites [soul.revelation.quran.20.97]
+    cites [ayat-la-misas]
     body {
         QS. Ta-Ha [20]:97 — putusan Musa 'alaihissalam atas Samiri:
         pengasingan total ("la misas"), orang tidak boleh menyentuhnya dan
@@ -116,7 +132,7 @@ revelation revelation-putusan-samiri-20-97 {
 }
 
 synthesis synthesis-epoch-5-samiri-beta-tester {
-    cites [soul.revelation.quran.20.88]
+    cites [ayat-lembu-emas]
     body {
         (Dari blok 20:85-97; perincian riwayat tafsir tentang asal tanahnya
         diambil dari literatur tafsir, bukan ayat.) Kasus Samiri adalah
@@ -148,8 +164,8 @@ synthesis synthesis-epoch-5-akhenaten {
 
 revelation revelation-kekuasaan-daud-sulaiman-38-30-40-34-12-14 {
     cites [
-        soul.revelation.quran.38.30-40,
-        soul.revelation.quran.34.12-14
+        ayat-daud-sulaiman,
+        ayat-sulaiman-kuasa
     ]
     body {
         Kekuasaan Daud 'alaihissalam dan Sulaiman 'alaihissalam, termasuk
@@ -173,7 +189,7 @@ synthesis synthesis-epoch-6-shinto-purba {
 }
 
 revelation revelation-uzair-anak-allah-9-30 {
-    cites [soul.revelation.quran.9.30]
+    cites [ayat-anak-allah]
     body {
         QS. At-Tawbah [9]:30 — Yahudi berkata "Uzair anak Allah" dan
         Nasrani berkata "Al-Masih anak Allah": ucapan mulut mereka, meniru
@@ -208,9 +224,9 @@ synthesis synthesis-epoch-7-dying-god-axial {
 
 revelation revelation-misi-isa-4-171-5-116-117-4-157 {
     cites [
-        soul.revelation.quran.4.171,
-        soul.revelation.quran.5.116-117,
-        soul.revelation.quran.4.157
+        ayat-isa-tauhid,
+        ayat-isa-bantahan,
+        ayat-bantahan-salib
     ]
     body {
         Misi Isa 'alaihissalam terdokumentasi langsung: penegasan Tauhid
@@ -241,7 +257,7 @@ synthesis synthesis-epoch-8-overlay-trinitas {
 }
 
 revelation revelation-dokumentasi-terproteksi-15-9 {
-    cites [soul.revelation.quran.15.9]
+    cites [ayat-wahyu-terproteksi]
     body {
         QS. Al-Hijr [15]:9 — "Sesungguhnya Kami sendiri yang menurunkan
         peringatan itu, dan Kami pula yang menjaganya." Blok dalil penuh
@@ -249,7 +265,7 @@ revelation revelation-dokumentasi-terproteksi-15-9 {
     }
 }
 
-synthesis synthesis-epoch-9-the-great-merge {
+synthesis synthesis-epoch-9-great-merge {
     body {
         Inilah *release* terakhir: risalah dengan dokumentasi
         write-protected. Perbedaan strukturalnya dengan semua epoch
@@ -265,7 +281,7 @@ synthesis synthesis-epoch-9-the-great-merge {
 }
 
 revelation revelation-khaataman-nabiyyeen-33-40 {
-    cites [soul.revelation.quran.33.40]
+    cites [ayat-khataman-nabi]
     body {
         QS. Al-Ahzab [33]:40 — "wa Khaataman Nabiyyeen": Muhammad ﷺ adalah
         penutup para nabi. Blok dalil penuh ada di modul dalil:

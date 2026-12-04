@@ -1,9 +1,10 @@
 package soul.axiom-zero
 import soul.axiom-zero.dua-kelas-wujud.*
+import soul.revelation.quran.55.26-27 as ayat-wajh-kekal
 
 artifact dua-kelas-wujud {
     title "Dua Kelas Wujud"
-    cites [soul.revelation.quran.55.26-27]
+    cites [ayat-wajh-kekal]
     passages [
         revelation-qs-ar-rahman-55-26-27,
         prose {
@@ -14,6 +15,6 @@ artifact dua-kelas-wujud {
             | **Wujud Wajib** | Eksis karena Dzat-Nya sendiri, tidak butuh apapun buat eksis | Necessary, tidak binasa | Allah semata |
             | **Wujud Mumkin** | Eksis karena diberi/dipinjemkan, butuh Source buat eksis | Contingent, faan (binasa/sementara) | Seluruh makhluk, seluruh node |
         },
-        synthesis-ini-bukan-gradasi-bukan-makin-align-makin,
+        synthesis-bukan-gradasi,
     ]
 }

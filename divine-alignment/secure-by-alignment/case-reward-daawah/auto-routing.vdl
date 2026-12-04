@@ -4,7 +4,7 @@ import soul.alignment.secure-by-alignment.case-reward-daawah.auto-routing.*
 artifact auto-routing {
     title "The Auto-Routing Behavior"
     passages [
-        synthesis-wujud-mumkin-per-0-1-dengan-state-aligned,
+        synthesis-autoroute-reward,
         prose {
             Ini bukan willpower. Ini **architecture behavior** dari single-target system.
 

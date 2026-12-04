@@ -1,11 +1,12 @@
 package soul.alignment.sleep-and-death.finalization
 import soul.alignment.sleep-and-death.finalization.tidur-suspension.*
+import soul.revelation.quran.39.42 as ayat-tawaffi
 
 artifact tidur-suspension {
     title "Tidur — Minor Death / Temporary Alignment State Suspension"
-    cites [soul.revelation.quran.39.42]
+    cites [ayat-tawaffi]
     passages [
-        revelation-alignment-token-ruh-gak-revoked-tapi,
+        synthesis-token-scope-tidur,
         prose {
             **Dream** = packet receipt dari tier yang biasanya blocked. Firewall (Qalb) relaxed → trafik yang daytime di-DROP, sekarang bisa masuk. Dream bukan "bukan realitas" — dream adalah *lower-filter signal reception*.
         },

@@ -1,11 +1,11 @@
 package soul
 import soul.human-os.*
-import soul.revelation.quran.55.33 as ar-rahman
+import soul.revelation.quran.55.33 as ayat-batas-kuasa
 
 framework human-os {
     title "Voidlight Human OS"
     version "1.0.1"
-    grounded_in [ar-rahman]
+    grounded_in [ayat-batas-kuasa]
     includes [
         preface,
         overview,

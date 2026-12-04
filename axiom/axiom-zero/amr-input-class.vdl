@@ -1,18 +1,22 @@
 package soul.axiom-zero
 import soul.axiom-zero.amr-input-class.*
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+import soul.revelation.quran.30.30 as ayat-fitrah
+import soul.revelation.quran.32.7 as ayat-khalq-tahapan
+import soul.revelation.quran.36.82 as ayat-kun-fayakun
 
 artifact amr-input-class {
     title "Amr Sebagai Input Class, Bukan Substance Transfer"
     cites [
-        soul.revelation.quran.17.85,
-        soul.revelation.quran.36.82,
-        soul.revelation.quran.32.7,
-        soul.revelation.quran.30.30
+        ayat-ruh-amr,
+        ayat-kun-fayakun,
+        ayat-khalq-tahapan,
+        ayat-fitrah
     ]
     passages [
         revelation-qs-al-isra-17-85,
         revelation-qs-yasin-36-82,
-        synthesis-al-qur-an-konsisten-memisahkan-dua-register-proses-pen,
+        synthesis-register-khalq-amr,
         prose {
             Firewall wajib di titik ini:
 
@@ -21,6 +25,6 @@ artifact amr-input-class {
             Menerima input dari suatu Source tidak membuat penerima inherit status ontologis Source tersebut. Command bisa datang dari yang Wajibul Wujud, tapi penerima Command tetap Mumkinul Wujud — tidak ada transfer status lewat proses penerimaan.
         },
         revelation-qs-as-sajdah-32-7,
-        analogy-kayak-thread-yang-menerima-signal-dari-kernel,
+        analogy-thread-kernel,
     ]
 }

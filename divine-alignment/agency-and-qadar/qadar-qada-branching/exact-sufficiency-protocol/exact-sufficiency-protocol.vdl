@@ -1,15 +1,16 @@
 package soul.alignment.agency-and-qadar.qadar-qada-branching
 import soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.*
+import soul.revelation.quran.2.286 as ayat-wus
 
 artifact exact-sufficiency-protocol {
     title "Exact Sufficiency Protocol"
-    cites [soul.revelation.quran.2.286]
-    includes [soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.exact-sufficiency-vs-barakah, soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.the-10v-threshold]
+    cites [ayat-wus]
+    includes [soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.exact-sufficiency-vs-barakah, soul.alignment.agency-and-qadar.qadar-qada-branching.exact-sufficiency-protocol.threshold-10v]
     passages [
-        synthesis-qadar-bukan-cuma-fixed-points-dan-branching,
+        synthesis-qadar-precision,
         prose {
             > *"Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya."* (QS. Al-Baqarah [2]:286)
         },
-        revelation-ayat-ini-adalah-resource-allocation-principle
+        synthesis-resource-allocation
     ]
 }

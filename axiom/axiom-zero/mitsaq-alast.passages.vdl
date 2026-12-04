@@ -1,7 +1,8 @@
 package soul.axiom-zero.mitsaq-alast
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 revelation revelation-qs-al-a-raf-7-172-173 {
-    cites [soul.revelation.quran.7.172-173]
+    cites [ayat-mitsaq-alast]
     body {
         QS. Al-A'raf [7]:172-173 —
         > *"Wa idz akhadza Rabbuka min bani Adama min zhuhurihim dzurriyyatahum wa asyhadahum 'ala anfusihim alastu bi rabbikum, qalu bala syahidna, an taqulu yauma al-qiyamati inna kunna 'an hadza ghafilin. Au taqulu innama asyraka abauna min qablu wa kunna dzurriyyatan mim ba'dihim, afa antum iliqina 'amila ahlil bathil"*
@@ -11,7 +12,7 @@ revelation revelation-qs-al-a-raf-7-172-173 {
     }
 }
 
-synthesis synthesis-ini-satu-satunya-ceremony-di-seluruh-arsitektur-yang {
+synthesis synthesis-ceremony-alast {
     body {
         Ini satu-satunya ceremony di seluruh arsitektur yang terjadi ke ruh sebelum runtime. Provisioning (5.1) itu injeksi one-way: token masuk, node aktif. Mitsaq Alast bukan injeksi — ini handshake: prompt dari Issuer, response dari node, kesaksian yang signed atas diri node sendiri. Dan scope-nya per-node: kesaksiannya diambil "'ala anfusihim" — atas diri masing-masing — bukan config global yang di-broadcast sekali untuk semua.
     }

@@ -1,6 +1,6 @@
 package soul.alignment.secure-by-alignment.cross-node-observation.technical-specification
 
-analogy analogy-node-a-kernel-aligned-single-target {
+analogy analogy-node-spec {
     body {
         ```
         Node A (Kernel Aligned — Single-Target):

@@ -1,9 +1,0 @@
-package soul.alignment.secure-by-alignment.cross-node-observation
-import soul.alignment.secure-by-alignment.cross-node-observation.the-phenomenon.*
-
-artifact the-phenomenon {
-    title "The Phenomenon"
-    passages [
-        synthesis-node-dengan-state-aligned-sebuah-wujud
-    ]
-}

@@ -1,8 +1,10 @@
 package soul.alignment.appendix
+import soul.revelation.quran.55.26 as ayat-kullu-faan
+import soul.revelation.quran.7.172 as ayat-alastu
 
 artifact glossary {
     title "GLOSSARY: AXIOM 0 TERMS"
-    cites [soul.revelation.quran.55.26, soul.revelation.quran.7.172]
+    cites [ayat-kullu-faan, ayat-alastu]
     body {
 
         | Term | Definition | Axiom Reference |

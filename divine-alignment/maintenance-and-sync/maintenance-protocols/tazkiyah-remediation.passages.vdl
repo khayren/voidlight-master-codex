@@ -1,13 +1,14 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.tazkiyah-remediation
+import soul.revelation.quran.91.9-10 as ayat-qad-aflaha
 
-synthesis synthesis-nafs-yang-kotor-bukan-cuma-slow-performance {
+synthesis synthesis-nafs-rootkit {
     body {
         Nafs yang kotor bukan cuma "slow performance" — itu **full-blown compromise**. Rootkit di kernel level yang mengganggu setiap alignment signal.
     }
 }
 
 revelation revelation-qs-asy-syams-91-9-10 {
-    cites [soul.revelation.quran.91.9-10]
+    cites [ayat-qad-aflaha]
     body {
         QS. Asy-Syams [91]:9-10 —
         > *"Qad aflaha man zakkaahaa, wa qad khaaba man dassaahaa"*
@@ -17,7 +18,7 @@ revelation revelation-qs-asy-syams-91-9-10 {
     }
 }
 
-revelation revelation-ayat-ini-adalah-alignment-success-metric {
+synthesis synthesis-success-metric {
     body {
         — Ayat ini adalah *alignment success metric*: beruntung = node yang achieve clean alignment state melalui tazkiyah.
     }
