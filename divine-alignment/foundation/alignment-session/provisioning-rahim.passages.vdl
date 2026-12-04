@@ -1,13 +1,16 @@
-package soul.alignment.foundation.alignment-session.provisioning-rahim-token-injection
+package soul.alignment.foundation.alignment-session.provisioning-rahim
+import soul.revelation.quran.17.85 as quran-17-85
+import soul.revelation.quran.32.7-9 as quran-32-7-9
+import soul.revelation.quran.32.9 as quran-32-9
 
-revelation revelation-inisialisasi-hardware-jasad-diikuti-dengan-injection {
+synthesis synthesis-injection-ruh {
     body {
         Inisialisasi hardware (jasad) diikuti dengan **injection Alignment Token (Ruh)**. Status berubah dari Offline → Active. Fitrah (default config untuk wujud mumkin baru, per 0.1–0.2) sudah terpasang — dan fitrah itu bukan config arbitrer: ruh yang di-inject adalah ruh yang sama yang pernah menjawab bala di Mitsaq Alast (0.8).
     }
 }
 
-revelation revelation-qs-as-sajdah-32-9-kutipan-dari-ayat {
-    cites [soul.revelation.quran.32.9, soul.revelation.quran.32.7-9, soul.revelation.quran.17.85]
+revelation revelation-qs-as-sajdah-32-9 {
+    cites [quran-32-9, quran-32-7-9, quran-17-85]
     body {
         QS. As-Sajdah [32]:9 — (kutipan dari ayat yang lebih panjang)
         > *"...thumma sawwāhu wa nafakha fīhi mir rūḥihī"*
@@ -19,7 +22,7 @@ revelation revelation-qs-as-sajdah-32-9-kutipan-dari-ayat {
     }
 }
 
-analogy analogy-provisioning-hardware-assembly-os-installation {
+analogy analogy-provisioning-os {
     body {
         Provisioning = hardware assembly + OS installation dengan *default config yang mengarah ke Source*. Fitrah adalah pre-installed alignment driver. Tapi Nafs (legacy firmware) juga ikut terpasang — dan bisa mengoverride fitrah kalau tidak di-maintain.
     }

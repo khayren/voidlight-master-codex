@@ -4,7 +4,7 @@ import soul.alignment.foundation.alignment-session.*
 artifact alignment-session {
     title "OPERATIONAL LIFECYCLE: THE ALIGNMENT SESSION"
     includes [
-        provisioning-rahim-token-injection,
+        provisioning-rahim,
         runtime-maintenance,
         time-bound-window,
         maut-final-commit

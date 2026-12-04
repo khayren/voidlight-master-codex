@@ -4,13 +4,13 @@ import soul.axiom-zero.mitsaq-alast.double-excuse-firewall.*
 artifact double-excuse-firewall {
     title "Double-Excuse Firewall di Final Audit"
     passages [
-        revelation-ayat-ini-menutup-dua-vektor-dalih-secara,
+        synthesis-tutup-dalih-ganda,
         prose {
             | Defense vector di final audit | Lafaz ayat | Status arsitektural |
             |---|---|---|
             | "Gue nggak tahu / nggak pernah dengar" | "inna kunna 'an hadza ghafilin" | Invalid — record signed per node (7:172) |
             | "Gue cuma ikut config bapak gue" | "innama asyraka abauna min qablu..." | Invalid — handshake individual, bukan inherited config (7:173) |
         },
-        synthesis-ini-melengkapi-model-audit-di-14-3-final
+        synthesis-dalih-invalid-issuance
     ]
 }

@@ -1,15 +1,18 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols
 import soul.alignment.maintenance-and-sync.maintenance-protocols.sholat-daily-sync.*
+import soul.revelation.quran.107.4-5 as quran-107-4-5
+import soul.revelation.quran.20.14 as quran-20-14
+import soul.revelation.quran.29.45 as quran-29-45
 
 artifact sholat-daily-sync {
     title "Sholat — Daily Alignment Sync"
     cites [
-        soul.revelation.quran.29.45,
-        soul.revelation.quran.107.4-5,
-        soul.revelation.quran.20.14
+        quran-29-45,
+        quran-107-4-5,
+        quran-20-14
     ]
     passages [
-        revelation-bukan-kirim-request-tunggu-response-tapi,
+        synthesis-sholat-heartbeat,
         prose {
             - **Subuh:** Post-maintenance window. Sistem habis deep restore (sleep). Cleanest state seharian — waktu terbaik untuk *alignment calibration*.
             - **Zhuhur:** Context switch interrupt. Forced maintenance sebelum resource exhaustion — *realign* sebelum hari terlalu panjang.
@@ -18,7 +21,7 @@ artifact sholat-daily-sync {
             - **Isya:** Pre-sleep handshake. Verify apa yang perlu di-flush sebelum deep maintenance — *final alignment check* sebelum tidur (temporary tier access).
         },
         revelation-qs-al-ankabut-29-45,
-        revelation-ayat-ini-adalah-alignment-maintenance-statement,
+        synthesis-maintenance-statement,
         prose {
             **Critical:** Sholat harus dengan **hadir sadar** — bukan automate sistem. Kalau ritual compliance tanpa presence, itu *alignment heartbeat spoofing*: signal terkirim tapi payload kosong.
 

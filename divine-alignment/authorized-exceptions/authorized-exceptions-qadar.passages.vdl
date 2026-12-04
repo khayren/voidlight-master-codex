@@ -1,6 +1,8 @@
-package soul.alignment.authorized-exceptions.authorized-exceptions-dalam-qadar
+package soul.alignment.authorized-exceptions.authorized-exceptions-qadar
+import soul.revelation.hadith.bukhari.4981 as hadith-bukhari-4981
+import soul.revelation.hadith.muslim.152 as hadith-muslim-152
 
-revelation revelation-tipe-jenis-dalam-qadar {
+synthesis synthesis-tipe-eksepsi {
     body {
         | Tipe | Jenis | Dalam Qadar? | Cara Execute |
         |---|---|---|---|
@@ -9,8 +11,8 @@ revelation revelation-tipe-jenis-dalam-qadar {
     }
 }
 
-revelation revelation-hadits-shahih-riwayat-bukhari-dan-muslim {
-    cites [soul.revelation.hadith.bukhari.4981, soul.revelation.hadith.muslim.152]
+revelation revelation-hadits-bukhari-4981-muslim-152 {
+    cites [hadith-bukhari-4981, hadith-muslim-152]
     body {
         Hadits Shahih riwayat Bukhari no. 4981 dan Muslim no. 152, dari Abu Hurairah — [Catatan audit 2026-11-14 (sanad-auditor): pokok riwayat terverifikasi di Bukhari 4981 (Kitab Fadhail al-Quran) dan Muslim 152 (Kitab al-Iman); lafaz transliterasi di bawah adalah parafrase/pokok makna, bukan kutipan verbatim kedua kitab — kutipan persis perlu diambil langsung dari matn Bukhari/Muslim.]
         > *"Lam yab'asillahu nabiyyam illa aataahu mukaajizatin yu'minu bihaa asy-syaahidu minal ummati"*

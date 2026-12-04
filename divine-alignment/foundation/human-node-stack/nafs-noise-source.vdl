@@ -4,7 +4,7 @@ import soul.alignment.foundation.human-node-stack.nafs-noise-source.*
 artifact nafs-noise-source {
     title "Nafs States: The Internal Noise Source"
     passages [
-        synthesis-nafs-bukan-musuh-yang-harus-dihancurkan,
+        synthesis-nafs-redirect,
         prose {
             | State | Deskripsi Alignment | Status |
             |---|---|---|

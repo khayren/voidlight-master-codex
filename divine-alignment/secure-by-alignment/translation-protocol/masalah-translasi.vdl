@@ -1,0 +1,9 @@
+package soul.alignment.secure-by-alignment.translation-protocol
+import soul.alignment.secure-by-alignment.translation-protocol.masalah-translasi.*
+
+artifact masalah-translasi {
+    title "The Problem"
+    passages [
+        synthesis-translasi-panic
+    ]
+}

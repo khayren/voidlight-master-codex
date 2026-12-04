@@ -1,7 +1,7 @@
 package soul.alignment.case-studies.firaun-umar-istidraj
-import soul.alignment.case-studies.firaun-umar-istidraj.firaun-as-diagnostic-tool.*
+import soul.alignment.case-studies.firaun-umar-istidraj.firaun-diagnostik.*
 
-artifact firaun-as-diagnostic-tool {
+artifact firaun-diagnostik {
     title "Firaun as Diagnostic Tool"
     passages [
         synthesis-firaun-bukan-sekadar-orang-jahat-dia,

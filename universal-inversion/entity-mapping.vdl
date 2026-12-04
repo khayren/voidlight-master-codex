@@ -1,11 +1,13 @@
 package soul.universal-inversion
 import soul.universal-inversion.entity-mapping.*
+import soul.revelation.quran.112.1-4 as quran-112-1-4
+import soul.revelation.quran.53.49 as quran-53-49
 
 artifact entity-mapping {
     title "Part V: Master Entity Mapping Matrix"
     cites [
-        soul.revelation.quran.112.1-4,
-        soul.revelation.quran.53.49
+        quran-112-1-4,
+        quran-53-49
     ]
     passages [
         synthesis-entity-mapping-matrix,

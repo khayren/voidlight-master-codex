@@ -1,7 +1,11 @@
 package soul.axiom-zero.niyyah-titik-kasb
+import soul.revelation.hadith.bukhari.1 as hadith-bukhari-1
+import soul.revelation.hadith.bukhari.4205 as hadith-bukhari-4205
+import soul.revelation.hadith.muslim.1907 as hadith-muslim-1907
+import soul.revelation.quran.18.39 as quran-18-39
 
-revelation revelation-hadits-riwayat-bukhari-1-dan-muslim-1907 {
-    cites [soul.revelation.hadith.bukhari.1, soul.revelation.hadith.muslim.1907]
+revelation revelation-hadits-bukhari-1-muslim-1907 {
+    cites [hadith-bukhari-1, hadith-muslim-1907]
     body {
         Hadits riwayat Bukhari #1 dan Muslim #1907, dari Umar bin Khattab radhiyallahu 'anhu —
         > *"Innamal a'malu bin-niyyat, wa innama likullimri-in ma nawa. Faman kana hijratuhu ilallahi wa rasulihi fa hijratuhu ilallahi wa rasulihi. Wa man kana hijratuhu li dunia yusiibuha au imra'atin yankihuha fa hijratuhu ila ma hajara ilaih."*
@@ -12,7 +16,7 @@ revelation revelation-hadits-riwayat-bukhari-1-dan-muslim-1907 {
 }
 
 revelation revelation-qs-al-kahfi-18-39 {
-    cites [soul.revelation.quran.18.39, soul.revelation.hadith.bukhari.4205]
+    cites [quran-18-39, hadith-bukhari-4205]
     body {
         QS. Al-Kahfi [18]:39 —
         > *"Wa law la idz dakhalta jannataka qulta ma sha Allah, la quwwata illa billah, in tarani ana aqalla minka malan wa waladan"*
@@ -24,7 +28,7 @@ revelation revelation-qs-al-kahfi-18-39 {
     }
 }
 
-synthesis synthesis-kasb-tidak-tersebar-di-seluruh-proses-eksekusi {
+synthesis synthesis-kasb-lokal-niyyah {
     body {
         Kasb tidak tersebar di seluruh proses eksekusi. Kasb terlokalisir di satu titik: niyyah, di level Ruh, sebelum action terjadi.
     }

@@ -7,6 +7,6 @@ artifact entity-types {
         malaikat-background-service,
         jin-user-node,
         manusia-user-node,
-        hewan-alam-non-user-nodes
+        hewan-alam-non-user-node
     ]
 }

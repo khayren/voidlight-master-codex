@@ -1,13 +1,14 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols.puasa-realignment-scan
+import soul.revelation.quran.2.183 as quran-2-183
 
-synthesis synthesis-sholat-itu-quick-scan-quarantine-file-suspicious {
+synthesis synthesis-puasa-safe-mode {
     body {
         Sholat itu quick scan (quarantine file suspicious). Puasa itu **boot ke safe mode, unmount Nafs partition (Internal Noise Source), scan entire filesystem** — lalu realign.
     }
 }
 
 revelation revelation-qs-al-baqarah-2-183 {
-    cites [soul.revelation.quran.2.183]
+    cites [quran-2-183]
     body {
         QS. Al-Baqarah [2]:183 —
         > *"Yaa ayyuhalladzina aamanuu kutiba 'alaikumus-siyaamu kamaa kutiba 'alalladzina min qablikum la'allakum tattaquun"*

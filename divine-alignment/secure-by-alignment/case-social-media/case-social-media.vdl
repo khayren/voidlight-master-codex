@@ -5,7 +5,7 @@ artifact case-social-media {
     title "CASE STUDY: SOCIAL MEDIA AS NON-EXISTENT INFRASTRUCTURE"
     includes [
         infrastructure-drift,
-        why-it-fails,
+        why-social-fails,
         stateless-node
     ]
 }

@@ -1,10 +1,10 @@
 package soul.alignment.secure-by-alignment.case-social-media
-import soul.alignment.secure-by-alignment.case-social-media.why-it-fails.*
+import soul.alignment.secure-by-alignment.case-social-media.why-social-fails.*
 
-artifact why-it-fails {
+artifact why-social-fails {
     title "Why It Fails on Aligned Kernel"
     passages [
-        synthesis-pada-wujud-mumkin-per-0-1-dengan-single-target,
+        synthesis-prerequisite-riya,
         prose {
             | Requirement | Status di Kernel Aligned |
             |-------------|--------------------------|

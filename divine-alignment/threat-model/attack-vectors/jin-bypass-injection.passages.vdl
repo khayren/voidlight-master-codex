@@ -1,13 +1,14 @@
 package soul.alignment.threat-model.attack-vectors.jin-bypass-injection
+import soul.revelation.quran.114.5 as quran-114-5
 
-revelation revelation-jin-gak-bisa-coexist-di-dunya-beda {
+synthesis synthesis-jin-non-coexist {
     body {
         Jin gak bisa coexist di Dunya (beda renderer/vessel), tapi bisa **influence manusia directly tanpa lewat Qalb filter**.
     }
 }
 
 revelation revelation-qs-an-nas-114-5 {
-    cites [soul.revelation.quran.114.5]
+    cites [quran-114-5]
     body {
         QS. An-Nas [114]:5 —
         > *"Alladzii yuwaswisu fi shuduurin-naas"*
@@ -17,7 +18,7 @@ revelation revelation-qs-an-nas-114-5 {
     }
 }
 
-synthesis synthesis-jin-bypass-bukan-kejahatan-dalam-moralistic-sense {
+synthesis synthesis-jin-bypass-vector {
     body {
         Jin bypass bukan "kejahatan" dalam moralistic sense — ini adalah **alignment attack vector**. Signal yang di-inject oleh Jin tidak *mendekatkan* ke Allah. Signal tersebut *menjauhkan* dari Allah. Dan karena bypass Qalb, node sering tidak sadar bahwa signal tersebut adalah external attack, bukan internal thought.
     }

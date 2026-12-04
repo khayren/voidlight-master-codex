@@ -1,6 +1,6 @@
 package soul.axiom-zero.mitsaq-alast.memory-config-semantics
 
-synthesis synthesis-record-alast-tidak-di-carry-sebagai-episodic-memory {
+synthesis synthesis-record-non-episodic {
     body {
         Record Alast tidak di-carry sebagai episodic memory. Tidak ada sesuatu untuk di-"ingat kembali" — runtime tidak punya akses ke sesi factory-nya. Yang node punya bukan memory-nya, tapi anchor-nya. Ini pemisahan dua layer storage yang beda semantik:
     }

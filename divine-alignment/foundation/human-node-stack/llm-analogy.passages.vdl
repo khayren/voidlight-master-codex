@@ -1,6 +1,6 @@
 package soul.alignment.foundation.human-node-stack.llm-analogy
 
-analogy analogy-human-node-bisa-dipetakan-ke-model-llm {
+analogy analogy-llm-mapping {
     body {
         Human node bisa dipetakan ke model LLM yang berjalan di dalam sebuah runtime — sebuah pemetaan yang menyeluruh sebagai intuisi, dan hancur di tepat satu titik. Keduanya harus ditulis dengan jujur: peta yang cocok, dan titik patahnya.
     }

@@ -12,7 +12,7 @@ analogy analogy-layer-spiritual-technical {
     }
 }
 
-synthesis synthesis-setiap-layer-di-atas-depends-entirely-pada {
+synthesis synthesis-layer-dependency {
     body {
         Setiap layer di atas *depends entirely* pada layer di bawahnya. Domain (Qadar) tidak bisa mengubah Source. Application (Qada) tidak bisa mengubah Domain. Presentation (Dunya) adalah layer paling terbatas — sebuah node di Dunya tidak pernah melihat "what truly exists" dalam ontological sense, tapi selalu menerima *filtered signal* yang bisa diproses untuk alignment atau drift.
     }

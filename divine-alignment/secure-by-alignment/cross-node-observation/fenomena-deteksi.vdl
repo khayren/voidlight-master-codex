@@ -1,0 +1,9 @@
+package soul.alignment.secure-by-alignment.cross-node-observation
+import soul.alignment.secure-by-alignment.cross-node-observation.fenomena-deteksi.*
+
+artifact fenomena-deteksi {
+    title "The Phenomenon"
+    passages [
+        synthesis-frequency-detection
+    ]
+}

@@ -4,7 +4,7 @@ import soul.alignment.maintenance-and-sync.maintenance-protocols.jamaah-mesh.*
 artifact jamaah-mesh {
     title "Jamaah — Alignment Mesh Network"
     passages [
-        synthesis-individual-node-yang-sync-bareng-create-temporary,
+        synthesis-jamaah-resonance,
         prose {
             - **Imam** = designated primary node / reference node — alignment reference implementation
             - **Jamaah** = mesh network. Kalau imam fully present → field effect bonus untuk semua node

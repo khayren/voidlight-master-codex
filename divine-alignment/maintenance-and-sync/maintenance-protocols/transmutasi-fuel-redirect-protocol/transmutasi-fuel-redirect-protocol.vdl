@@ -1,13 +1,14 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols
 import soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol.*
+import soul.revelation.quran.2.156 as quran-2-156
 
 artifact transmutasi-fuel-redirect-protocol {
     title "Transmutasi: Fuel Redirect Protocol"
-    cites [soul.revelation.quran.2.156]
-    includes [soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol.redirect-vs-deny, soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol.the-redirect-mechanism]
+    cites [quran-2-156]
+    includes [soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol.redirect-vs-deny, soul.alignment.maintenance-and-sync.maintenance-protocols.transmutasi-fuel-redirect-protocol.redirect-mechanism]
     passages [
-        synthesis-tazkiyah-adalah-quarantine-delete-noise,
+        synthesis-tazkiyah-quarantine,
         revelation-qs-al-baqarah-2-156,
-        revelation-ayat-ini-adalah-ownership-dissolution-command-yang
+        synthesis-ownership-dissolution
     ]
 }

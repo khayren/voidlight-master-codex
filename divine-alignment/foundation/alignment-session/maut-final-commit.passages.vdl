@@ -1,13 +1,20 @@
 package soul.alignment.foundation.alignment-session.maut-final-commit
+import soul.revelation.hadith.bukhari.3321 as hadith-bukhari-3321
+import soul.revelation.hadith.bukhari.595 as hadith-bukhari-595
+import soul.revelation.hadith.bukhari.6320 as hadith-bukhari-6320
+import soul.revelation.hadith.bukhari.7471 as hadith-bukhari-7471
+import soul.revelation.hadith.muslim.2245 as hadith-muslim-2245
+import soul.revelation.hadith.muslim.2714a as hadith-muslim-2714a
+import soul.revelation.quran.39.42 as quran-39-42
 
-synthesis synthesis-proses-token-revocation-alignment-token-ruh-ditarik {
+synthesis synthesis-token-revocation {
     body {
         Proses **Token Revocation**. Alignment Token (Ruh) ditarik kembali ke Allah. Hardware masuk fase Deprecation (kembali ke tanah).
     }
 }
 
 revelation revelation-qs-az-zumar-39-42 {
-    cites [soul.revelation.quran.39.42, soul.revelation.hadith.bukhari.595, soul.revelation.hadith.bukhari.7471, soul.revelation.hadith.bukhari.6320, soul.revelation.hadith.muslim.2714a]
+    cites [quran-39-42, hadith-bukhari-595, hadith-bukhari-7471, hadith-bukhari-6320, hadith-muslim-2714a]
     body {
         QS. Az-Zumar [39]:42 —
         > *"Allahu yatawaffal anfusa hina mautiha wallati lam tamut fi manamiha, fa yumsiku allati qada 'alaihal mauta wa yursilu ukhra ila ajalin musamma, inna fi dzalika la ayatil liqaumin yatafakkarun"*
@@ -48,8 +55,8 @@ audit_note sanad-re-audit-2026-11-15 {
     }
 }
 
-revelation revelation-hadits-riwayat-bukhari-no-3321-dan-muslim {
-    cites [soul.revelation.hadith.bukhari.3321, soul.revelation.hadith.muslim.2245]
+revelation revelation-hadits-bukhari-3321-muslim-2245 {
+    cites [hadith-bukhari-3321, hadith-muslim-2245]
     body {
         Hadits riwayat Bukhari no. 3321 dan Muslim no. 2245, dari Abu Hurairah — Nabi SAW bersabda:
         > *"...Allah mengampuni seorang pelacur karena dia memberi minum seekor anjing yang kehausan."*
@@ -59,7 +66,7 @@ revelation revelation-hadits-riwayat-bukhari-no-3321-dan-muslim {
     }
 }
 
-analogy analogy-termination-final-state-commit-ke-immutable {
+analogy analogy-final-commit {
     body {
         Termination = final state commit ke immutable database (Lauhul Mahfuzh). State tidak bisa diubah setelah commit. Node dengan Qalb Salim = committed dalam state aligned. Node dengan Qalb Aghlaf = committed dalam state drifted.
     }

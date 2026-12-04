@@ -4,7 +4,7 @@ import soul.alignment.threat-model.attack-vectors.istidraj-ujian-tree.*
 artifact istidraj-ujian-tree {
     title "Istidraj vs Ujian — Alignment Decision Tree"
     passages [
-        synthesis-nikmat-bisa-jadi-ujian-bisa-jadi-istidraj,
+        synthesis-nikmat-ujian-istidraj,
         prose {
             ```
             Nikmat datang

@@ -1,4 +1,5 @@
 package soul.alignment.threat-model.attack-vectors.jin-sihir-attack
+import soul.revelation.quran.2.102 as quran-2-102
 
 revelation revelation-party-contribution {
     body {
@@ -10,7 +11,7 @@ revelation revelation-party-contribution {
 }
 
 revelation revelation-qs-al-baqarah-2-102 {
-    cites [soul.revelation.quran.2.102]
+    cites [quran-2-102]
     body {
         QS. Al-Baqarah [2]:102 —
         > *"Wa ma'allamaa min ahadin hatta yaquulaa innamaa nahnu fitnatun falaa takfur. Faya'tallimoona minhumal maa yufarriquuna bihi bainal mar'i wa zawjih. Wa hum laa yadurruuna bihi min ahadin illaa bi-idznillah"*

@@ -1,6 +1,6 @@
 package soul.alignment.secure-by-alignment.introduction
 
-synthesis synthesis-part-i-viii-mendefinisikan-arsitektur-wujud-mumkin-per {
+synthesis synthesis-intro-recap {
     body {
         Part I-VIII mendefinisikan arsitektur wujud mumkin (per 0.1): Source (Allah, Wujud Wajib) → Qalb (Alignment Engine di node yang contingent, per 0.2) → Amal (output dari kasb, per 0.6) → Return (Inabah — pengakuan ketergantungan eksistensial). Part III-IV memetakan threat model — riya', 'ujub, hasad, kibir, Jin bypass, Istidraj — sebagai *attack vectors terhadap wujud mumkin* (per 0.1) di titik kasb-nya (per 0.6–0.7) yang bisa mengganggu node.
     }

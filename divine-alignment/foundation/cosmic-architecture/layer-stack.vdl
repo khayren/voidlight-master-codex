@@ -5,6 +5,6 @@ artifact layer-stack {
     title "Layer Stack"
     passages [
         analogy-layer-spiritual-technical,
-        synthesis-setiap-layer-di-atas-depends-entirely-pada
+        synthesis-layer-dependency
     ]
 }

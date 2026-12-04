@@ -1,8 +1,9 @@
 package soul.human-os
+import soul.revelation.quran.13.28 as quran-13-28
 
 artifact final-insight {
     title "The Final Insight"
-    cites [soul.revelation.quran.13.28]
+    cites [quran-13-28]
     body {
         > **You do not "find" yourself. You maintain a system.**
 

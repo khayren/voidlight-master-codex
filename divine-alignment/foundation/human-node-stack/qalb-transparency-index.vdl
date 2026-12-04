@@ -1,11 +1,12 @@
 package soul.alignment.foundation.human-node-stack
 import soul.alignment.foundation.human-node-stack.qalb-transparency-index.*
+import soul.revelation.quran.2.7 as quran-2-7
 
 artifact qalb-transparency-index {
     title "Qalb Transparency Index: The Alignment Meter"
-    cites [soul.revelation.quran.2.7]
+    cites [quran-2-7]
     passages [
-        synthesis-qalb-adalah-dimensi-terpisah-dari-nafs-seseorang,
+        synthesis-qalb-dimensi,
         prose {
             Dalam framework alignment, Qalb Transparency Index adalah *primary metric* untuk mengukur seberapa aligned sebuah node.
 
@@ -19,6 +20,6 @@ artifact qalb-transparency-index {
         prose {
             **Key Insight:** Qalb yang Mariidh adalah **danger zone** — karena *self-awareness* masih ada (Nafs Lawwamah), tapi *capacity to receive alignment signal* sudah terkunci di domain tertentu. Orang ini bisa merasa "sadar" padahal sedang *drift*.
         },
-        revelation-hadits-sahih-riwayat-ibnu-majah-4216
+        revelation-hadits-ibnmajah-4216
     ]
 }

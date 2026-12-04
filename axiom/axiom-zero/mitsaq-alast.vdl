@@ -1,9 +1,10 @@
 package soul.axiom-zero
 import soul.axiom-zero.mitsaq-alast.*
+import soul.revelation.quran.7.172-173 as quran-7-172-173
 
 artifact mitsaq-alast {
     title "Mitsaq Alast: Provisioning Handshake Record"
-    cites [soul.revelation.quran.7.172-173]
+    cites [quran-7-172-173]
     includes [
         fitrah-provenance,
         memory-config-semantics,
@@ -12,7 +13,7 @@ artifact mitsaq-alast {
     ]
     passages [
         revelation-qs-al-a-raf-7-172-173,
-        synthesis-ini-satu-satunya-ceremony-di-seluruh-arsitektur-yang,
+        synthesis-ceremony-alast,
         prose {
             | Komponen Handshake | Realisasi | Tag |
             |---|---|---|

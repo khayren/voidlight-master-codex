@@ -1,14 +1,16 @@
 package soul.axiom-zero
 import soul.axiom-zero.kasb-akses-kun.*
+import soul.revelation.quran.37.96 as quran-37-96
+import soul.revelation.quran.8.17 as quran-8-17
 
 artifact kasb-akses-kun {
     title "Kasb: Manusia Mengakses Kun, Bukan Memiliki Kun"
-    cites [soul.revelation.quran.8.17, soul.revelation.quran.37.96]
+    cites [quran-8-17, quran-37-96]
     passages [
         revelation-qs-al-anfal-8-17,
         revelation-qs-as-saffat-37-96,
-        synthesis-posisi-kalam-framework-kasb-khalq-afal,
-        synthesis-manusia-mengakses-abstraksi-kun-dalam-scope-terbatas,
+        synthesis-posisi-kasb-khalq,
+        synthesis-akses-kun-terbatas,
         prose {
             Ini doktrin **kasb** (acquisition) dalam kalam Asy'ari. Dua elemen yang dipisah:
 

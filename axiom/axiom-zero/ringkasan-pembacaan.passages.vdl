@@ -1,6 +1,6 @@
 package soul.axiom-zero.ringkasan-pembacaan
 
-synthesis synthesis-setiap-klaim-eksistensial-tentang-node-manusia {
+synthesis synthesis-klaim-eksistensial {
     body {
         - Setiap klaim eksistensial tentang node (manusia) tunduk pada 0.1-0.2: eksis karena dipinjamkan, disustain tiap tick, tidak pernah otonom.
         - Setiap klaim tentang Ruh/koneksi ke Alam al-Amr tunduk pada 0.3: input class, bukan substance transfer.

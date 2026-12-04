@@ -10,7 +10,7 @@ analogy analogy-drifted-node {
     }
 }
 
-synthesis synthesis-node-aligned-nggak-perlu-rules-untuk-nggak {
+synthesis synthesis-riya-no-state {
     body {
         Node aligned nggak perlu "rules" untuk nggak riya'. **Riya' secara otomatis nggak bisa jalan** karena tidak ada state container untuk ego dalam single-target architecture.
     }

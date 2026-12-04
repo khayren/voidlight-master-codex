@@ -1,11 +1,12 @@
 package soul.alignment.maintenance-and-sync.maintenance-protocols
 import soul.alignment.maintenance-and-sync.maintenance-protocols.puasa-realignment-scan.*
+import soul.revelation.quran.2.183 as quran-2-183
 
 artifact puasa-realignment-scan {
     title "Puasa — Full System Realignment Scan"
-    cites [soul.revelation.quran.2.183]
+    cites [quran-2-183]
     passages [
-        synthesis-sholat-itu-quick-scan-quarantine-file-suspicious,
+        synthesis-puasa-safe-mode,
         prose {
             - Reduced input bandwidth (no food/water) — sensor distractions minimized
             - System forced prioritize essential process only — alignment signal lebih jelas

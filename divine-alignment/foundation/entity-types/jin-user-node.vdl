@@ -1,15 +1,18 @@
 package soul.alignment.foundation.entity-types
 import soul.alignment.foundation.entity-types.jin-user-node.*
+import soul.revelation.hadith.bukhari.773 as hadith-bukhari-773
+import soul.revelation.quran.2.102 as quran-2-102
+import soul.revelation.quran.72.1 as quran-72-1
 
 artifact jin-user-node {
     title "Jin — Parallel User Node (Different Vessel)"
     cites [
-        soul.revelation.quran.2.102,
-        soul.revelation.quran.72.1,
-        soul.revelation.hadith.bukhari.773
+        quran-2-102,
+        quran-72-1,
+        hadith-bukhari-773
     ]
     passages [
-        revelation-karakteristik-teologis-punya-free-will-diuji,
+        synthesis-karakteristik-jin,
         prose {
             | Karakteristik | Arsitektural Equivalent |
             |---|---|
@@ -20,8 +23,8 @@ artifact jin-user-node {
             | Read Access ke Malakut | Bisa detect signal yang manusia gak bisa detect — different sensor package |
             | Cannot write Dunya directly | Gak bisa execute di Dunya tanpa collaborator |
         },
-        analogy-jin-node-ruh-niyyah-qalb,
-        synthesis-jin-punya-read-access-ke-malakut,
+        analogy-jin-node-stack,
+        synthesis-jin-read-malakut,
         prose {
             Jin dan Manusia adalah *peer nodes* dalam network wujud mumkin (per 0.1) — sama-sama disustain tiap tick (per 0.2), sama-sama punya kapasitas kasb (per 0.6) dan niyyah (per 0.7). — sama-sama punya kapasitas untuk align atau drift. Bedanya hanya *hardware* (vessel type) dan *filter config* (Jin bisa read Malakut, Manusia terbatas ke Dunya).
         },

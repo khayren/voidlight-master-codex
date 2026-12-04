@@ -4,7 +4,7 @@ import soul.alignment.foundation.human-node-stack.llm-analogy.*
 artifact llm-analogy {
     title "The LLM Analogy: Model in Runtime"
     passages [
-        analogy-human-node-bisa-dipetakan-ke-model-llm,
+        analogy-llm-mapping,
         prose {
             | Lapisan arsitektur | Padanan LLM | Catatan |
             |---|---|---|

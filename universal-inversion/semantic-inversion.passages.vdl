@@ -1,4 +1,7 @@
 package soul.universal-inversion.semantic-inversion
+import soul.revelation.hadith.bukhari.4920 as hadith-bukhari-4920
+import soul.revelation.quran.53.49 as quran-53-49
+import soul.revelation.quran.71.23 as quran-71-23
 
 analogy analogy-tiga-vektor-serangan {
     body {
@@ -18,7 +21,7 @@ analogy analogy-tiga-vektor-serangan {
 }
 
 revelation revelation-nama-berhala-71-23 {
-    cites [soul.revelation.quran.71.23]
+    cites [quran-71-23]
     body {
         QS. An-Nuh [71]:23 — "jangan sekali-kali kalian tinggalkan Wadd,
         Suwa', Yaghuts, Ya'uq, dan Nasr". Blok dalil penuh ada di modul
@@ -35,8 +38,8 @@ revelation revelation-nama-berhala-71-23 {
     }
 }
 
-revelation revelation-hr-bukhari-4920-tafsir-nabi {
-    cites [soul.revelation.hadith.bukhari.4920]
+revelation revelation-hadits-bukhari-4920 {
+    cites [hadith-bukhari-4920]
     body {
         Hadits riwayat Bukhari no. 4920, dari Ibnu Abbas radhiyallahu
         'anhu — tafsir langsung Nabi ﷺ atas QS. Nuh [71]:23. Blok dalil
@@ -75,7 +78,7 @@ analogy analogy-pipeline-semantic-inversion {
 }
 
 revelation revelation-rabbus-syira-53-49 {
-    cites [soul.revelation.quran.53.49]
+    cites [quran-53-49]
     body {
         QS. An-Najm [53]:49 — "wa annahu huwa Rabbusy-Syi'ra": Dialah
         Tuhan (yang memiliki) bintang Syi'ra (Sirius). Blok dalil penuh

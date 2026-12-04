@@ -1,12 +1,13 @@
 package soul.axiom-zero
 import soul.axiom-zero.wujud-mumkin.*
+import soul.revelation.quran.50.15 as quran-50-15
 
 artifact wujud-mumkin {
     title "Wujud Mumkin: Disustain, Bukan Dilaunch"
-    cites [soul.revelation.quran.50.15]
+    cites [quran-50-15]
     passages [
         revelation-qs-qaf-50-15,
-        synthesis-node-tidak-eksis-sekali-lalu-otomatis-lanjut,
-        analogy-ini-beda-dari-static-memory-allocation-dialokasikan,
+        synthesis-sustain-tick,
+        analogy-gc-realokasi,
     ]
 }

@@ -1,9 +1,0 @@
-package soul.alignment.secure-by-alignment.translation-protocol
-import soul.alignment.secure-by-alignment.translation-protocol.the-problem.*
-
-artifact the-problem {
-    title "The Problem"
-    passages [
-        synthesis-framework-wujud-mumkin-per-0-1-nggak-bisa
-    ]
-}

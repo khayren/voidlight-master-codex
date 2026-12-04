@@ -1,4 +1,5 @@
 package soul.alignment.foundation.entity-types.manusia-user-node
+import soul.revelation.quran.30.30 as quran-30-30
 
 synthesis synthesis-karakteristik-arsitektural-equivalent {
     body {
@@ -13,7 +14,7 @@ synthesis synthesis-karakteristik-arsitektural-equivalent {
 }
 
 revelation revelation-qs-ar-rum-30-30 {
-    cites [soul.revelation.quran.30.30]
+    cites [quran-30-30]
     body {
         QS. Ar-Rum [30]:30 —
         > *"Fa-aqim wajhaka li-d-dīni ḥanīfā, fiṭrata Allāhi allatī faṭaran-nāsa 'alayhā, lā tabdīla li-khalqi Allāh"*
@@ -23,7 +24,7 @@ revelation revelation-qs-ar-rum-30-30 {
     }
 }
 
-revelation revelation-fitrah-adalah-default-alignment-configuration {
+synthesis synthesis-fitrah-default {
     body {
         — Fitrah adalah *default alignment configuration* — hardware manusia sudah pre-configured untuk recognize Allah sebagai Source. Tapi Nafs (legacy firmware) dan Dunya (thick filter) bisa mengoverride fitrah kalau tidak di-maintain. Origin record: Mitsaq Alast (0.8) — fitrah adalah persistensi record handshake, bukan config arbitrer.
     }

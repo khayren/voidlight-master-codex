@@ -7,8 +7,8 @@ artifact firaun-umar-istidraj {
         profil-node,
         drift-timeline,
         firaun-tobat-rejected,
-        firaun-as-diagnostic-tool,
-        contrast-umar-bin-khattab,
+        firaun-diagnostik,
+        contrast-umar,
         istidraj-test-vs-degradation
     ]
 }

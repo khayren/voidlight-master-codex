@@ -1,15 +1,16 @@
 package soul.alignment.foundation.entity-types
 import soul.alignment.foundation.entity-types.manusia-user-node.*
+import soul.revelation.quran.30.30 as quran-30-30
 
 artifact manusia-user-node {
     title "Manusia — Primary User Node (Alignment Training Mode)"
-    cites [soul.revelation.quran.30.30]
+    cites [quran-30-30]
     passages [
         synthesis-karakteristik-arsitektural-equivalent,
         prose {
             Manusia adalah *primary kasb node* (per 0.6) — wujud mumkin (per 0.1) yang diberi kapasitas niyyah (per 0.7) untuk navigate ketergantungan eksistensialnya — satu-satunya entitas yang diberi kombinasi unik: (a) free will untuk memilih, (b) bio-vessel yang membatasi, (c) fitrah yang mengingatkan akan Source, dan (d) Qur'an sebagai alignment manual yang paling jelas.
         },
         revelation-qs-ar-rum-30-30,
-        revelation-fitrah-adalah-default-alignment-configuration
+        synthesis-fitrah-default
     ]
 }

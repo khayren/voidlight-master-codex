@@ -1,0 +1,9 @@
+package soul.alignment.foundation.entity-types
+import soul.alignment.foundation.entity-types.hewan-alam-non-user-node.*
+
+artifact hewan-alam-non-user-node {
+    title "Hewan & Alam — Non-User Nodes"
+    passages [
+        synthesis-instinct-only,
+    ]
+}

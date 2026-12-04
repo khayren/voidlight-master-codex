@@ -1,7 +1,11 @@
 package soul.axiom-zero.amr-input-class
+import soul.revelation.quran.17.85 as quran-17-85
+import soul.revelation.quran.30.30 as quran-30-30
+import soul.revelation.quran.32.7 as quran-32-7
+import soul.revelation.quran.36.82 as quran-36-82
 
 revelation revelation-qs-al-isra-17-85 {
-    cites [soul.revelation.quran.17.85]
+    cites [quran-17-85]
     body {
         QS. Al-Isra [17]:85 —
         > *"Wa yas'alunaka 'anir ruh, qulir ruh min amri Rabbi, wa maa uutiitum minal 'ilmi illaa qaliilaa"*
@@ -12,7 +16,7 @@ revelation revelation-qs-al-isra-17-85 {
 }
 
 revelation revelation-qs-yasin-36-82 {
-    cites [soul.revelation.quran.36.82]
+    cites [quran-36-82]
     body {
         QS. Yasin [36]:82 —
         > *"Innama amruhu idza arada syai-an an yaqula lahu kun fayakun"*
@@ -25,15 +29,15 @@ revelation revelation-qs-yasin-36-82 {
     }
 }
 
-synthesis synthesis-al-qur-an-konsisten-memisahkan-dua-register-proses-pen {
-    cites [soul.revelation.quran.32.7]
+synthesis synthesis-register-khalq-amr {
+    cites [quran-32-7]
     body {
         Al-Qur'an konsisten memisahkan dua register proses penciptaan. **Khalq** — proses bertahap, material, observable (QS. As-Sajdah [32]:7, manusia dari tanah — lihat tafsir di bawah). **Amr** — instan, non-material, mekanisme kun fayakun. Ruh eksplisit ditaruh di kelas Amr, bukan Khalq. Ini dasar mapping framework: Ruh adalah input command dari Alam al-Amr.
     }
 }
 
 revelation revelation-qs-as-sajdah-32-7 {
-    cites [soul.revelation.quran.32.7, soul.revelation.quran.30.30]
+    cites [quran-32-7, quran-30-30]
     body {
         QS. As-Sajdah [32]:7 —
         > *"Alladzii ahsana kulla syai'in khalaqahu wa bada'a khalqal insaani min tiin"*
@@ -43,7 +47,7 @@ revelation revelation-qs-as-sajdah-32-7 {
     }
 }
 
-analogy analogy-kayak-thread-yang-menerima-signal-dari-kernel {
+analogy analogy-thread-kernel {
     body {
         Kayak thread yang menerima signal dari kernel. Thread mengeksekusi instruksi kernel — tapi thread bukan kernel, dan thread tetap bisa di-kill kapan saja. Menerima instruksi tidak sama dengan menjadi bagian dari yang memberi instruksi.
     }

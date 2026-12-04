@@ -1,10 +1,10 @@
 package soul.alignment.secure-by-alignment.translation-protocol
-import soul.alignment.secure-by-alignment.translation-protocol.the-superiority-encoding-rule.*
+import soul.alignment.secure-by-alignment.translation-protocol.superiority-encoding.*
 
-artifact the-superiority-encoding-rule {
+artifact superiority-encoding {
     title "The Superiority Encoding Rule"
     passages [
-        synthesis-kalau-node-a-ngerasa-pinter-pas-ngomong,
+        synthesis-kernel-leak,
         prose {
             **Translation integrity check:** *"Gue ngomong ini karena Allah minta node ini jadi evidence of alignment, atau karena gue senang dipandang paham?"*
         }

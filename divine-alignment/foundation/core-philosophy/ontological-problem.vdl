@@ -1,11 +1,12 @@
 package soul.alignment.foundation.core-philosophy
 import soul.alignment.foundation.core-philosophy.ontological-problem.*
+import soul.revelation.quran.20.14 as quran-20-14
 
 artifact ontological-problem {
     title "The Central Problem Is Ontological — Read Through Axiom 0"
-    cites [soul.revelation.quran.20.14]
+    cites [quran-20-14]
     passages [
-        synthesis-framework-lama-v3-x-membingkai-masalah-utama-sebagai,
+        synthesis-v3-framing,
         prose {
             Framework v4.0 membingkai masalah utama sebagai:
 
@@ -16,6 +17,6 @@ artifact ontological-problem {
             Allah adalah **Al-Haqq** (Yang Maha Nyata). Allah adalah **Al-Mabda'** (Sumber). Allah adalah **Al-Muntaha** (Tujuan Akhir). Penciptaan ada dalam *ketergantungan penuh* terhadap Allah. Namun *ketergantungan* bukanlah *identitas*. Makhluk adalah makhluk. Allah adalah Allah. Keduanya tidak saling tercampur.
         },
         revelation-qs-taha-20-14,
-        analogy-framework-ini-menjawab-client-wujud-mumkin-per
+        analogy-client-server
     ]
 }

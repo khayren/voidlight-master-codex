@@ -1,7 +1,9 @@
 package soul.alignment.case-studies.firaun-umar-istidraj.firaun-tobat-rejected
+import soul.revelation.quran.10.90 as quran-10-90
+import soul.revelation.quran.10.91 as quran-10-91
 
 revelation revelation-qs-yunus-10-91 {
-    cites [soul.revelation.quran.10.91, soul.revelation.quran.10.90]
+    cites [quran-10-91, quran-10-90]
     body {
         QS. Yunus [10]:91 —
         > *"Aalaanna wa qad 'asayta qablun wa kunta minal mufsideen"*

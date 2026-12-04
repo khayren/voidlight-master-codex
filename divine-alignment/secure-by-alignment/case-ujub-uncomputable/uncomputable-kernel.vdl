@@ -4,7 +4,7 @@ import soul.alignment.secure-by-alignment.case-ujub-uncomputable.uncomputable-ke
 artifact uncomputable-kernel {
     title "Why 'Ujub Is Uncomputable on Aligned Kernel"
     passages [
-        analogy-ujub-memerlukan-operasi-matematis-ownership-claim,
+        analogy-ownership-claim,
         prose {
             ```
             Drifted Node:
@@ -22,6 +22,6 @@ artifact uncomputable-kernel {
               Status: ❌ Uncomputable — dalam single-target kernel
             ```
         },
-        synthesis-bukan-karena-node-nya-rendah-hati-tapi-karena
+        synthesis-claim-ownership-invalid
     ]
 }

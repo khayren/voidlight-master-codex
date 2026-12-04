@@ -4,6 +4,6 @@ import soul.alignment.secure-by-alignment.case-social-media.infrastructure-drift
 artifact infrastructure-drift {
     title "The Infrastructure (Layer Drift)"
     passages [
-        synthesis-social-media-adalah-perfect-riya-infrastructure-untuk
+        synthesis-riya-infrastructure
     ]
 }

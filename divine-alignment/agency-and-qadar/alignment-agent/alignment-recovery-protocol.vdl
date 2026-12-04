@@ -4,7 +4,7 @@ import soul.alignment.agency-and-qadar.alignment-agent.alignment-recovery-protoc
 artifact alignment-recovery-protocol {
     title "Alignment Recovery Protocol"
     passages [
-        synthesis-ketika-manusia-kehilangan-alignment-nyalahin-allah-nya,
+        synthesis-blame-recovery,
         prose {
             **Step 1: Acknowledge**
             > "Ini pilihan gue yang bikin drift. Gue yang execute, gue yang own. Bukan takdir yang jahat — itu invalid system call."

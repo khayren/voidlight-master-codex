@@ -1,15 +1,16 @@
 package soul.alignment.agency-and-qadar.qadar-qada-branching
 import soul.alignment.agency-and-qadar.qadar-qada-branching.only-way-in.*
+import soul.revelation.quran.26.88-89 as quran-26-88-89
 
 artifact only-way-in {
     title "The Only Way In Is In"
-    cites [soul.revelation.quran.26.88-89]
+    cites [quran-26-88-89]
     passages [
-        synthesis-pencarian-vertikal-kepada-allah-dengan-horizontal-tool,
+        synthesis-pencarian-vertikal,
         prose {
             Horizontal tools (harta, jabatan, skill) bisa digunakan untuk *support* alignment — tapi tidak bisa *substitute* alignment. Orang kaya belum tentu aligned. Orang miskin belum tentu drifted.
         },
         revelation-qs-asy-syu-ara-26-88-89,
-        revelation-ayat-ini-bukan-harta-itu-jahat
+        synthesis-filter-harta
     ]
 }
