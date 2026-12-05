@@ -1,8 +1,9 @@
 package soul.alignment
+import soul.alignment.threat-model.*
 
 artifact threat-model {
     title "THREAT MODEL & SECURITY LAYER"
-    includes [soul.alignment.threat-model.attack-vectors]
+    includes [attack-vectors]
     body {
         *(Prerequisite: Axiom 0 + Agency Layer solid — paham ownership, Qadar branching, Alignment Recovery)*
     }

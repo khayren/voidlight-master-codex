@@ -5,7 +5,7 @@ import soul.revelation.quran.21.33 as ayat-falak-masing
 artifact cosmic-architecture {
     title "COSMIC ARCHITECTURE — MULTI-TIER SIGNAL NETWORK"
     cites [ayat-falak-masing]
-    includes [soul.alignment.foundation.cosmic-architecture.layer-stack, soul.alignment.foundation.cosmic-architecture.parallel-tiers]
+    includes [layer-stack, parallel-tiers]
     passages [
         synthesis-tiga-tier-alam,
         prose {
