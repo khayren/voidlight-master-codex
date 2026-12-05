@@ -1,8 +1,9 @@
 package soul.alignment
+import soul.alignment.sleep-and-death.*
 
 artifact sleep-and-death {
     title "SLEEP, DEATH & AFTERLIFE"
-    includes [soul.alignment.sleep-and-death.finalization]
+    includes [finalization]
     body {
         *(Integration of all layers into terminal alignment state)*
     }
