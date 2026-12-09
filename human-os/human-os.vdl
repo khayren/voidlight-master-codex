@@ -6,6 +6,7 @@ framework human-os {
     title "Voidlight Human OS"
     version "1.0.1"
     grounded_in [ayat-batas-kuasa]
+    based_on [axiom-zero]
     includes [
         preface,
         overview,
