@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 4920 {
     source "HR. Bukhari"
     locator "no. 4920 (Kitab Tafsir al-Qur'an — Tafsir Surah Nuh)"
+    title "HR. Bukhari no. 4920 (Kitab Tafsir al-Qur'an — Tafsir Surah Nuh)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Ibnu Abbas"
     book_section "Kitab Tafsir al-Qur'an"

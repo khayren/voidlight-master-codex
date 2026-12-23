@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 3321 {
     source "HR. Bukhari"
     locator "no. 3321 (Kitab Bad' al-Khalq)"
+    title "HR. Bukhari no. 3321 (Kitab Bad' al-Khalq)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Hurairah"
     book_section "Kitab Bad' al-Khalq"

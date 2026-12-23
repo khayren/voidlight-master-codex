@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 1 {
     source "HR. Bukhari"
     locator "no. 1 (Kitab Bad' al-Wahy)"
+    title "HR. Bukhari no. 1 (Kitab Bad' al-Wahy)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Umar bin al-Khattab"
     book_section "Kitab Bad' al-Wahy"

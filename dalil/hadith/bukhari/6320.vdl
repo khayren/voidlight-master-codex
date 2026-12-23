@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 6320 {
     source "HR. Bukhari"
     locator "no. 6320 (Kitab ad-Da'awat)"
+    title "HR. Bukhari no. 6320 (Kitab ad-Da'awat)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Hurairah"
     book_section "Kitab ad-Da'awat"

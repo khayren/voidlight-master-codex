@@ -3,6 +3,7 @@ package soul.revelation.hadith.muslim
 revelation 2653 {
     source "HR. Muslim"
     locator "no. 2653b (Kitab al-Qadar)"
+    title "HR. Muslim no. 2653b (Kitab al-Qadar)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abdullah bin Amr bin al-As"
     book_section "Kitab al-Qadar"

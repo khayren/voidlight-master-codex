@@ -3,6 +3,7 @@ package soul.revelation.hadith.muslim
 revelation 152 {
     source "HR. Muslim"
     locator "no. 152 (Kitab al-Iman)"
+    title "HR. Muslim no. 152 (Kitab al-Iman)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Hurairah"
     book_section "Kitab al-Iman"

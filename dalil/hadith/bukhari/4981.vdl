@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 4981 {
     source "HR. Bukhari"
     locator "no. 4981 (Kitab Fadhail al-Qur'an)"
+    title "HR. Bukhari no. 4981 (Kitab Fadhail al-Qur'an)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Hurairah"
     book_section "Kitab Fadhail al-Qur'an"
