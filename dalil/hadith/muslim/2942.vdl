@@ -3,6 +3,7 @@ package soul.revelation.hadith.muslim
 revelation 2942 {
     source "HR. Muslim"
     locator "no. 2942 (Kitab al-Fitan wa Asyrat as-Sa'ah)"
+    title "HR. Muslim no. 2942 (Kitab al-Fitan wa Asyrat as-Sa'ah)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Fatimah binti Qais (isi riwayat: kisah Tamim ad-Dari)"
     book_section "Kitab al-Fitan wa Asyrat as-Sa'ah"

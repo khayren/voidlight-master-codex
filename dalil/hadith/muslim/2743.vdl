@@ -3,6 +3,7 @@ package soul.revelation.hadith.muslim
 revelation 2743 {
     source "HR. Muslim"
     locator "no. 2743a (Kitab ar-Riqaq)"
+    title "HR. Muslim no. 2743a (Kitab ar-Riqaq)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abdullah bin Umar"
     book_section "Kitab ar-Riqaq"

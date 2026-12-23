@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 595 {
     source "HR. Bukhari"
     locator "no. 595 (Kitab Mawaqit as-Salat)"
+    title "HR. Bukhari no. 595 (Kitab Mawaqit as-Salat)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Qatadah (melalui putranya Abdullah bin Abi Qatadah)"
     book_section "Kitab Mawaqit as-Salat"

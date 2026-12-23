@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 4205 {
     source "HR. Bukhari"
     locator "no. 4205 (Kitab al-Maghazi)"
+    title "HR. Bukhari no. 4205 (Kitab al-Maghazi)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Musa al-Asy'ari"
     book_section "Kitab al-Maghazi"

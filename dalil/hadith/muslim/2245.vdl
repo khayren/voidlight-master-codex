@@ -3,6 +3,7 @@ package soul.revelation.hadith.muslim
 revelation 2245 {
     source "HR. Muslim"
     locator "no. 2245a (Kitab as-Salam)"
+    title "HR. Muslim no. 2245a (Kitab as-Salam)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Hurairah"
     book_section "Kitab as-Salam"

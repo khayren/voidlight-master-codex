@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 773 {
     source "HR. Bukhari"
     locator "no. 773 (Kitab al-Adhan)"
+    title "HR. Bukhari no. 773 (Kitab al-Adhan)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abdullah bin Abbas"
     book_section "Kitab al-Adhan"

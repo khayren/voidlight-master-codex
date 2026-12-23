@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 99 {
     source "HR. Bukhari"
     locator "no. 99 (Kitab al-'Ilm)"
+    title "HR. Bukhari no. 99 (Kitab al-'Ilm)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Hurairah"
     book_section "Kitab al-'Ilm"

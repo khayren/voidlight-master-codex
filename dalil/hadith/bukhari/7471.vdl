@@ -3,6 +3,7 @@ package soul.revelation.hadith.bukhari
 revelation 7471 {
     source "HR. Bukhari"
     locator "no. 7471 (Kitab at-Tauhid)"
+    title "HR. Bukhari no. 7471 (Kitab at-Tauhid)"
     numbering "Referensi sunnah.com (edisi cetak Fuad Abdul Baqi belum dicek langsung)"
     narrator "Abu Qatadah"
     book_section "Kitab at-Tauhid"
