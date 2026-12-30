@@ -1,0 +1,35 @@
+package soul.revelation.quran.59
+
+revelation 24 {
+    source "Al-Qur’an"
+    surah "Al-Hasyr"
+    locator "59:24"
+    title "QS. Al-Hasyr [59]:24"
+    numbering "Mushaf Uthmani (Quran.com) / terjemahan Kementerian Agama RI (Quran.com) / transliterasi Bimas Islam Kemenag RI"
+    sanad_status "pending_independent_review"
+    grade_status "Teks kanonik Al-Qur'an; entri dicocokkan dengan sumber publik, audit independen pending"
+    original_text "هُوَ ٱللَّهُ ٱلْخَـٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+    transliteration "Huwallāhul-khāliqul-bāri'ul-muṣawwiru lahul-asmā'ul-ḥusnā, yusabbiḥu lahū mā fis-samāwāti wal-arḍ(i), wa huwal-‘azīzul-ḥakīm(u)."
+    translation "Dialah Allah Yang Menciptakan, Yang Mengadakan, Yang Membentuk Rupa, Dia memiliki nama-nama yang indah. Apa yang di langit dan di bumi bertasbih kepada-Nya. Dan Dialah Yang Mahaperkasa, Mahabijaksana."
+    body {
+        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Allah menentukan penciptaan sebagai Al-Khaliq, mengadakan dan mewujudkan makhluk menurut hikmah-Nya sebagai Al-Bāri’, serta membentuk makhluk sesuai kehendak-Nya sebagai Al-Musawwir. Segala yang di langit dan bumi bertasbih kepada-Nya.
+
+        **Tafsir Ibnu Katsir (ringkas):** Al-bara' dijelaskan dalam kaitannya dengan pelaksanaan dan perwujudan sesuatu yang telah ditentukan menjadi ada.
+
+        [Konteks pemakaian di dokumen: Al-Bāri’ digunakan sebagai nama Allah yang disebut langsung dalam wahyu, untuk menggantikan istilah deskriptif Al-Muzh-hir pada pembahasan Af'al vs Dzat. Relasi dengan Mahall azh-Zhuhur dan Wujud Majazi tetap sintesis framework, bukan istilah dari ayat atau tafsir.]
+    }
+}
+
+audit_note editorial-source-check-2026-12-31 {
+    auditor "Editorial review (public source comparison; independent sanad-auditor pending)"
+    date "2026-12-31"
+    body {
+        Sumber teks Arab Uthmani dan terjemahan Kemenag RI: https://quran.com/id/59%3A23-59%3A24 (terjemahan Kementerian Agama RI tertera pada halaman); nomor ayat penutup tidak dimasukkan ke field original_text, sesuai pola registry.
+
+        Transliterasi diperoleh dari https://bimasislam.kemenag.go.id/al-quran/al-hasyr pada ayat 24. Halaman resmi Bimas Islam menggunakan edisi terjemahan berbeda yang menyebut Al-Bāri’ sebagai Yang Mewujudkan dari tiada. Terjemahan utama tetap mengikuti edisi Kemenag di Quran.com agar selaras dengan registry yang ada. Perbedaan edisi tidak dianggap sebagai konflik makna.
+
+        Rujukan tafsir: https://quran.com/id/59%3A24/tafsirs/ar-tafsir-muyassar dan https://quran.com/id/59%3A24/tafsirs/ar-tafsir-ibn-kathir. Uraian Al-Bāri’ sebagai Yang mengadakan dan mewujudkan makhluk ditelusuri pada teks Arab Al-Muyassar; penjelasan perwujudan apa yang telah ditentukan ditelusuri pada teks Arab Ibnu Katsir.
+
+        Entri diperiksa melalui halaman sumber publik; dalil-fetch.py belum dijalankan dan tidak ada verdict independen sanad-auditor pada sesi ini. Status menunggu audit independen. Pemilihan Al-Bāri’ untuk menggantikan Al-Muzh-hir disetujui owner pada 2026-12-31.
+    }
+}

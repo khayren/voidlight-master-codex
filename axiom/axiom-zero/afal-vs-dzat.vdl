@@ -1,12 +1,14 @@
 package soul.axiom-zero
 import soul.axiom-zero.afal-vs-dzat.*
 import soul.revelation.quran.35.16-17 as ayat-khalq-jadid
+import soul.revelation.quran.59.24 as ayat-asma-al-bari
 
 artifact afal-vs-dzat {
     title "Af'al vs Dzat: Kunci Baca Istilah \"Manifestasi\""
-    cites [ayat-khalq-jadid]
+    cites [ayat-khalq-jadid, ayat-asma-al-bari]
     passages [
         revelation-qs-fatir-35-16-17,
+        revelation-qs-al-hasyr-59-24,
         synthesis-lokus-manifestasi,
     ]
 }

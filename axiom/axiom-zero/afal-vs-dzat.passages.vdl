@@ -1,5 +1,6 @@
 package soul.axiom-zero.afal-vs-dzat
 import soul.revelation.quran.35.16-17 as ayat-khalq-jadid
+import soul.revelation.quran.59.24 as ayat-asma-al-bari
 
 revelation revelation-qs-fatir-35-16-17 {
     cites [ayat-khalq-jadid]
@@ -8,18 +9,27 @@ revelation revelation-qs-fatir-35-16-17 {
     }
 }
 
+revelation revelation-qs-al-hasyr-59-24 {
+    cites [ayat-asma-al-bari]
+    body {
+        > Dialah Allah Yang Menciptakan, Yang Mengadakan, Yang Membentuk Rupa, Dia memiliki nama-nama yang indah.
+    }
+}
+
 synthesis synthesis-lokus-manifestasi {
-    cites [ayat-khalq-jadid]
+    cites [ayat-khalq-jadid, ayat-asma-al-bari]
     body {
         QS. Fatir [35]:16-17 menegaskan kekuasaan Allah untuk membinasakan makhluk dan mendatangkan penggantinya. Dalam tafsir Al-Muyassar, keduanya tidak sulit bagi Allah. Ayat ini tidak menetapkan konsep manifestasi sebagai terminologi teologis.
 
         Dalam framework, istilah manifestasi merujuk pada perwujudan makhluk sebagai hasil Af'al Allah, bukan perwujudan Dzat Allah menjadi makhluk. Allah menyebabkan manusia berwujud; manusia bukan Allah dan tidak berbagi substansi dengan-Nya.
 
-        Tiga istilah kerja menjelaskan relasi tersebut:
+        QS. Al-Hasyr [59]:24 menyebut Al-Bāri’ sebagai salah satu nama Allah. Al-Muyassar menjelaskan maknanya sebagai Yang mengadakan dan mewujudkan makhluk sesuai hikmah-Nya; Ibnu Katsir menjelaskan perwujudan apa yang telah ditentukan menjadi ada. Framework menggunakan nama yang disebut dalam wahyu ini, bukan menciptakan penamaan baru untuk Allah.
+
+        Tiga istilah menjelaskan relasi tersebut:
 
         | Istilah | Makna dalam framework | Fungsi |
         |---|---|---|
-        | **Al-Muzh-hir** | Allah sebagai Yang menyebabkan sesuatu berwujud | Yang mewujudkan; sebutan deskriptif dalam model, bukan penetapan nama ilahi baru |
+        | **Al-Bāri’** | Allah, Yang Maha Mengadakan atau Mewujudkan makhluk (QS. Al-Hasyr [59]:24) | Yang mewujudkan; nama Allah yang ditetapkan dalam wahyu |
         | **Mahall azh-Zhuhur** | Makhluk sebagai tempat terjadinya efek perbuatan Allah | Lokus efek; bukan tempat Dzat Allah menempati ruang |
         | **Wujud Majazi** | Eksistensi makhluk yang bergantung kepada Allah | Hasil penciptaan; bukan bagian dari Dzat Allah |
 
@@ -40,5 +50,13 @@ audit_note editorial-2026-12-31 {
         Catatan audit 2026-10-26 sebelumnya: koordinat lama salah ditulis sebagai QS. Al-Baqarah [2]:20 dan lafaz "yabda' khalqan jadid" bukan riwayat Hafs. Dikoreksi ke QS. Fatir [35]:16-17 dengan lafaz "wa ya'ti bi-khalqin jadid" (KOORDINAT_AYAT_SALAH, audit ronde 3). Riwayat koreksi ini dipertahankan, bukan hasil verifikasi baru.
 
         Uraian lama yang mengatribusikan konsep manifestasi dan pemisahan Af'al-Dzat kepada Ibnu Katsir tidak digunakan sebagai kutipan tafsir dalam revisi; registry kanonik menandai konsep ini sebagai sintesis framework. Istilah teknis dijelaskan dengan batas penggunaannya tanpa menetapkan perkara teologis tambahan melalui ayat ini.
+    }
+}
+
+audit_note terminology-al-bari-2026-12-31 {
+    auditor "Owner-approved terminology revision"
+    date "2026-12-31"
+    body {
+        Owner menyetujui penggantian istilah Al-Muzh-hir dengan Al-Bāri’ sebagai nama yang disebut dalam QS. Al-Hasyr [59]:24. Dalil baru ditambahkan ke registry dengan ID soul.revelation.quran.59.24. Hubungan terminologis dengan Mahall azh-Zhuhur dan Wujud Majazi tetap merupakan sintesis framework. Status audit independen entri 59:24 tetap pending.
     }
 }
