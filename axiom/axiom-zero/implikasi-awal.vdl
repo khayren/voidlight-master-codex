@@ -6,7 +6,7 @@ artifact implikasi-awal {
     title "Implikasi Awal"
     cites [ayat-tawhid-ikhlas]
     passages [
-        synthesis-operasi-selamanya,
         revelation-qs-al-ikhlas-112-1-4,
+        synthesis-operasi-selamanya,
     ]
 }
