@@ -7,14 +7,6 @@ artifact dua-kelas-wujud {
     cites [ayat-wajh-kekal]
     passages [
         revelation-qs-ar-rahman-55-26-27,
-        prose {
-            Dari sini dua kelas wujud dipisah secara tegas:
-
-            | Kelas | Nature | Status | Contoh |
-            |---|---|---|---|
-            | **Wujud Wajib** | Eksis karena Dzat-Nya sendiri, tidak butuh apapun buat eksis | Necessary, tidak binasa | Allah semata |
-            | **Wujud Mumkin** | Eksis karena diberi/dipinjemkan, butuh Source buat eksis | Contingent, faan (binasa/sementara) | Seluruh makhluk, seluruh node |
-        },
         synthesis-bukan-gradasi,
     ]
 }

@@ -74,6 +74,18 @@ and at least one standalone document target in `vdl.toml`. Current modules:
   alias them (`import soul.revelation.quran.55.33 as ar-rahman`) when a
   field needs a local handle.
 
+## Editorial standard (Soul)
+
+Owner-approved 2026-12-31. Apply incrementally to all Soul modules.
+
+- **REVELATION:** present only the relevant source text or verified translation with its canonical `cites` ID. Prefer the canonical dalil registry; do not reproduce full transliterations, lengthy tafsir, or audit history in the reading flow. Never place a framework interpretation or analogy under REVELATION.
+- **Tafsir / syarah:** include a short, clearly attributed explanation only when necessary to interpret the source. Distinguish the source's wording from paraphrase and the author's own interpretation; do not present unverified attributions as established.
+- **SYNTHESIS:** place the author's premises, inference, interpretation, conclusion, and claim boundaries here. Cite the relevant revelation IDs. A synthesis is not revelation, even when derived from it.
+- **ANALOGY:** place explanatory metaphors and mappings here, stating their limits where material. An analogy is not evidence for an ontological claim.
+- **AUDIT:** preserve existing verification notes, disputed attributions, and uncertainty in the canonical registry or a separately addressable `audit_note` in the relevant passages file. Keep historical audit prose out of the primary reading flow; never silently discard an unresolved audit finding.
+- **Publication:** keep the full composed document and standalone section build targets; retain existing entity IDs and citations. Edit source entities, not generated Markdown.
+- **Review:** shorten presentation, not evidence. Review substantial theological or semantic changes with the owner rather than silently resolving them in editorial work. Run the existing validation, compilation, and affected-render checks before merge.
+
 ## Model the knowledge
 
 - Give each entity an ID, an owner for its content, and a reason to be reused or addressed independently. Split by concept or role. A Markdown heading can suggest a boundary. Keep supporting paragraphs, tables, and caveats together when they explain one claim.

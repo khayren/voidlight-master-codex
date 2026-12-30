@@ -88,6 +88,62 @@ output = "soul/axiom/axiom-zero.md"
 number_headings = true
 cites = "short"
 
+# -- axiom-zero sections --
+
+[[build.markdown]]
+root = "soul.axiom-zero.dua-kelas-wujud"
+output = "soul/axiom/dua-kelas-wujud.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.wujud-mumkin"
+output = "soul/axiom/wujud-mumkin.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.amr-input-class"
+output = "soul/axiom/amr-input-class.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.implikasi-awal"
+output = "soul/axiom/implikasi-awal.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.afal-vs-dzat"
+output = "soul/axiom/afal-vs-dzat.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.kasb-akses-kun"
+output = "soul/axiom/kasb-akses-kun.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.niyyah-titik-kasb"
+output = "soul/axiom/niyyah-titik-kasb.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.mitsaq-alast"
+output = "soul/axiom/mitsaq-alast.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.axiom-zero.ringkasan-pembacaan"
+output = "soul/axiom/ringkasan-pembacaan.md"
+number_headings = true
+cites = "short"
+
 # -- human-os sections --
 
 [[build.markdown]]
