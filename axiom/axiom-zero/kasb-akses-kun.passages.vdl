@@ -1,51 +1,71 @@
 package soul.axiom-zero.kasb-akses-kun
 import soul.revelation.quran.37.96 as ayat-khalq-afal
 import soul.revelation.quran.8.17 as ayat-kasb-badar
+import soul.revelation.quran.36.82 as ayat-kun-fayakun
 
 revelation revelation-qs-al-anfal-8-17 {
     cites [ayat-kasb-badar]
     body {
-        QS. Al-Anfal [8]:17 —
-        > *"Falam taqtuluhum wa lakinnallaha qatalahum, wa ma ramaita idz ramaita wa lakinnallaha rama, wa li yubliya al-mu'minina minhu balaan hasanan, innallaha sami'un 'alim"*
-        > *(Maka (sebenarnya) bukan kamu yang membunuh mereka, melainkan Allah yang membunuh mereka, dan bukan engkau yang melempar ketika engkau melempar, tetapi Allah yang melempar. (Allah berbuat demikian untuk membinasakan mereka) dan untuk memberi kemenangan kepada orang-orang mukmin, dengan kemenangan yang baik. Sungguh, Allah Maha Mendengar, Maha Mengetahui).*
-        >
-        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Allah menolong orang-orang beriman menghadapi kaum musyrik pada hari Badar. Nabi melakukan lemparan, sedangkan Allah menyampaikan lemparan itu kepada wajah-wajah kaum musyrik. Melalui jihad, Allah menguji orang-orang beriman, mengangkat derajat mereka, dan memperkenalkan nikmat-Nya agar mereka bersyukur. Allah mendengar doa serta perkataan yang tersembunyi maupun terbuka dan mengetahui apa yang membawa kebaikan bagi hamba-Nya.
-        >
-        > **Tafsir Ibnu Katsir (tertelusur via tafsirs/14, ringkas):** Ibnu Katsir membuka penjelasan ayat ini dengan menegaskan bahwa Allah adalah pencipta perbuatan para hamba serta pemberi taufik dan pertolongan bagi kebaikan mereka («يبيّن تعالى أنه خالق أفعال العباد، وأنه المحمود على جميع ما صدر عنهم من خير»). Dalam konteks Badar, ia menyebut pelemparan segenggam tanah dan menjelaskan bahwa Allah yang menyampaikannya kepada orang-orang musyrik serta menundukkan mereka dengannya («فأوصل الله تلك الحصباء إلى أعين المشركين»); ia menukil riwayat bahwa tanah itu mengenai mata seluruh musyrik (sanad nukilan belum diaudit mandiri). Ia juga menilai pengaitan ayat dengan Khaibar dan Uhud sangat ganjil dan menegaskan konteksnya adalah Badar.
-        >
-        > [Catatan audit 2026-11-15 (penanganan doktrinal): verifikasi Ibnu Katsir via tafsirs/14 oleh auditor terpisah — atribusi khalq al-af'al TERTERVERIFIKASI (eksplisit dalam teks); istilah kasb, "locus of attribution", dan label kalam Asy'ari TIDAK ditemukan dalam teksnya dan tetap dipertahankan di blok SYNTHESIS sebagai rumusan framework/mazhab. Terjemahan kutipan diselaraskan ke Kemenag resource 33 verbatim (module dalil/quran/8/17.vdl, auditor batch 4).]
+        > Maka (sebenarnya) bukan kamu yang membunuh mereka, melainkan Allah yang membunuh mereka, dan bukan engkau yang melempar ketika engkau melempar, tetapi Allah yang melempar. (Allah berbuat demikian untuk membinasakan mereka) dan untuk memberi kemenangan kepada orang-orang mukmin, dengan kemenangan yang baik. Sungguh, Allah Maha Mendengar, Maha Mengetahui.
     }
 }
 
 revelation revelation-qs-as-saffat-37-96 {
     cites [ayat-khalq-afal]
     body {
-        QS. As-Saffat [37]:96 —
-        > *"Wallahu khalaqakum wa ma ta'malun"*
-        > *(padahal Allah lah yang menciptakan kamu dan apa yang kamu perbuat).*
-        >
-        > **Tafsir (Al-Tafsir al-Muyassar, ringkas):** Ibrahim menghadapi kaumnya dengan teguh dan mempertanyakan penyembahan mereka kepada berhala. Berhala-berhala itu mereka pahat dan buat sendiri dengan tangan mereka. Ia menegur mereka karena meninggalkan penyembahan kepada Tuhan yang menciptakan mereka dan menciptakan perbuatan mereka.
-        >
-        > **Tafsir Ibnu Katsir (tertelusur via tafsirs/14, ringkas):** Ibnu Katsir menyebut dua kemungkinan pemaknaan "ma": mashdariyyah, dengan makna "Allah menciptakan kalian dan perbuatan kalian", atau bermakna "yang", yakni "Allah menciptakan kalian dan apa yang kalian kerjakan"; ia menilai kedua pendapat itu saling berkaitan dan yang pertama lebih jelas («وكلا القولين متلازم، والأول أظهر»). Ia juga menukil riwayat dari Hudzaifah: "Sesungguhnya Allah membuat setiap pembuat beserta apa yang dibuatnya" («إن الله يصنع كل صانع وصنعته»), dinukil dalam kitab af'al al-'ibad al-Bukhari — bukan klaim bahwa hadits itu berada dalam Shahih al-Bukhari.
-        >
-        > [Catatan audit 2026-11-15 (penanganan doktrinal): verifikasi Ibnu Katsir via tafsirs/14 — atribusi pembahasan penciptaan perbuatan TERTERVERIFIKASI (SEBAGIAN: eksplisit pada analisis "ma" dan nukilan hadits); istilah kasb, identifikasi Asy'ari, dan rincian "kemampuan-bahan-hasil" TIDAK ada dalam teks — tetap di blok SYNTHESIS. Ayat ini teguran Ibrahim tentang berhala (Al-Muyassar), bukan kisah pelemparan. Terjemahan diselaraskan ke Kemenag resource 33 verbatim (module dalil/quran/37/96.vdl, auditor batch 5).]
+        > padahal Allah lah yang menciptakan kamu dan apa yang kamu perbuat."
     }
 }
 
 synthesis synthesis-posisi-kasb-khalq {
+    cites [ayat-kasb-badar, ayat-khalq-afal]
     body {
-        [Posisi doktrinal framework — deklarasi eksplisit, dengan basis tekstual tertelusur:] Framework ini mengambil posisi kerja kalam Asy'ari: perbuatan makhluk adalah ciptaan Allah (khalq al-af'al), sementara perbuatan itu dikasbkan — diatribusikan — kepada manusia (kasb). Pemetaan teknis "akses Kun" adalah sintesis arsitektur framework atas posisi ini. Basis sumbernya:
+        QS. Al-Anfal [8]:17 berbicara dalam konteks Badar: Nabi melakukan lemparan, sedangkan Allah yang menyampaikan dampaknya, sebagaimana dijelaskan Al-Muyassar. QS. As-Saffat [37]:96 berada dalam teguran Ibrahim kepada penyembah berhala; Ibnu Katsir juga membahas pemaknaan ayat sebagai penciptaan manusia dan perbuatannya.
 
-        (1) **Khalq al-af'al — Ibnu Katsir** (kutipan di blok REVELATION): «خالق أفعال العباد» (8:17) dan analisis "ma" mashdariyyah + nukilan hadits Hudzaifah (37:96).
+        Framework mengambil posisi kerja kalam Asy'ari dengan membedakan penciptaan perbuatan dari keterkaitan perbuatan dengan pelakunya. Penciptaan perbuatan hamba dibahas oleh Ibnu Katsir pada kedua ayat tersebut; kasb sebagai jenis hubungan antara hamba dan perbuatan dirujuk pada pembahasan qudrah al-Ghazali dalam *Al-Iqtishad fil-I'tiqad*.
 
-        (2) **Kasb sebagai nama bagi jenis nisbah — al-Ghazali, *Al-Iqtishad fil-I'tiqad*** (bahasan sifat qudrah, salinan Syamilah no. 9217): «وجب أن يطلب لهذا النمط من النسبة اسم آخر مخالف فطلب له اسم الكسب تيمنا بكتاب الله» — "untuk jenis hubungan ini perlu nama lain yang berbeda, maka dipilihlah nama kasb"; Allah menciptakan gerakan bersama kemampuan atas gerakan itu, sehingga hamba "memiliki kemampuan atasnya" tanpa menjadi pengada atau pencipta perbuatannya.
+        | Konsep | Makna dalam framework |
+        |---|---|
+        | **Khalq al-Af'al** | Allah menciptakan perbuatan makhluk. Daya cipta tidak menjadi milik manusia secara independen. |
+        | **Kasb** | Manusia memperoleh perbuatan dalam hubungan yang memungkinkan perbuatan itu dinisbatkan kepadanya dan menjadi tanggung jawabnya, tanpa manusia menjadi pencipta perbuatan tersebut. |
 
-        Batas redaksi: frasa "locus of attribution" adalah parafrase framework atas "هذا النمط من النسبة" al-Ghazali, bukan terjemahan literal (teks tidak memakai kata mahall). Sumber digital via Shamela/OpenITI — paginasi digital, kolasi cetakan/manuskrip belum dilakukan. Yang masih terbuka: audit sanad nukilan "segenggam tanah" dalam tafsir Ibnu Katsir; telaah ahli atas hubungan Ibnu Katsir ↔ istilah kasb ↔ sintesis framework sebelum jadi materi pengajaran.
+        Posisi ini mempertahankan tanggung jawab manusia tanpa menempatkan manusia sebagai sumber daya cipta independen. Framework menolak dua kutub konseptual: peniadaan seluruh tanggung jawab manusia dan pemberian daya cipta independen kepada manusia. Kedua kutub ini sebelumnya dirujuk sebagai Jabariyyah dan Qadariyyah; pemetaan tersebut bukan uraian lengkap tentang keragaman pandangan historis masing-masing kelompok.
+
+        Istilah locus of attribution merupakan parafrase framework, bukan istilah literal al-Ghazali. Dua ayat tersebut tidak dengan sendirinya menetapkan seluruh konstruksi kasb yang digunakan framework.
     }
 }
 
 synthesis synthesis-akses-kun-terbatas {
+    cites [ayat-kun-fayakun]
     body {
-        Manusia mengakses abstraksi Kun dalam scope terbatas — berjalan, melihat, bernafas, berpikir — lewat koneksi Amr yang disediakan Source secara terus-menerus. Ini bukan agency di level daya cipta. Ini layer sistem yang terhubung, dan koneksi itu bukan fitur opsional: tanpanya, tidak ada eksekusi sama sekali, sebagaimana thread tanpa scheduler access tidak bisa jalan meski kodenya lengkap.
+        QS. Yasin [36]:82 menegaskan kuasa Allah atas terjadinya sesuatu sesuai kehendak-Nya. Dalam framework, istilah "mengakses Kun" adalah cara memodelkan kemampuan makhluk yang bergantung kepada Allah, bukan klaim bahwa manusia diberi kendali atau akses literal terhadap perintah penciptaan-Nya.
+
+        Berjalan, melihat, bernapas, dan berpikir menggambarkan ketergantungan kemampuan manusia. Tidak semua proses tersebut merupakan pilihan sadar atau objek taklif dengan cara yang sama. Kasb membahas hubungan perbuatan dengan pelakunya; ketergantungan eksistensial berlaku lebih luas.
+
+        Manusia tetap Wujud Mumkin: dapat bertindak sesuai kemampuan yang diberikan, tetapi tidak memiliki daya cipta independen. Pemetaan ini tidak menetapkan mekanisme penyaluran daya melalui Amr atau cara kerja Kun.
+    }
+}
+
+analogy analogy-scheduler-access {
+    body {
+        Bayangkan sebuah thread yang hanya dapat berjalan ketika sistem menyediakan waktu eksekusi. Thread dapat menjalankan tugasnya, tetapi tidak memiliki sumber daya komputasi yang independen dari sistem.
+
+        Analogi scheduler menggambarkan ketergantungan kemampuan, bukan struktur literal Amr, cara Allah menciptakan perbuatan, atau teori tanggung jawab manusia. Ia tidak menyamakan kehendak manusia dengan perilaku program yang ditentukan sepenuhnya sebelumnya.
+    }
+}
+
+audit_note editorial-2026-12-31 {
+    auditor "Editorial review (not independent sanad or doctrinal verification)"
+    date "2026-12-31"
+    body {
+        Terjemahan kedua ayat mengikuti entri dalil/quran/8/17.vdl dan dalil/quran/37/96.vdl (Kemenag RI). Huruf kecil awal dan tanda petik penutup 37:96 dipertahankan sebagaimana catatan registry. Teks Arab, transliterasi, ringkasan Al-Muyassar, dan audit ayat tersedia di registry.
+
+        **Riwayat audit doktrinal 2026-11-15 (8:17):** auditor terpisah menelusuri Ibnu Katsir melalui tafsirs/14 dan menyatakan atribusi khalq al-af'al TERTERVERIFIKASI, berdasarkan lafaz «يبيّن تعالى أنه خالق أفعال العباد، وأنه المحمود على جميع ما صدر عنهم من خير». Uraian pelemparan memuat «فأوصل الله تلك الحصباء إلى أعين المشركين»; sanad nukilan segenggam tanah yang mengenai mata kaum musyrik belum diaudit mandiri. Riwayat sebelumnya juga mencatat penilaian Ibnu Katsir bahwa pengaitan dengan Khaibar dan Uhud sangat ganjil. Istilah kasb, locus of attribution, dan label kalam Asy'ari tidak ditemukan dalam teks tafsir yang diperiksa. Verifikasi doktrinal ini terpisah dari audit ayat 8:17 batch 4.
+
+        **Riwayat audit doktrinal 2026-11-15 (37:96):** auditor menelusuri tafsirs/14 dan menyatakan atribusi pembahasan penciptaan perbuatan TERTERVERIFIKASI SEBAGIAN. Ibnu Katsir membahas dua pemaknaan ma, yakni mashdariyyah dan kata penghubung "yang"; kedua pemaknaan saling berkaitan, dan yang pertama lebih jelas («وكلا القولين متلازم، والأول أظهر»). Nukilan dari Hudzaifah «إن الله يصنع كل صانع وصنعته» dinisbatkan pada kitab af'al al-'ibad al-Bukhari, bukan Shahih al-Bukhari. Istilah kasb, identifikasi Asy'ari, serta rincian kemampuan-bahan-hasil tidak ditemukan dalam teks tafsir yang diperiksa. Verifikasi ini terpisah dari audit ayat 37:96 batch 5.
+
+        **Basis rujukan al-Ghazali yang tercatat pada versi sebelumnya:** *Al-Iqtishad fil-I'tiqad*, bahasan sifat qudrah, salinan Syamilah no. 9217: «وجب أن يطلب لهذا النمط من النسبة اسم آخر مخالف فطلب له اسم الكسب تيمنا بكتاب الله». Untuk jenis hubungan ini diperlukan nama yang berbeda, maka dipilih nama kasb. Dalam penjelasan itu Allah menciptakan gerakan bersama kemampuan atas gerakan tersebut; hamba memiliki kemampuan atasnya tanpa menjadi pengada atau pencipta perbuatan. Istilah locus of attribution adalah parafrase atas frasa «هذا النمط من النسبة», bukan terjemahan literal; teks tidak menyebut mahall. Sumber digital melalui Shamela/OpenITI, kolasi cetakan atau manuskrip belum dilakukan. Telaah ahli atas relasi tafsir, istilah kasb, dan sintesis framework sebelum menjadi materi pengajaran tetap terbuka.
+
+        Rujukan 36:82 ditambahkan untuk menjelaskan landasan istilah Kun, bukan pembuktian adanya akses literal manusia kepada perintah penciptaan. Pemetaan Amr, akses Kun, dan scheduler tetap konstruksi atau analogi framework.
     }
 }
