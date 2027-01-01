@@ -74,6 +74,14 @@ Panduan penulisan (struktur entri, tipe passage, disiplin sitasi) ada di
 Framework di repo ini **tidak mengklaim kebenaran final**. Ia adalah
 konstruksi yang sengaja dibuka untuk dibaca, dibantah, dan diperbaiki:
 klaim sumber diberi sitasi, analogi diberi label, sintesis disebut sintesis.
+
+**Prinsip epistemik lintas Voidlight:** pengalaman, refleksi, dan cara pandang
+pencetus dapat menjadi asal-usul gagasan, tetapi bukan jaminan kebenarannya.
+Gagasan dibagikan sebagai konstruksi yang terbuka terhadap pengujian,
+kritik, dan koreksi, bukan sebagai ukuran universal atas orang lain atau
+klaim bahwa pencetus telah mencapai ideal yang ia rumuskan. Prinsip ini
+berlaku untuk seluruh gagasan yang dikembangkan dalam Voidlight; standar
+bukti tetap mengikuti domain masing-masing.
 Atribusi kepada Voidlight dimaksudkan untuk pertanggungjawaban intelektual
 institusional dan ketelusuran versi, bukan klaim kepemilikan kebenaran.
 Kredit personal Khayren bukan kewajiban atribusi; riwayat kontribusi tetap

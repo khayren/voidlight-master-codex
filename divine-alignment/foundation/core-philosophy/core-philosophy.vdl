@@ -3,6 +3,9 @@ import soul.alignment.foundation.core-philosophy.*
 
 artifact core-philosophy {
     title "CORE PHILOSOPHY: DIVINE ALIGNMENT"
+    passages [
+        synthesis-epistemic-positioning
+    ]
     includes [
         ontological-problem,
         alignment-stack,

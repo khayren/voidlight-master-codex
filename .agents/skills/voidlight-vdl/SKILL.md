@@ -74,6 +74,10 @@ and at least one standalone document target in `vdl.toml`. Current modules:
   alias them (`import soul.revelation.quran.55.33 as ar-rahman`) when a
   field needs a local handle.
 
+## Epistemic positioning (all Voidlight knowledge modules)
+
+Owner-approved 2027-01-01. Personal experience and reflection may explain the provenance of a framework, but do not constitute proof of its universal validity. Keep evidence, experiential provenance, interpretation, and normative orientation distinct. A formulated ideal is not a claim that its originator has achieved it, nor a standard for judging other people's worth. Keep all authored constructions open to criticism and correction; use the evidence standard appropriate to each domain.
+
 ## Editorial standard (Soul)
 
 Owner-approved 2026-12-31. Apply incrementally to all Soul modules.
