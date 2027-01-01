@@ -1,7 +1,28 @@
 package soul.axiom-zero.mitsaq-alast.memory-config-semantics
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
+import soul.revelation.quran.20.14 as ayat-sholat-dzikr
 
 synthesis synthesis-record-non-episodic {
+    cites [ayat-mitsaq-alast, ayat-sholat-dzikr]
     body {
-        Record Alast tidak di-carry sebagai episodic memory. Tidak ada sesuatu untuk di-"ingat kembali" — runtime tidak punya akses ke sesi factory-nya. Yang node punya bukan memory-nya, tapi anchor-nya. Ini pemisahan dua layer storage yang beda semantik:
+        Pengenalan terhadap kebenaran dan pengalaman mengingat Allah dapat dibaca sebagai proses kembali mengarahkan diri kepada tauhid. Pengalaman subjektif bahwa suatu kebenaran terasa akrab bukan bukti bahwa manusia sedang mengingat kembali kejadian Mitsaq.
+
+        Framework tidak menetapkan apakah kesaksian Alast tersimpan, apakah sifatnya episodik atau non-episodik, maupun apakah mekanisme pengenalan dan ingatan manusia berkaitan dengan penyimpanan tersebut.
+    }
+}
+
+analogy analogy-memory-config {
+    body {
+        Dalam metafora sistem, kita dapat membedakan memori pengalaman yang berubah dari referensi orientasi yang dijadikan acuan. Pembedaan ini membantu menjelaskan perbedaan konseptual antara mengingat suatu kejadian dan kembali kepada suatu orientasi.
+
+        Istilah *session memory*, *config partition*, dan *cache hit* tidak mendeskripsikan struktur sesungguhnya dari fitrah atau mekanisme tersimpannya Mitsaq.
+    }
+}
+
+audit_note editorial-2027-01-01 {
+    auditor "Owner-approved editorial and semantic revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Audit 2026-11-15 (batch 4, registry QS. Taha [20]:115) menyatakan bahwa dalam Al-Muyassar, pesan yang dilupakan Adam berkaitan larangan memakan pohon dan peringatan tentang Iblis. Pengaitan ayat dengan record Mitsaq Alast dan rumusan lama "Adam lupa, mitsaq tetap berdiri" tidak didukung oleh ayat atau tafsir tersebut dan memerlukan dalil tersendiri serta eskalasi ke pustaka manusia. Pengaitan tersebut dihapus dari narasi utama sesuai keputusan pemilik. Entri dalil dan audit kanonik tetap tersedia; QS. Taha [20]:115 tidak digunakan sebagai dalil bagi memori Mitsaq dalam bagian ini.
     }
 }

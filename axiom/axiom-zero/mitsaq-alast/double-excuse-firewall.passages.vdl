@@ -1,13 +1,26 @@
 package soul.axiom-zero.mitsaq-alast.double-excuse-firewall
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 synthesis synthesis-tutup-dalih-ganda {
+    cites [ayat-mitsaq-alast]
     body {
-        Ayat ini menutup dua vektor dalih secara eksplisit — sebelum runtime pertama dimulai:
+        QS. Al-A'raf [7]:172–173 menyebut dua dalih dalam konteks kesaksian dan pertanggungjawaban: kelengahan terhadap kesaksian dan mengikuti kemusyrikan nenek moyang.
+
+        Framework membaca keduanya sebagai penekanan bahwa orientasi manusia tidak dapat semata-mata diterangkan dengan kondisi lingkungan ataupun pengakuan subjektif bahwa ia tidak mengetahui.
     }
 }
 
 synthesis synthesis-dalih-invalid-issuance {
+    cites [ayat-mitsaq-alast]
     body {
-        Ini melengkapi model audit di 14.3: final state commit tidak memproses defense-claim, karena kedua klaim itu faktually false di level arsitektur — bukan sekadar ditolak secara hukum. Kesaksiannya diambil "'ala anfusihim" — per node, atas diri sendiri. Handshake provisioning sudah single-target sejak sebelum ada dunia: tidak ada intermediary yang ikut menjawab, tidak ada config yang diturunkan. Topologi isolated uplink yang di-refleksikan seluruh protocol ibadah di Part II-IX adalah konsistensi runtime terhadap topologi issuance — bukan fitur yang dicapai di runtime.
+        Hubungan antara kesaksian dan pertanggungjawaban ini mendukung pembacaan kasb dalam framework: ketergantungan manusia kepada Allah dan pengaruh lingkungannya tidak menjadikan semua pilihan manusia bebas dari pertanggungjawaban.
+
+        Hal ini tidak menetapkan prosedur hisab atau putusan terhadap individu tertentu. Persoalan ahli fatrah, sampainya dakwah, dan pertanggungjawaban berdasarkan keadaan seseorang berada di luar cakupan model ini.
+    }
+}
+
+analogy analogy-double-excuse-firewall {
+    body {
+        Istilah *double-excuse firewall* mengilustrasikan dua dalih yang disebut ayat. Ia bukan klaim bahwa terdapat signed record individual, sistem yang tidak memproses dalih, atau algoritma hisab yang mengabaikan keadaan manusia.
     }
 }

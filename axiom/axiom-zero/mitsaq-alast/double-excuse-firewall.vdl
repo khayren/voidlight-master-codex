@@ -1,16 +1,13 @@
 package soul.axiom-zero.mitsaq-alast
 import soul.axiom-zero.mitsaq-alast.double-excuse-firewall.*
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
 
 artifact double-excuse-firewall {
-    title "Double-Excuse Firewall di Final Audit"
+    title "Dua Dalih dan Pertanggungjawaban"
+    cites [ayat-mitsaq-alast]
     passages [
         synthesis-tutup-dalih-ganda,
-        prose {
-            | Defense vector di final audit | Lafaz ayat | Status arsitektural |
-            |---|---|---|
-            | "Gue nggak tahu / nggak pernah dengar" | "inna kunna 'an hadza ghafilin" | Invalid — record signed per node (7:172) |
-            | "Gue cuma ikut config bapak gue" | "innama asyraka abauna min qablu..." | Invalid — handshake individual, bukan inherited config (7:173) |
-        },
-        synthesis-dalih-invalid-issuance
+        synthesis-dalih-invalid-issuance,
+        analogy-double-excuse-firewall
     ]
 }

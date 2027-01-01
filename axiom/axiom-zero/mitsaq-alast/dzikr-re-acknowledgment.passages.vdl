@@ -1,13 +1,29 @@
 package soul.axiom-zero.mitsaq-alast.dzikr-re-acknowledgment
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
+import soul.revelation.quran.20.14 as ayat-sholat-dzikr
+
+revelation revelation-qs-taha-20-14 {
+    cites [ayat-sholat-dzikr]
+    body {
+        > Sungguh, Aku ini Allah, tidak ada tuhan selain Aku, maka sembahlah Aku dan laksanakanlah salat untuk mengingat Aku.
+
+        (QS. Taha [20]:14.)
+    }
+}
 
 synthesis synthesis-testimony-tawhid {
+    cites [ayat-mitsaq-alast, ayat-sholat-dzikr]
     body {
-        Semua testimony runtime — la ilaha illallah, inna lillah (13.5), la hawla wa la quwwata illa billah (0.6–0.7) — adalah re-send terhadap acknowledgment yang sama. Acknowledgment primordial = bala. Dengan ini default state setiap node terdefinisi: testimony tawhid. Drift = override di atas default. Tawbah = restore ke issuance state. Dan struktur ini nyambung langsung ke kasb (0.6–0.7): di Alast, kesaksian dinyatakan atas diri sendiri ('ala anfusihim); di runtime, atribusi dinyatakan lewat niyyah. Dua-duanya self-attribution — hisab selalu membaca apa yang node attribute ke dirinya sendiri, tidak pernah apa yang di-assign dari luar. Accountability di arsitektur ini tidak pernah di-assign — selalu di-acknowledge.
+        Dzikr dapat dibaca sebagai *re-acknowledgment*: pembaruan orientasi dan pengakuan kepada Allah. Kaitannya dengan Mitsaq Alast adalah keselarasan konseptual makna tauhid, bukan pengulangan suatu data, akses memori primordial, atau penetapan bahwa setiap bentuk dzikr hanya memiliki fungsi tersebut.
+
+        Dalam framework, tawbah menggambarkan kembali mengarahkan diri kepada Allah dan drift menggambarkan penyimpangan orientasi. Niyyah tetap menjadi titik orientasi kasb; niat dan perbuatan memiliki konsekuensi pertanggungjawaban, bukan hanya pengakuan subjektif seseorang.
     }
 }
 
 analogy analogy-tpm-enrollment {
     body {
-        Komponen hardware security yang bentuknya persis: TPM (Trusted Platform Module). Saat device di-manufacture, dia melakukan enrollment ceremony dengan vendor — identity handshake sekali di factory, hasilnya trust anchor + signed certificate yang di-burn ke read-only memory yang tidak bisa di-erase tanpa merusak device-nya sendiri. Tiga properti yang relevan: (1) Runtime OS tidak pernah "mengingat" enrollment-nya — boot jutaan kali tanpa sekali pun akses ke sesi factory; yang OS pegang bukan memory-nya, cuma anchor-nya. (2) Setiap secure boot sesudahnya verifikasi terhadap anchor itu — OS bisa di-reinstall, disk bisa di-wipe, config bisa di-override total, anchor tetap di situ. (3) Di audit, "device ini tidak pernah di-enroll" bukan defense yang valid — vendor pegang signed log-nya; dan "device ini dikonfigurasi salah oleh owner sebelumnya" juga bukan defense — attestation itu per-device, bukan per-owner. Butiran dzarr di ayat = batch manufacture dari satu source yang sama; handshake-nya tetap per-unit.
+        Dalam metafora security architecture, validasi terhadap suatu trust anchor menggambarkan kembalinya orientasi kepada referensi dasar yang sama. Analogi enrollment dan pemeriksaan trust anchor yang sebelumnya digunakan di sini dibatasi pada ilustrasi konseptual.
+
+        Tidak ada klaim mengenai TPM literal, sertifikat, read-only storage, vendor log, batch manufacture dari butiran dzarr, atau tiga fase record metafisik. Framework tidak menetapkan kayfiyyat peristiwa Mitsaq ataupun mekanisme dzikr.
     }
 }

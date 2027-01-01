@@ -1,9 +1,14 @@
 package soul.axiom-zero.mitsaq-alast
 import soul.axiom-zero.mitsaq-alast.fitrah-provenance.*
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
+import soul.revelation.quran.30.30 as ayat-fitrah
 
 artifact fitrah-provenance {
-    title "Fitrah Dapat Provenance-nya"
+    title "Hubungan Konseptual Fitrah dan Mitsaq Alast"
+    cites [ayat-mitsaq-alast, ayat-fitrah]
     passages [
-        synthesis-fitrah-alast-record
+        revelation-qs-ar-rum-30-30,
+        synthesis-fitrah-alast-record,
+        analogy-fitrah-trust-anchor
     ]
 }

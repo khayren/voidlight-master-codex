@@ -1,7 +1,37 @@
 package soul.axiom-zero.mitsaq-alast.fitrah-provenance
+import soul.revelation.quran.7.172-173 as ayat-mitsaq-alast
+import soul.revelation.quran.30.30 as ayat-fitrah
+
+revelation revelation-qs-ar-rum-30-30 {
+    cites [ayat-fitrah]
+    body {
+        > Maka hadapkanlah wajahmu dengan lurus kepada agama Allah; (tetaplah dengan) fitrah Allah yang telah menciptakan manusia menurut fitrah itu. Tidak ada perubahan pada fitrah Allah. (Itulah) agama yang lurus; tetapi kebanyakan manusia tidak mengetahui.
+
+        (QS. Ar-Rum [30]:30, sesuai terjemahan dalam registry.)
+    }
+}
 
 synthesis synthesis-fitrah-alast-record {
+    cites [ayat-mitsaq-alast, ayat-fitrah]
     body {
-        v5.0.5 mendokumentasikan fitrah sebagai default alignment config (3.3, 5.1) — tapi config itu menggantung tanpa origin: kenapa node baru pre-configured recognize Source? Jawabannya ada di sini. Fitrah bukan config arbitrer — fitrah adalah persistensi record handshake Alast di partition node. Hadits "kullu mawlatin yuladu 'ala al-fitrah" (dikutip di 3.3) jadi terbaca presisi: setiap node di-provision dengan record intact. Override orang tua (Yahudi, Nasrani, Majusi) = overwrite layer runtime di atas record — bukan erase. Dan record itu tidak bisa di-erase oleh apa pun yang terjadi di runtime, karena dia tidak disimpan di runtime memory sama sekali (lihat B). Termasuk untuk node yang end up kafir: mereka pun menjawab bala. Record-nya universal — validitas audit-nya independen dari alignment state runtime. Drift tidak pernah menghapus record; drift cuma menumpuk override di atasnya.
+        Fitrah dapat dipahami sebagai orientasi primordial manusia kepada tauhid, yang secara konseptual berkaitan dengan kesaksian Mitsaq Alast. Mekanisme hubungan keduanya tidak ditetapkan oleh framework.
+
+        Orientasi dasar tersebut dibedakan dari kondisi aktual manusia. Drift menggambarkan penyimpangan orientasi dalam model Divine Alignment; keadaan aktual tidak dengan sendirinya membuktikan hilang atau tersimpannya sesuatu dalam komponen metafisik manusia.
+    }
+}
+
+analogy analogy-fitrah-trust-anchor {
+    body {
+        Fitrah dapat diilustrasikan sebagai *trust anchor* dalam model alignment. Perubahan konfigurasi sistem menggambarkan perubahan orientasi aktual, berbeda dari referensi dasarnya.
+
+        Metafora ini tidak menyatakan bahwa fitrah merupakan penyimpanan immutable, bahwa kesaksian Alast disalin ke partition, atau bahwa proses pengenalan kebenaran merupakan pembacaan data yang tersimpan.
+    }
+}
+
+audit_note editorial-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Hadits tentang setiap anak lahir dalam keadaan fitrah sebelumnya dirujuk tanpa koordinat registry pada passage ini; lafaz dan atribusinya tidak diverifikasi ulang dalam editorial ini dan tidak dikutip dalam narasi utama. Dalil QS. Ar-Rum [30]:30 dirujuk melalui registry existing; catatan audit format-draft-2026-11-14 pada entri tersebut masih menandai kebutuhan verifikasi pembanding. Tidak ada klaim verifikasi sanad baru.
     }
 }
