@@ -1,28 +1,154 @@
 package soul.recursive-evolution
+import soul.revelation.quran.2.156 as ayat-istirja
 
 artifact phase-03-exact-sufficiency {
-    title "PHASE 3: THE 10V PROTOCOL — EXACT SUFFICIENCY"
+    title "PHASE 3: THE 10V PROTOCOL - EXACT SUFFICIENCY"
+    cites [ayat-istirja]
     body {
-        Besoknya gue naik mobil. Indikator nyala. Voltase turun. Gue nggak tahu fanbelt putus. Yang gue tahu cuma: warning sign, jarak 7KM ke rumah, dan gue harus gerak.
+        Beberapa waktu setelah kejadian kehilangan dompet, gue kembali menghadapi sebuah pengalaman yang mempertemukan pemahaman spiritual gue dengan situasi nyata.
 
-        Ini **first mission setelah sign kontrak.** Dan briefing-nya sengaja minimal.
+        Saat itu gue sedang mengantar anak pertama gue untuk menjalani rawat jalan di rumah sakit. Kami pergi sekeluarga.
+
+        Istri dan anak pertama gue turun ke rumah sakit, sementara kedua anak gue yang lebih kecil tetap bersama gue di mobil. Gue berencana menunggu di FamilyMart sambil ngopi.
+
+        Hari itu cuacanya sangat panas. Gue membiarkan AC menyala selama mobil terparkir.
+
+        Ketika hendak kembali ke rumah sakit, tiba-tiba indikator aki menyala. AC tidak lagi mengeluarkan udara dingin dan hanya mengembuskan angin.
+
+        Gue bingung dengan apa yang terjadi, tetapi saat itu gue masih berhasil kembali ke rumah sakit.
+
+        ### The Unknown Condition
+
+        Setibanya di rumah sakit, gue memarkir mobil dan mematikan mesin. Tidak lama kemudian, hujan turun sehingga gue tidak bisa langsung memeriksa ruang mesin.
+
+        Gue akhirnya meminta izin kepada satpam untuk memarkir mobil di area lobi agar bisa melakukan pemeriksaan.
+
+        Ketika membuka kap mobil, gue mendapati ruang mesin terasa sangat panas. Saat itu gue menduga ada masalah pada coolant dan sempat menambahkannya.
+
+        Gue juga mencoba mencari tahu penyebab indikator aki menyala melalui percakapan dengan ChatGPT. Seingat gue, model yang gue gunakan saat itu adalah GPT-4o, meskipun gue sudah tidak mengingat secara pasti kapan kejadian tersebut berlangsung.
+
+        Setelah percakapan yang cukup panjang, gue masih belum mendapatkan jawaban yang memuaskan mengenai apa yang sebenarnya terjadi pada mobil gue.
+
+        Sementara itu, istri gue sudah selesai mengantar anak menjalani pemeriksaan.
+
+        Gue harus mengambil keputusan dengan informasi yang belum lengkap.
 
         ### The Protocol
 
-        Gue nggak buta total. Gue query ChatGPT. Jawabannya generik, nggak ngarah ke fanbelt. Gue **detect** jawaban pertama nggak actionable buat goal gue: *sampai rumah 7KM dengan selamat.* Gue rubah pertanyaan jadi goal-oriented. Dari situ gue extract protocol: gigi 1, under 2000RPM, minimize engine load. Gue juga tau threshold: **10V adalah batas bawah aki untuk mobil ECU.**
+        Di titik itu gue berusaha menyerahkan hasilnya kepada Allah.
 
-        Ini **ikhtiar dengan resource yang ada, bukan ikhtiar dengan ilmu sempurna.** Gue tune parameter yang bisa dikontrol, serah parameter yang nggak bisa dilihat.
+        Gue mulai melepaskan kekhawatiran mengenai kemungkinan kerusakan mobil.
+
+        Kalau memang nantinya mobil gue rusak, gue ikhlas. Yang paling penting bagi gue saat itu adalah anak dan istri gue bisa sampai di rumah dengan selamat.
+
+        Gue memantau voltase selama perjalanan, membuka seluruh kaca mobil, dan tidak menggunakan AC.
+
+        Cuaca yang sebelumnya sangat panas sudah berubah setelah hujan turun.
+
+        Dalam perjalanan itu, gue merasa bersyukur karena kondisi cuaca menjadi lebih mendukung. Gue memaknainya sebagai salah satu bentuk pertolongan yang gue rasakan dari Allah.
+
+        Gue tidak mengetahui secara pasti apakah mobil akan bertahan sampai rumah.
+
+        Gue hanya berusaha dengan pengetahuan dan kemampuan yang tersedia, sambil menyerahkan hasilnya kepada Allah.
 
         ### Exact Sufficiency
 
-        Gue jalan pelan. Monitor voltase. **Exact 10V saat sampai rumah.** Satu volt lagi, mobil mati. Satu kilometer lagi, mungkin nggak sampai. Allah nggak kasih cadangan "aman-aman aja." Allah kasih **exact sufficiency.** Rumah sebagai endpoint, bukan bengkel. Gue nggak disuruh survive di jalan buat diperbaiki di tengah jalan. Gue disuruh **sampai dulu, baru sadar apa yang rusak.**
+        Ketika akhirnya sampai di rumah, indikator voltase menunjukkan angka 10V.
 
-        ### Retrospective Proof
+        Angka tersebut memberikan kesan yang sangat mendalam bagi gue.
 
-        24 jam kemudian baru terdeteksi: fanbelt putus. **Teman kantor** datang ke rumah. Dia yang pasang fanbelt baru lalu nge-check mesin. Mekanik bilang "harusnya merembet kemana-mara." Tapi dicek: **mesin normal, zero trace.** Bukan "selamat tapi luka." Tapi **"seperti nggak pernah terjadi."**
+        Di tengah keterbatasan informasi, kemampuan, dan daya yang tersedia, gue dan keluarga berhasil sampai di rumah.
 
-        Gue nggak diizinkan lihat mekanisme saat kejadian. Gue diizinkan lihat **setelah gue survive.** Kenapa? Karena kalau gue tau fanbelt putus saat itu, operasi gue berubah. Gue mungkin berhenti, panik, over-ikhtiar. Dengan nggak tahu, gue **terpaksa jalan dengan protocol paling jujur:** pelan, pantau, serah.
+        Gue memaknai pengalaman tersebut sebagai *Exact Sufficiency*.
 
-        Ini bukan cuma "test tawakal." Ini adalah **demonstrasi langsung dari wahdatul wujud yang udah gue pegang sebelum hijrah.** Fanbelt putus = komponen "tiny" yang manusia kira vital. Tapi mobil jalan 7KM. Kenapa? Karena **kekuatan sebenarnya bukan dari fanbelt (tiny human component), tapi dari Owner yang meminjamkan operasional.**
+        Bukan kelimpahan. Bukan kepastian bahwa segala sesuatu akan berjalan sesuai dengan keinginan gue. Melainkan rasa syukur atas kecukupan yang gue terima ketika menghadapi keterbatasan.
+
+        *Catatan: Pengalaman ini bukan panduan keselamatan kendaraan. Angka 10V merupakan detail historis, bukan rekomendasi teknis atau jaminan keselamatan.*
+
+        ### Retrospective Understanding
+
+        Setelah kejadian tersebut, baru gue mengetahui bahwa fanbelt mobil ternyata putus.
+
+        Ketika meminta bantuan seorang teman kantor untuk datang ke rumah, gue juga sempat menghubungi bengkel Ford yang berada di dekat rumah untuk menanyakan ketersediaan fanbelt karena saat itu sudah malam.
+
+        Gue menceritakan pengalaman perjalanan sebelumnya kepada pemilik bengkel.
+
+        Responsnya saat itu:
+
+        > "Wah, itu pasti merembet ke mana-mana, Bang."
+
+        Mendengar pernyataan tersebut, gue semakin memahami kemungkinan konsekuensi dari kondisi mobil yang sebelumnya tidak gue ketahui.
+
+        Setelah teman gue mengganti fanbelt, dia juga melakukan pemeriksaan menggunakan diagnostic scanner.
+
+        Hasil pemeriksaan menunjukkan bahwa kondisi mesin normal. Tidak ditemukan gangguan lanjutan seperti yang sebelumnya dikhawatirkan.
+
+        Rasanya seperti tidak terjadi apa-apa pada mobil gue.
+
+        Di situlah pengalaman tersebut menjadi semakin bermakna bagi gue.
+
+        Sebelumnya, gue sudah mengikhlaskan kemungkinan bahwa mobil gue akan rusak. Gue sudah melepaskan keinginan untuk mempertahankan kondisi mobil selama anak dan istri gue dapat sampai di rumah dengan selamat.
+
+        Tetapi ternyata, bukan hanya keluarga gue yang sampai di rumah dengan selamat. Mobil yang sudah gue ikhlaskan pun tidak mengalami kerusakan lanjutan yang terdeteksi.
+
+        Gue memaknai pengalaman tersebut sebagai pertolongan Allah.
+
+        Gue merasa bahwa ketika gue telah merelakan kemungkinan kehilangan sesuatu, Allah justru menjaganya.
+
+        Pengalaman itu semakin memperkuat keyakinan gue bahwa keberhasilan ikhtiar bukan sepenuhnya berada dalam kendali manusia.
+
+        Namun, gue tidak menjadikan pengalaman tersebut sebagai jaminan bahwa keikhlasan selalu membuat manusia terhindar dari kehilangan.
+
+        **Sebab ikhlas bukanlah cara untuk memastikan sesuatu tetap menjadi milik gue. Ikhlas adalah kesediaan untuk menerima apabila sesuatu tidak lagi menjadi milik gue.**
+
+        ### Dependency Without Passivity
+
+        Pengalaman ini memperkuat pemahaman gue mengenai hubungan antara ikhtiar, tawakkal, dan ketergantungan manusia kepada Allah.
+
+        Gue telah berusaha mencari informasi, memeriksa kondisi yang bisa gue pahami, dan mengambil keputusan dengan kemampuan yang gue miliki.
+
+        Namun, gue tetap tidak memiliki pengetahuan yang sempurna maupun kendali penuh atas hasilnya.
+
+        Gue tidak memandang fungsi fanbelt, aki, mesin, ataupun ikhtiar sebagai sesuatu yang tidak penting.
+
+        Justru melalui pengalaman tersebut, gue semakin menyadari bahwa dalam pemahaman spiritual gue, keberadaan dan kemampuan seluruh hal itu tetap bergantung kepada Allah.
+
+        Gue tidak mengetahui seluruh maksud Allah di balik kejadian tersebut.
+
+        Tetapi pengalaman itu mengajarkan gue untuk menjalankan ikhtiar tanpa menjadikan keberhasilan sebagai sesuatu yang dapat gue klaim sepenuhnya.
+
+        **Berusaha tanpa mengklaim kendali. Berserah tanpa meninggalkan tanggung jawab.**
+
+        Pengalaman ini membuat gue kembali memahami ilmu ikhlas yang sudah gue kenal sejak kecil. Gue mulai menyadari bahwa ikhlas bukan hanya tentang menerima kehilangan, tetapi juga tentang melepaskan klaim kepemilikan absolut terhadap sesuatu yang masih gue miliki.
+
+        ### Ownership Dissolution
+
+        Pengalaman tersebut membawa gue kembali pada pemahaman mengenai Wujud dan ketiadaan Aku yang sebelumnya telah gue pelajari.
+
+        Kalau keberadaan gue sendiri bukan sesuatu yang gue miliki secara independen, bagaimana dengan segala sesuatu yang selama ini gue anggap sebagai milik gue?
+
+        Mobil gue, kemampuan gue, pengetahuan gue, bahkan kehidupan gue sendiri.
+
+        Gue mulai menyadari bahwa kepemilikan manusia tidak bersifat absolut.
+
+        Kesadaran tersebut bukan berarti gue tidak memiliki hak atau tanggung jawab terhadap sesuatu yang dipercayakan kepada gue. Justru karena sesuatu itu dipercayakan, gue memiliki tanggung jawab untuk menjaganya.
+
+        Namun, gue tidak memiliki otoritas mutlak untuk menentukan berapa lama sesuatu akan tetap bersama gue.
+
+        Di sinilah awal pemahaman yang kemudian gue sebut *Ownership Dissolution*, yaitu pelepasan ilusi kepemilikan absolut.
+
+        Sebuah kalimat yang selama ini begitu sering gue dengar mulai memperoleh makna yang lebih dalam.
+
+        **إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ**
+
+        *Innā lillāhi wa innā ilaihi rāji'ūn.*
+
+        > Sesungguhnya kami milik Allah dan kepada-Nyalah kami kembali.
+        >
+        > QS. Al-Baqarah [2]:156
+
+        Bagi gue, kalimat ini bukan hanya pengingat ketika menghadapi kehilangan, tetapi juga pengingat ketika sesuatu masih berada bersama gue.
+
+        **Sebelum gue kehilangan sesuatu, pada hakikatnya gue memang tidak pernah memilikinya secara absolut.**
     }
 }
