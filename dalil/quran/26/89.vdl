@@ -1,0 +1,30 @@
+package soul.revelation.quran.26
+
+revelation 89 {
+    source "Al-Qur’an"
+    surah "Asy-Syu'ara"
+    locator "26:89"
+    title "QS. Asy-Syu'ara [26]:89"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍۢ سَلِيمٍۢ"
+    transliteration "Illā man atā llāha biqalbin salīm."
+    translation "kecuali orang-orang yang menghadap Allah dengan hati yang bersih,"
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Melanjutkan 26:88 mengenai orang yang datang kepada Allah dengan hati yang selamat.
+
+        [Konteks pemakaian di dokumen: Landasan ungkapan qalbin salīm; Qalb Transparency Index adalah sintesis DA, bukan skor wahyu atau kepastian hisab.]
+    }
+}
+
+audit_note source-audit-89-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/penyair/88-89
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Landasan ungkapan qalbin salīm; Qalb Transparency Index adalah sintesis DA, bukan skor wahyu atau kepastian hisab. Tidak ada klaim verifikasi independen teologis.
+    }
+}

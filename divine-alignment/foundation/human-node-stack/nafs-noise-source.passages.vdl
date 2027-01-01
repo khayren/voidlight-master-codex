@@ -1,8 +1,12 @@
 package soul.alignment.foundation.human-node-stack.nafs-noise-source
+import soul.revelation.quran.12.53 as ayat-nafs-ammarah
+import soul.revelation.quran.75.2 as ayat-nafs-lawwamah
+import soul.revelation.quran.89.27 as ayat-nafs-mutmainnah
 
 synthesis synthesis-nafs-redirect {
+    cites [ayat-nafs-ammarah, ayat-nafs-lawwamah, ayat-nafs-mutmainnah]
     body {
-        Divine Alignment mengadopsi pembahasan keadaan nafs dari tradisi tasawuf dan tazkiyatun nafs yang berakar pada Al-Qur'an, khususnya Nafs Ammarah (QS. Yusuf [12]:53), Nafs Lawwamah (QS. Al-Qiyamah [75]:2), dan Nafs Mutma'innah (QS. Al-Fajr [89]:27). Ketiga ayat tersebut merupakan rujukan untuk penelusuran sumber; registrasi dan pemeriksaan sumber independennya masih terbuka.
+        Divine Alignment mengadopsi pembahasan keadaan nafs dari tradisi tasawuf dan tazkiyatun nafs yang berakar pada Al-Qur'an, khususnya Nafs Ammarah (QS. Yusuf [12]:53), Nafs Lawwamah (QS. Al-Qiyamah [75]:2), dan Nafs Mutma'innah (QS. Al-Fajr [89]:27). Ketiga ayat tersebut merupakan rujukan terminologis dan telah dicatat dalam registry dengan audit sumber publik; ayat-ayat itu tidak menetapkan model state machine DA.
 
         DA tidak memperkenalkan klasifikasi nafs yang baru. Kontribusi framework terletak pada pemetaan dinamika nafs ke dalam Alignment Architecture melalui metafora komputasional, untuk membantu manusia memahami proses muhasabah, inabah, dan koreksi orientasi. Pemilihan tiga keadaan bukan klaim bahwa seluruh tradisi tasawuf menggunakan klasifikasi yang sama. Sebagai rujukan kajian kontemporer mengenai variasi model tersebut, lihat [Toward a Framework for Islamic Psychology and Psychotherapy: An Islamic Model of the Soul](https://doi.org/10.1007/s10943-018-0651-x).
 
@@ -35,5 +39,13 @@ audit_note editorial-nafs-2027-01-01 {
     date "2027-01-01"
     body {
         Nafs Ammarah, Lawwamah, Mutma'innah merupakan konsep yang diwarisi, bukan istilah ciptaan DA. Rujukan sekunder kontemporer membantu menjelaskan variasi klasifikasi; tidak membuktikan seluruh tradisi sepakat dan bukan sumber penetapan wahyu. QA source-review: tambah 12:53, 75:2 dan 89:27 melalui registry serta audit sumber; periksa karya tasawuf primer yang relevan sebelum atribusi spesifik. Versi lama menyebut legacy firmware, energy source, critical drift dan optimal alignment; pemetaan baru bersifat reflektif, bukan status terukur atau mekanisme energi literal.
+    }
+}
+
+audit_note source-followup-nafs-2027-01-01 {
+    auditor "Aria — editorial source audit"
+    date "2027-01-01"
+    body {
+        12:53, 75:2, dan 89:27 telah didaftarkan dengan pemeriksaan koordinat, teks dan makna dari sumber publik. Rujukan primer khusus tradisi tasawuf masih perlu penelusuran. Audit historis dipertahankan.
     }
 }

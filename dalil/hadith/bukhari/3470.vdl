@@ -1,0 +1,32 @@
+package soul.revelation.hadith.bukhari
+
+revelation 3470 {
+    source "HR. Bukhari"
+    locator "no. 3470 (Kitab Ahadits al-Anbiya')"
+    title "HR. Bukhari no. 3470 (Kitab Ahadits al-Anbiya')"
+    numbering "Sunnah.com (Book 60, Hadith 137); edisi cetak belum diperiksa"
+    narrator "Abu Sa'id al-Khudri"
+    book_section "Kitab Ahadits al-Anbiya'"
+    grade_status "Shahih"
+    grade_by "Imam al-Bukhari (dicantumkan dalam Shahih-nya)"
+    sanad_status "source_verified"
+    original_text "كَانَ فِي بَنِي إِسْرَائِيلَ رَجُلٌ قَتَلَ تِسْعَةً وَتِسْعِينَ إِنْسَانًا ثُمَّ خَرَجَ يَسْأَلُ، فَأَتَى رَاهِبًا فَسَأَلَهُ، فَقَالَ لَهُ هَلْ مِنْ تَوْبَةٍ قَالَ لاَ‏.‏ فَقَتَلَهُ، فَجَعَلَ يَسْأَلُ، فَقَالَ لَهُ رَجُلٌ ائْتِ قَرْيَةَ كَذَا وَكَذَا‏.‏ فَأَدْرَكَهُ الْمَوْتُ فَنَاءَ بِصَدْرِهِ نَحْوَهَا، فَاخْتَصَمَتْ فِيهِ مَلاَئِكَةُ الرَّحْمَةِ وَمَلاَئِكَةُ الْعَذَابِ، فَأَوْحَى اللَّهُ إِلَى هَذِهِ أَنْ تَقَرَّبِي‏.‏ وَأَوْحَى اللَّهُ إِلَى هَذِهِ أَنْ تَبَاعَدِي‏.‏ وَقَالَ قِيسُوا مَا بَيْنَهُمَا‏.‏ فَوُجِدَ إِلَى هَذِهِ أَقْرَبُ بِشِبْرٍ، فَغُفِرَ لَهُ"
+    translation "Seorang laki-laki dari Bani Israil yang telah membunuh banyak orang mencari kesempatan bertobat. Ia kemudian berusaha menuju sebuah tempat atas nasihat yang diterimanya, tetapi meninggal dalam perjalanan. Riwayat menyatakan bahwa Allah memerintahkan pengukuran jarak dan ia didapati lebih dekat ke tujuan perjalanannya; ia pun diampuni."
+    body {
+        **Ringkasan makna (editorial, bukan terjemahan verbatim):** Riwayat memuat ampunan dan perubahan arah perjalanan; versi 3470 membahas perintah Allah kepada kedua tempat. Jangan gabungkan matn Muslim 2766a sebagai satu kutipan.
+
+        [Konteks pemakaian di dokumen: Riwayat ini bukan penghapusan tanggung jawab kepada sesama oleh manusia atau rumus Allah mengampuni setiap individu. Tidak menetapkan skor qalb.]
+    }
+}
+
+audit_note source-audit-3470-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber: https://sunnah.com/bukhari:3470 (Book 60, Hadith 137). Koordinat, periwayat, judul kitab, dan matn diperiksa pada halaman. Matn Arab disalin dari blok Arab sumber di antara pembatas kutipan; sanad pengantar, pembatas tampilan luar, dan catatan periwayat setelah matn tidak digabungkan. Terjemahan merupakan ringkasan makna editorial yang dibandingkan dengan teks dan terjemahan sumber, tidak mengaku sebagai terjemahan verbatim. Field transliteration opsional tidak diisi untuk matn panjang karena transliterasi penuh belum diaudit.
+
+        Grading: Shahih, Imam al-Bukhari (dicantumkan dalam Shahih-nya). Status source_verified menandai verifikasi keberadaan, koordinat, matn, serta grading yang dirujuk; bukan penilaian rijal, tahqiq edisi cetak atau autentikasi sanad mandiri. 
+
+        Batas klaim: Riwayat ini bukan penghapusan tanggung jawab kepada sesama oleh manusia atau rumus Allah mengampuni setiap individu. Tidak menetapkan skor qalb.
+    }
+}

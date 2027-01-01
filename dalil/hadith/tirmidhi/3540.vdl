@@ -1,0 +1,32 @@
+package soul.revelation.hadith.tirmidhi
+
+revelation 3540 {
+    source "HR. Tirmidzi"
+    locator "no. 3540 (Kitab ad-Da'awat)"
+    title "HR. Tirmidzi no. 3540 (Kitab ad-Da'awat)"
+    numbering "Sunnah.com (Book 48, Hadith 171); edisi cetak belum diperiksa"
+    narrator "Anas bin Malik"
+    book_section "Kitab ad-Da'awat"
+    grade_status "Hasan"
+    grade_by "Darussalam (label Sunnah.com); at-Tirmidhi menyebut gharib pada jalur ini"
+    sanad_status "source_verified"
+    original_text "قَالَ اللَّهُ يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ عَلَى مَا كَانَ فِيكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ لَوْ بَلَغَتْ ذُنُوبُكَ عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتَنِي غَفَرْتُ لَكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ إِنَّكَ لَوْ أَتَيْتَنِي بِقُرَابِ الأَرْضِ خَطَايَا ثُمَّ لَقِيتَنِي لاَ تُشْرِكُ بِي شَيْئًا لأَتَيْتُكَ بِقُرَابِهَا مَغْفِرَةً"
+    translation "Allah menyatakan kepada anak Adam bahwa selama ia memohon kepada-Nya dan berharap kepada-Nya, Dia mengampuninya. Sekalipun dosa mencapai awan langit, permohonan ampun tetap terbuka. Apabila ia datang dengan dosa hampir sepenuh bumi dan berjumpa dengan Allah tanpa mempersekutukan-Nya, Allah menjanjikan ampunan hampir sepenuh bumi."
+    body {
+        **Ringkasan makna (editorial, bukan terjemahan verbatim):** Hadits qudsi mengenai doa, harapan, istighfar dan tauhid; syarat tidak mempersekutukan Allah dalam bagian terakhir dipertahankan. Tirmidhi menyebut jalur ini gharib, bukan label sahih dari auditor.
+
+        [Konteks pemakaian di dokumen: Menguatkan larangan berputus asa terhadap rahmat Allah, bukan takaran komputasional, ampunan otomatis tanpa orientasi, atau penilaian individu.]
+    }
+}
+
+audit_note source-audit-3540-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber: https://sunnah.com/tirmidhi:3540 (Book 48, Hadith 171). Koordinat, periwayat, judul kitab, dan matn diperiksa pada halaman. Matn Arab disalin dari blok Arab sumber di antara pembatas kutipan; sanad pengantar, pembatas tampilan luar, dan catatan periwayat setelah matn tidak digabungkan. Terjemahan merupakan ringkasan makna editorial yang dibandingkan dengan teks dan terjemahan sumber, tidak mengaku sebagai terjemahan verbatim. Field transliteration opsional tidak diisi untuk matn panjang karena transliterasi penuh belum diaudit.
+
+        Grading: Hasan, Darussalam (label Sunnah.com); at-Tirmidhi menyebut gharib pada jalur ini. Status source_verified menandai verifikasi keberadaan, koordinat, matn, serta grading yang dirujuk; bukan penilaian rijal, tahqiq edisi cetak atau autentikasi sanad mandiri. Penilaian pengumpul di luar matn: قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏. Laman menampilkan Hasan (Darussalam); tidak diklaim sebagai penilaian rijal baru.
+
+        Batas klaim: Menguatkan larangan berputus asa terhadap rahmat Allah, bukan takaran komputasional, ampunan otomatis tanpa orientasi, atau penilaian individu.
+    }
+}

@@ -1,6 +1,10 @@
 package soul.alignment.foundation.human-node-stack.qalb-transparency-index
 import soul.revelation.hadith.ibnmajah.4216 as hadits-makhmum-qalb
 import soul.revelation.quran.2.7 as ayat-qalb-terkunci
+import soul.revelation.quran.26.88 as ayat-qalb-konteks
+import soul.revelation.quran.26.89 as ayat-qalb-salim
+import soul.revelation.quran.2.10 as ayat-qalb-sakit
+import soul.revelation.quran.2.88 as ayat-qalb-tertutup
 
 revelation revelation-qs-al-baqarah-2-7 {
     cites [ayat-qalb-terkunci]
@@ -21,11 +25,11 @@ revelation revelation-hadits-ibnmajah-4216 {
 }
 
 synthesis synthesis-qalb-dimensi {
-    cites [ayat-qalb-terkunci, hadits-makhmum-qalb]
+    cites [ayat-qalb-terkunci, hadits-makhmum-qalb, ayat-qalb-konteks, ayat-qalb-salim, ayat-qalb-sakit, ayat-qalb-tertutup]
     body {
         Divine Alignment mengadopsi konsep keadaan qalb dari tradisi keilmuan Islam, khususnya pembahasan tasawuf dan tazkiyatun nafs. Qalbun Salim, Qalbun Maridh, dan Qalbun Aghlaf bukan terminologi yang diperkenalkan oleh DA. Framework ini memilih ketiganya sebagai dasar untuk membangun model reflektif yang disebut Qalb Transparency Index. Metafora transparansi hati merupakan konstruksi DA untuk menjelaskan dinamika keterbukaan terhadap kebenaran dan koreksi orientasi.
 
-        Landasan yang perlu ditelusuri meliputi hati yang selamat dalam QS. Asy-Syu'ara [26]:88–89, penyakit hati dalam QS. Al-Baqarah [2]:10, dan ungkapan hati tertutup (qulubuna ghulf) dalam QS. Al-Baqarah [2]:88. Koordinat tersebut menunggu registrasi dan pemeriksaan sumber independen. Pengelompokan tiga label dalam DA bukan klaim bahwa Al-Qur'an menetapkan taksonomi eksklusif tersebut atau bahwa seluruh tradisi tasawuf menggunakannya. Sebagai pembanding, pembahasan jenis hati yang dinisbatkan kepada Ibn al-Qayyim membedakan hati sehat, sakit, dan mati (lihat [The Types of Heart](https://sunnahonline.com/library/purification-of-the-soul/258-types-of-heart-the); pemeriksaan edisi primer masih terbuka).
+        Landasan ayat meliputi hati yang selamat dalam QS. Asy-Syu'ara [26]:88–89, penyakit hati dalam QS. Al-Baqarah [2]:10, dan ungkapan hati tertutup (qulubuna ghulf) dalam QS. Al-Baqarah [2]:88. Koordinat tersebut telah dicatat dalam registry dengan audit sumber publik. Pengelompokan tiga label dalam DA bukan klaim bahwa Al-Qur'an menetapkan taksonomi eksklusif tersebut atau bahwa seluruh tradisi tasawuf menggunakannya. Sebagai pembanding, pembahasan jenis hati yang dinisbatkan kepada Ibn al-Qayyim membedakan hati sehat, sakit, dan mati (lihat [The Types of Heart](https://sunnahonline.com/library/purification-of-the-soul/258-types-of-heart-the); pemeriksaan edisi primer masih terbuka).
 
         Dalam DA, dinamika qalb dan nafs dibedakan sebagai dua dimensi pembahasan yang saling berkaitan, tanpa menetapkan bahwa keduanya merupakan komponen metafisik yang terpisah secara struktural.
 
@@ -82,5 +86,13 @@ audit_note editorial-qti-2027-01-01 {
         Kutipan QS. 2:7 mengikuti registry dengan penghilangan markup catatan kaki; kutipan Ibnu Majah 4216 mengikuti terjemahan registry. Audit lama 2026-11-15 (sanad-re-audit) dipertahankan dengan ID dan isi semula. Rumusan ikhlas, berpegang pada kebenaran, menerima nasihat pernah salah dinisbatkan sebagai hadits; tetap dapat digunakan sebagai rumusan reflektif, tidak diatribusikan sebagai hadits. Atribusi syarah Ibnu Rajab/Ibn Qayyim memerlukan penelusuran sebelum dikutip.
 
         Versi lama mengatribusikan uraian penguncian hati bertahap, sebabul hukm/kawn, hilangnya petunjuk serta final lock akibat drift kepada Ibnu Katsir; tidak dijadikan mekanisme terverifikasi atau diagnosis individu. Klaim primary metric, Salim fully/always aligned, Mariidh danger zone dan Aghlaf permanently lost tidak dipertahankan sebagai status terukur. QS. 26:88–89 tetap rujukan untuk source-review; tambah 2:10 dan 2:88 melalui registry dan audit. Qalbun Aghlaf adalah label yang digunakan dalam pembacaan tradisional atas hati tertutup, bukan kutipan literal frasa tunggal dari 2:88. Telusuri karya primer tradisi sebelum menetapkan atribusi taksonomi khusus.
+    }
+}
+
+audit_note source-followup-qti-2027-01-01 {
+    auditor "Aria — editorial source audit"
+    date "2027-01-01"
+    body {
+        26:88, 26:89, 2:10, dan 2:88 telah ditambahkan dengan pemeriksaan sumber publik. Perbedaan antara bentuk plural ghulf dalam 2:88 dan label Qalbun Aghlaf dicatat. Tidak mengklaim taksonomi tiga keadaan merupakan klasifikasi wahyu atau seluruh mazhab tasawuf; audit sumber primer atribusi ulama tetap terbuka. Audit historis dipertahankan.
     }
 }

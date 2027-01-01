@@ -1,0 +1,30 @@
+package soul.revelation.quran.2
+
+revelation 10 {
+    source "Al-Qur’an"
+    surah "Al-Baqarah"
+    locator "2:10"
+    title "QS. Al-Baqarah [2]:10"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "فِى قُلُوبِهِم مَّرَضٌۭ فَزَادَهُمُ ٱللَّهُ مَرَضًۭا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ"
+    transliteration "Fī qulūbihim maraḍun fazādahumu llāhu maraḍā, wa lahum 'adhābun alīmun bimā kānū yakdhibūn."
+    translation "Dalam hati mereka terdapat penyakit, lalu Allah menambah penyakitnya itu; dan mereka mendapat azab yang pedih, karena mereka berdusta."
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Dalam konteks 2:8–10, penyakit hati dikaitkan dengan pengakuan iman yang tidak sesuai kenyataan dan kedustaan. Penanda catatan kaki pada terjemahan tampilan dihilangkan.
+
+        [Konteks pemakaian di dokumen: Dasar tema penyakit hati (marad); bukan diagnosis spiritual seseorang atau taksonomi tiga keadaan yang dinyatakan ayat.]
+    }
+}
+
+audit_note source-audit-10-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/sapi-betina/8-10
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Dasar tema penyakit hati (marad); bukan diagnosis spiritual seseorang atau taksonomi tiga keadaan yang dinyatakan ayat. Tidak ada klaim verifikasi independen teologis.
+    }
+}

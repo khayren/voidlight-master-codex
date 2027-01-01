@@ -1,0 +1,32 @@
+package soul.revelation.hadith.bukhari
+
+revelation 7507 {
+    source "HR. Bukhari"
+    locator "no. 7507 (Kitab at-Tawhid)"
+    title "HR. Bukhari no. 7507 (Kitab at-Tawhid)"
+    numbering "Sunnah.com (Book 97, Hadith 132); edisi cetak belum diperiksa"
+    narrator "Abu Hurairah"
+    book_section "Kitab at-Tawhid"
+    grade_status "Shahih"
+    grade_by "Imam al-Bukhari (dicantumkan dalam Shahih-nya)"
+    sanad_status "source_verified"
+    original_text "إِنَّ عَبْدًا أَصَابَ ذَنْبًا ـ وَرُبَّمَا قَالَ أَذْنَبَ ذَنْبًا ـ فَقَالَ رَبِّ أَذْنَبْتُ ـ وَرُبَّمَا قَالَ أَصَبْتُ ـ فَاغْفِرْ لِي فَقَالَ رَبُّهُ أَعَلِمَ عَبْدِي أَنَّ لَهُ رَبًّا يَغْفِرُ الذَّنْبَ وَيَأْخُذُ بِهِ غَفَرْتُ لِعَبْدِي‏.‏ ثُمَّ مَكَثَ مَا شَاءَ اللَّهُ، ثُمَّ أَصَابَ ذَنْبًا أَوْ أَذْنَبَ ذَنْبًا، فَقَالَ رَبِّ أَذْنَبْتُ ـ أَوْ أَصَبْتُ ـ آخَرَ فَاغْفِرْهُ‏.‏ فَقَالَ أَعَلِمَ عَبْدِي أَنَّ لَهُ رَبًّا يَغْفِرُ الذَّنْبَ وَيَأْخُذُ بِهِ غَفَرْتُ لِعَبْدِي، ثُمَّ مَكَثَ مَا شَاءَ اللَّهُ ثُمَّ أَذْنَبَ ذَنْبًا ـ وَرُبَّمَا قَالَ أَصَابَ ذَنْبًا ـ قَالَ قَالَ رَبِّ أَصَبْتُ ـ أَوْ أَذْنَبْتُ ـ آخَرَ فَاغْفِرْهُ لِي‏.‏ فَقَالَ أَعَلِمَ عَبْدِي أَنَّ لَهُ رَبًّا يَغْفِرُ الذَّنْبَ وَيَأْخُذُ بِهِ غَفَرْتُ لِعَبْدِي ـ ثَلاَثًا ـ فَلْيَعْمَلْ مَا شَاءَ"
+    translation "Seorang hamba berbuat dosa, lalu mengaku dan meminta ampun kepada Tuhannya. Allah menyatakan bahwa hamba itu mengetahui Tuhannya berkuasa mengampuni dan meminta pertanggungjawaban atas dosa, dan menyatakan ampunan baginya. Setelah suatu masa, hamba itu kembali berdosa dan meminta ampun; hal ini berulang. Riwayat diakhiri dengan pernyataan ampunan dan ungkapan agar ia berbuat apa yang dikehendakinya."
+    body {
+        **Ringkasan makna (editorial, bukan terjemahan verbatim):** Hadits qudsi mengenai pengulangan dosa dan permohonan ampun; matn menyebut interval antara dosa dan pengakuan terhadap kewenangan Allah.
+
+        [Konteks pemakaian di dokumen: Penutup tidak dipisahkan dari konteks pengakuan dosa dan istighfar; bukan izin merencanakan dosa atau jaminan bagi individu yang menganggap tawbahnya sudah diterima.]
+    }
+}
+
+audit_note source-audit-7507-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber: https://sunnah.com/bukhari:7507 (Book 97, Hadith 132). Koordinat, periwayat, judul kitab, dan matn diperiksa pada halaman. Matn Arab disalin dari blok Arab sumber di antara pembatas kutipan; sanad pengantar, pembatas tampilan luar, dan catatan periwayat setelah matn tidak digabungkan. Terjemahan merupakan ringkasan makna editorial yang dibandingkan dengan teks dan terjemahan sumber, tidak mengaku sebagai terjemahan verbatim. Field transliteration opsional tidak diisi untuk matn panjang karena transliterasi penuh belum diaudit.
+
+        Grading: Shahih, Imam al-Bukhari (dicantumkan dalam Shahih-nya). Status source_verified menandai verifikasi keberadaan, koordinat, matn, serta grading yang dirujuk; bukan penilaian rijal, tahqiq edisi cetak atau autentikasi sanad mandiri. 
+
+        Batas klaim: Penutup tidak dipisahkan dari konteks pengakuan dosa dan istighfar; bukan izin merencanakan dosa atau jaminan bagi individu yang menganggap tawbahnya sudah diterima.
+    }
+}

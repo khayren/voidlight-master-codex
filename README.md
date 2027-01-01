@@ -28,7 +28,7 @@ Standar pemisahan module dan best practice penulisan:
 | `axiom/` | **Modul axiom** — Axiom 0 (wajib vs mumkin) sebagai fondasi yang di-`based_on` framework, bukan bagian dari framework |
 | `divine-alignment/` | **Divine Alignment Architecture** — arsitektur alignment ruhani: qalb sebagai penentu, kasb, qada-qadar, threat model drift; tiap layer punya dokumen sendiri |
 | `human-os/` | **Human OS** — arsitektur manusia dengan metafora sistem operasi: ruh, qalb, nafs, immutable core, dan protokol maintenance-nya |
-| `dalil/` | **Modul dalil kanonik** — satu sumber koordinat Al-Qur'an dan Hadits untuk semua framework (66/66 koordinat terisi dan terverifikasi) |
+| `dalil/` | **Modul dalil kanonik** — satu sumber koordinat Al-Qur'an dan Hadits untuk semua framework (status verifikasi per entri) |
 | `schema.vdl` | Model dokumen: tipe entitas, field, dan aturan komposisi |
 | `vdl.toml` | Manifest build: target Markdown yang dirender (dokumen penuh + dokumen per-layer + dokumen axiom) |
 | `tools/dalil-fetch.py` | Alat pengambil teks verbatim (Quran.com API + Sunnah.com) |
@@ -37,14 +37,21 @@ Dokumen ditulis dalam Bahasa Indonesia (campur istilah teknis Inggris).
 
 ## Integritas dalil
 
-Setiap file di `dalil/` membawa teks Arab kanonik, transliterasi, terjemahan
-(Kemenag RI), ringkasan tafsir (Al-Muyassar), dan metadata audit (`audit_note`)
-yang merekam proses verifikasi. Teks diambil verbatim dari sumber terbuka
-(Quran.com API dan Sunnah.com), diverifikasi sanad-auditor, dan dicek
-secara programatik sebelum masuk repo — tidak ada teks yang disusun dari
-ingatan. Koordinat dikutip lintas framework lewat ID stabil (mis.
-`soul.revelation.quran.30.30`), sehingga satu koordinat cukup diverifikasi
-satu kali untuk semua modul.
+Setiap entri di `dalil/` membawa koordinat, teks Arab dari sumber kanonik,
+metadata sumber, dan catatan audit (`audit_note`) sesuai bukti yang tersedia.
+Terjemahan resmi, terjemahan kerja editorial, ringkasan makna, dan tafsir
+yang diatribusikan dibedakan secara eksplisit. Transliterasi dapat tidak
+disertakan apabila belum tersedia atau belum diperiksa. Sumber teks
+dicatat per entri (Quran.com API atau tampilan ayat, Sunnah.com, dan sumber
+lain yang ditelusuri); metode dan keterbatasan verifikasi didokumentasikan
+dalam audit. Tidak ada teks Arab yang disusun dari ingatan.
+
+Status `verified` dan `source_verified` harus dibaca bersama audit entri.
+`source_verified` pada hadits menandai pemeriksaan keberadaan, koordinat,
+matn, dan grading yang dirujuk, bukan autentikasi sanad independen atau
+penilaian seluruh perawi secara mandiri. Koordinat dikutip lintas framework
+lewat ID stabil (mis. `soul.revelation.quran.30.30`), sehingga satu entri
+menjadi rujukan bersama dan status audit tetap dapat ditelusuri.
 
 ## Cara build
 

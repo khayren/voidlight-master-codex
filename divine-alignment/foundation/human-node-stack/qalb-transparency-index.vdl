@@ -1,10 +1,14 @@
 package soul.alignment.foundation.human-node-stack
 import soul.alignment.foundation.human-node-stack.qalb-transparency-index.*
 import soul.revelation.quran.2.7 as ayat-qalb-terkunci
+import soul.revelation.quran.26.88 as ayat-qalb-konteks
+import soul.revelation.quran.26.89 as ayat-qalb-salim
+import soul.revelation.quran.2.10 as ayat-qalb-sakit
+import soul.revelation.quran.2.88 as ayat-qalb-tertutup
 
 artifact qalb-transparency-index {
     title "Qalb Transparency Index — The Reflective Lens"
-    cites [ayat-qalb-terkunci]
+    cites [ayat-qalb-terkunci, ayat-qalb-konteks, ayat-qalb-salim, ayat-qalb-sakit, ayat-qalb-tertutup]
     passages [
         revelation-qs-al-baqarah-2-7,
         revelation-hadits-ibnmajah-4216,

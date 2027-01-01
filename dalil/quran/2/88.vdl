@@ -1,0 +1,30 @@
+package soul.revelation.quran.2
+
+revelation 88 {
+    source "Al-Qur’an"
+    surah "Al-Baqarah"
+    locator "2:88"
+    title "QS. Al-Baqarah [2]:88"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "وَقَالُوا۟ قُلُوبُنَا غُلْفٌۢ ۚ بَل لَّعَنَهُمُ ٱللَّهُ بِكُفْرِهِمْ فَقَلِيلًۭا مَّا يُؤْمِنُونَ"
+    transliteration "Wa qālū qulūbunā ghulfun, bal la'anahumu llāhu bikufrihim faqalīlan mā yu'minūn."
+    translation "Dan mereka berkata, \"Hati kami tertutup.\" Tidak! Allah telah melaknat mereka itu karena keingkaran mereka, tetapi sedikit sekali mereka yang beriman."
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Dalam konteks respons terhadap para rasul, ayat menggunakan bentuk jamak qulubuna ghulf, bukan frasa singular qalbun aghlaf.
+
+        [Konteks pemakaian di dokumen: Dasar tema hati tertutup; label Aghlaf adalah penggunaan dalam pembacaan tradisional dan DA, bukan kutipan literal klasifikasi ayat.]
+    }
+}
+
+audit_note source-audit-88-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/sapi-betina/88/lessons
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Dasar tema hati tertutup; label Aghlaf adalah penggunaan dalam pembacaan tradisional dan DA, bukan kutipan literal klasifikasi ayat. Tidak ada klaim verifikasi independen teologis.
+    }
+}

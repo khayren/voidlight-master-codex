@@ -1,0 +1,30 @@
+package soul.revelation.quran.12
+
+revelation 53 {
+    source "Al-Qur’an"
+    surah "Yusuf"
+    locator "12:53"
+    title "QS. Yusuf [12]:53"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan kerja editorial (dibandingkan dengan tampilan Kemenag RI di Quran.com; bukan kutipan verbatim); transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "وَمَآ أُبَرِّئُ نَفْسِىٓ ۚ إِنَّ ٱلنَّفْسَ لَأَمَّارَةٌۢ بِٱلسُّوٓءِ إِلَّا مَا رَحِمَ رَبِّىٓ ۚ إِنَّ رَبِّى غَفُورٌۭ رَّحِيمٌۭ"
+    transliteration "Wa mā ubarri'u nafsī, inna n-nafsa la-ammāratun bis-sū'i illā mā raḥima rabbī, inna rabbī ghafūrun raḥīm."
+    translation "Aku tidak membebaskan diriku dari kesalahan. Sungguh jiwa cenderung memerintahkan keburukan, kecuali yang dirahmati Tuhanku. Sungguh Tuhanku Maha Pengampun lagi Maha Penyayang."
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Dalam rangkaian kisah Yusuf, ayat menyebut kecenderungan jiwa kepada keburukan dan pengecualian oleh rahmat Tuhan. Tafsir Ibn Katsir pada halaman sumber menyebut dua pendapat mengenai siapa penuturnya; jangan menetapkannya tanpa kajian.
+
+        [Konteks pemakaian di dokumen: Landasan terminologis Ammarah; bukan klasifikasi komputasional atau tiga tahap perkembangan yang eksklusif.]
+    }
+}
+
+audit_note source-audit-53-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/yusuf/53/tafsirs/ar-tafsir-ibn-kathir
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan kerja disusun dalam Bahasa Indonesia berdasarkan makna teks dan dibandingkan dengan terjemahan Kemenag yang tersedia pada sumber; bukan kutipan verbatim Kemenag. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Landasan terminologis Ammarah; bukan klasifikasi komputasional atau tiga tahap perkembangan yang eksklusif. Tidak ada klaim verifikasi independen teologis.
+    }
+}

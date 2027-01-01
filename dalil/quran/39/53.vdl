@@ -1,0 +1,30 @@
+package soul.revelation.quran.39
+
+revelation 53 {
+    source "Al-Qur’an"
+    surah "Az-Zumar"
+    locator "39:53"
+    title "QS. Az-Zumar [39]:53"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan kerja editorial (dibandingkan dengan tampilan Kemenag RI di Quran.com; bukan kutipan verbatim); transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "قُلْ يَـٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ"
+    transliteration "Qul yā 'ibādiya lladhīna asrafū 'alā anfusihim lā taqnaṭū min raḥmati llāh, inna llāha yaghfiru dh-dhunūba jamī'ā, innahū huwa l-ghafūru r-raḥīm."
+    translation "Katakanlah: Wahai hamba-hamba-Ku yang telah melampaui batas terhadap diri sendiri, jangan kehilangan harapan akan rahmat Allah. Sungguh Allah mengampuni segala dosa; Dia Maha Pengampun lagi Maha Penyayang."
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Larangan berputus asa atas rahmat Allah berkaitan dengan ajakan kembali dan berserah pada ayat 54.
+
+        [Konteks pemakaian di dokumen: Landasan refleksi tentang ampunan, bukan jaminan penerimaan tawbah individual atau izin melakukan dosa.]
+    }
+}
+
+audit_note source-audit-53-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/para-rombongan/53-54
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan kerja disusun dalam Bahasa Indonesia berdasarkan makna teks dan dibandingkan dengan terjemahan Kemenag yang tersedia pada sumber; bukan kutipan verbatim Kemenag. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Landasan refleksi tentang ampunan, bukan jaminan penerimaan tawbah individual atau izin melakukan dosa. Tidak ada klaim verifikasi independen teologis.
+    }
+}

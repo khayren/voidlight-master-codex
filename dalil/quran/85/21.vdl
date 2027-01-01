@@ -1,0 +1,30 @@
+package soul.revelation.quran.85
+
+revelation 21 {
+    source "Al-Qur’an"
+    surah "Al-Buruj"
+    locator "85:21"
+    title "QS. Al-Buruj [85]:21"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "بَلْ هُوَ قُرْءَانٌۭ مَّجِيدٌۭ"
+    transliteration "Bal huwa qur'ānun majīd."
+    translation "Bahkan (yang didustakan itu) ialah Al-Qur`an yang mulia,"
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Ayat ini berlanjut ke 85:22. Yang disebut adalah Al-Qur'an yang mulia; kedua ayat dibaca bersama dalam konteks Lauh Mahfuz.
+
+        [Konteks pemakaian di dokumen: Tidak menetapkan possibility space, complete graph, atau mekanisme penyimpanan ketetapan.]
+    }
+}
+
+audit_note source-audit-21-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/gugusan-bintang/21-22
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Tidak menetapkan possibility space, complete graph, atau mekanisme penyimpanan ketetapan. Tidak ada klaim verifikasi independen teologis.
+    }
+}

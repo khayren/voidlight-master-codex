@@ -2,10 +2,12 @@ package soul.alignment.foundation.core-philosophy
 import soul.alignment.foundation.core-philosophy.lauhul-mahfuzh-map.*
 import soul.revelation.quran.11.44 as ayat-qada-amru
 import soul.revelation.quran.25.2 as ayat-taqdir-terukur
+import soul.revelation.quran.85.21 as ayat-quran-majid
+import soul.revelation.quran.85.22 as ayat-lauh-mahfuzh
 
 artifact lauhul-mahfuzh-map {
     title "Lauhul Mahfuzh as Alignment Map"
-    cites [ayat-qada-amru, ayat-taqdir-terukur]
+    cites [ayat-qada-amru, ayat-taqdir-terukur, ayat-quran-majid, ayat-lauh-mahfuzh]
     passages [
         revelation-hadits-muslim-2653,
         revelation-qs-al-furqan-25-2,

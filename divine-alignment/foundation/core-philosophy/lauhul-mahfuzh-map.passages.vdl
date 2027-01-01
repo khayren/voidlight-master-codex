@@ -2,6 +2,8 @@ package soul.alignment.foundation.core-philosophy.lauhul-mahfuzh-map
 import soul.revelation.hadith.muslim.2653 as hadits-maqadir-awal
 import soul.revelation.quran.11.44 as ayat-qada-amru
 import soul.revelation.quran.25.2 as ayat-taqdir-terukur
+import soul.revelation.quran.85.21 as ayat-quran-majid
+import soul.revelation.quran.85.22 as ayat-lauh-mahfuzh
 
 revelation revelation-hadits-muslim-2653 {
     cites [hadits-maqadir-awal]
@@ -31,9 +33,9 @@ revelation revelation-qs-hud-11-44 {
 }
 
 synthesis synthesis-mahfuzh-graph {
-    cites [hadits-maqadir-awal, ayat-taqdir-terukur]
+    cites [hadits-maqadir-awal, ayat-taqdir-terukur, ayat-quran-majid, ayat-lauh-mahfuzh]
     body {
-        Divine Alignment memahami perjalanan manusia melalui model pilihan kondisional tanpa melepaskan ketergantungan eksistensial makhluk kepada Allah. Penetapan maqādīr dalam HR. Muslim no. 2653b dan penetapan ukuran dalam QS. Al-Furqan [25]:2 menjadi rujukan bagi tema qadar; keduanya tidak menjelaskan struktur teknis Lauhul Mahfuzh atau cabang kemungkinan.
+        Divine Alignment memahami perjalanan manusia melalui model pilihan kondisional tanpa melepaskan ketergantungan eksistensial makhluk kepada Allah. Penetapan maqādīr dalam HR. Muslim no. 2653b dan penetapan ukuran dalam QS. Al-Furqan [25]:2 menjadi rujukan bagi tema qadar; keduanya tidak menjelaskan struktur teknis Lauhul Mahfuzh atau cabang kemungkinan. QS. Al-Buruj [85]:21–22 menyebut Al-Qur'an yang mulia dalam Lauh Mahfuz; ayat tersebut juga tidak menjelaskan struktur peta pilihan atau mekanisme penyimpanan ketetapan.
 
         Dari perspektif manusia, masa depan belum diketahui sepenuhnya. Manusia dapat mempertimbangkan pilihan, menempuh sebab, melakukan kasb, dan mengevaluasi konsekuensinya. Adanya ruang pertimbangan ini tidak berarti pengetahuan atau ketetapan Allah sedang menunggu keputusan manusia untuk menjadi lengkap.
 
@@ -102,5 +104,13 @@ audit_note editorial-mahfuzh-2027-01-01 {
         Versi lama juga menyatakan Alquran memakai qada dan qadar secara bergantian serta menisbatkan pembagian istilah yang terbalik kepada Al-Ghazali dan Ibn al-Qayyim. Atribusi dan generalisasi tersebut belum ditelusuri ke sumber primer yang spesifik. Konvensi DA tetap dipertahankan dengan batas konseptual; jangan menganggap atribusi lama telah terverifikasi.
 
         QA follow-up: sumber langsung mengenai Lauhul Mahfuzh serta dasar terminologi Mubram dan Mu'allaq perlu kajian sumber tersendiri. Koordinat QS. Al-Buruj [85]:21–22 belum tersedia sebagai entri pada registry yang diperiksa; jangan menambah kutipan tanpa proses registry dan audit. Migrasi Agency & Qadar serta Human OS perlu memeriksa klaim lama tentang possibility space, immutable database, pemilihan cabang, status ketetapan, dan agensi.
+    }
+}
+
+audit_note source-followup-mahfuzh-2027-01-01 {
+    auditor "Aria — editorial source audit"
+    date "2027-01-01"
+    body {
+        Koordinat 85:21 dan 85:22 telah ditambahkan dan diperiksa terhadap sumber publik; ditautkan sebagai rujukan tema Lauh Mahfuz. Catatan historis sebelumnya dipertahankan. Batas terminologi Mubram/Mu'allaq dan kajian ulama primer tetap terbuka.
     }
 }

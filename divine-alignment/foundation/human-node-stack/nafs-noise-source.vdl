@@ -1,8 +1,12 @@
 package soul.alignment.foundation.human-node-stack
 import soul.alignment.foundation.human-node-stack.nafs-noise-source.*
+import soul.revelation.quran.12.53 as ayat-nafs-ammarah
+import soul.revelation.quran.75.2 as ayat-nafs-lawwamah
+import soul.revelation.quran.89.27 as ayat-nafs-mutmainnah
 
 artifact nafs-noise-source {
     title "Nafs States — The Internal Dynamics"
+    cites [ayat-nafs-ammarah, ayat-nafs-lawwamah, ayat-nafs-mutmainnah]
     passages [
         synthesis-nafs-redirect,
         analogy-nafs-states

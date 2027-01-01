@@ -1,0 +1,30 @@
+package soul.revelation.quran.75
+
+revelation 2 {
+    source "Al-Qur’an"
+    surah "Al-Qiyamah"
+    locator "75:2"
+    title "QS. Al-Qiyamah [75]:2"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "وَلَآ أُقْسِمُ بِٱلنَّفْسِ ٱللَّوَّامَةِ"
+    transliteration "Wa lā uqsimu bin-nafsi l-lawwāmah."
+    translation "dan aku bersumpah demi jiwa yang selalu menyesali (dirinya sendiri)."
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Ayat menyebut sumpah demi jiwa yang mencela atau menyesali dirinya, dalam konteks pembicaraan kebangkitan dan pertanggungjawaban.
+
+        [Konteks pemakaian di dokumen: Landasan terminologis Lawwamah; bukan status perangkat lunak atau jaminan alignment.]
+    }
+}
+
+audit_note source-audit-2-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/hari-berbangkit/2-4
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Landasan terminologis Lawwamah; bukan status perangkat lunak atau jaminan alignment. Tidak ada klaim verifikasi independen teologis.
+    }
+}

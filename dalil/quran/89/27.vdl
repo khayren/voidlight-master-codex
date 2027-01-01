@@ -1,0 +1,30 @@
+package soul.revelation.quran.89
+
+revelation 27 {
+    source "Al-Qur’an"
+    surah "Al-Fajr"
+    locator "89:27"
+    title "QS. Al-Fajr [89]:27"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ"
+    transliteration "Yā ayyatuhā n-nafsu l-muṭma'innah."
+    translation "Wahai jiwa yang tenang!"
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Seruan kepada jiwa yang tenang dilanjutkan ayat 28 mengenai kembali kepada Tuhan; konteks berlanjut hingga ayat 30.
+
+        [Konteks pemakaian di dokumen: Landasan terminologis Mutma'innah; bukan sertifikasi tingkat spiritual individu atau metrik optimal.]
+    }
+}
+
+audit_note source-audit-27-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/fajar/27-28
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Landasan terminologis Mutma'innah; bukan sertifikasi tingkat spiritual individu atau metrik optimal. Tidak ada klaim verifikasi independen teologis.
+    }
+}

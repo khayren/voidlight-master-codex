@@ -1,0 +1,30 @@
+package soul.revelation.quran.39
+
+revelation 54 {
+    source "Al-Qur’an"
+    surah "Az-Zumar"
+    locator "39:54"
+    title "QS. Az-Zumar [39]:54"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "وَأَنِيبُوٓا۟ إِلَىٰ رَبِّكُمْ وَأَسْلِمُوا۟ لَهُۥ مِن قَبْلِ أَن يَأْتِيَكُمُ ٱلْعَذَابُ ثُمَّ لَا تُنصَرُونَ"
+    transliteration "Wa anībū ilā rabbikum wa aslimū lahū min qabli an ya'tiyakumu l-'adhābu thumma lā tunṣarūn."
+    translation "Dan kembalilah kamu kepada Tuhanmu, dan berserah dirilah kepada-Nya sebelum datang azab kepadamu, kemudian kamu tidak dapat ditolong."
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Ayat meneruskan 39:53 dengan seruan kembali dan berserah kepada Tuhan sebelum azab datang.
+
+        [Konteks pemakaian di dokumen: Landasan inabah; bukan optimasi reward atau rumus penerimaan ampunan.]
+    }
+}
+
+audit_note source-audit-54-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/para-rombongan/54-56
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Landasan inabah; bukan optimasi reward atau rumus penerimaan ampunan. Tidak ada klaim verifikasi independen teologis.
+    }
+}

@@ -1,0 +1,30 @@
+package soul.revelation.quran.26
+
+revelation 88 {
+    source "Al-Qur’an"
+    surah "Asy-Syu'ara"
+    locator "26:88"
+    title "QS. Asy-Syu'ara [26]:88"
+    numbering "Teks Uthmani Quran.com (tampilan ayat) / Terjemahan Kementerian Agama RI, melalui halaman Quran.com; transliterasi editorial"
+    sanad_status "verified"
+    grade_status "Teks kanonik Al-Qur'an; verifikasi koordinat dan tampilan sumber"
+    original_text "يَوْمَ لَا يَنفَعُ مَالٌۭ وَلَا بَنُونَ"
+    transliteration "Yawma lā yanfa'u mālun wa lā banūn."
+    translation "(yaitu) pada hari (ketika) harta dan anak-anak tidak berguna,"
+    body {
+        **Konteks pembacaan (ringkasan editorial):** Bagian doa Ibrahim mengenai hari kebangkitan; ayat berlanjut ke 26:89.
+
+        [Konteks pemakaian di dokumen: Baca bersama 26:89. Bukan perbandingan aritmetis amal dan kondisi qalb.]
+    }
+}
+
+audit_note source-audit-88-2027-01-01 {
+    auditor "Aria — editorial source audit (owner authorization)"
+    date "2027-01-01"
+    body {
+        Sumber teks dan koordinat: https://quran.com/id/penyair/88-89
+        Teks Arab Uthmani diperiksa terhadap tampilan ayat sumber secara langsung; penanda nomor ayat dan tanda ruku di luar teks tidak disertakan. Terjemahan Kemenag diperiksa terhadap tampilan sumber; markup catatan kaki (bila ada) tidak masuk field terjemahan. Transliterasi adalah bantuan baca editorial, bukan transliterasi resmi atau pengganti mushaf.
+
+        Pemeriksaan ini berupa source verification melalui halaman publik, bukan perbandingan terhadap edisi cetak atau raw API. Ringkasan konteks merupakan uraian editorial, bukan kutipan tafsir. Batas klaim: Baca bersama 26:89. Bukan perbandingan aritmetis amal dan kondisi qalb. Tidak ada klaim verifikasi independen teologis.
+    }
+}
