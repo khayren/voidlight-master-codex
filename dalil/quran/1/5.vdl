@@ -1,0 +1,21 @@
+package soul.revelation.quran.1
+
+revelation 5 {
+    source "Al-Qur’an"
+    surah "Al-Fatihah"
+    locator "1:5"
+    title "QS. Al-Fatihah [1]:5"
+    numbering "Penomoran mushaf Kemenag RI; terjemahan Kemenag RI (Juz Amma Metode Tilawah)"
+    sanad_status "source_verified"
+    grade_status "Teks kanonik Al-Qur'an"
+    original_text "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+    translation "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan."
+}
+
+audit_note source-audit-5-2027-01-02 {
+    auditor "Aria (editorial source audit)"
+    date "2027-01-02"
+    body {
+        Koordinat dan lafaz ayat diperiksa terhadap Quran.com (https://quran.com/id/al-fatihah/5) serta Kemenag RI, Juz Amma Metode Tilawah (https://quran.kemenag.go.id/assets/files/Juz-Amma-Metode-Tilawah.pdf#page=19). Teks Arab ditulis dengan normalisasi harakat dan ortografi, tanpa nomor ayat dan tanda waqaf; bukan klaim identitas byte dengan field text_uthmani. Terjemahan mengikuti teks Kemenag RI pada dokumen tersebut, tanpa indeks catatan kaki. Tidak ada kutipan tafsir atau klaim autentikasi sanad independen.
+    }
+}
