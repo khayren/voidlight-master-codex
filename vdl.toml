@@ -15,6 +15,9 @@ output = "soul/divine-alignment/divine-alignment.md"
 number_headings = true
 cites = "short"
 
+[build.markdown.numbering_anchors]
+"soul.axiom-zero" = 0
+
 # ===== Per-section documents: tiap section/layer = dokumen sendiri =====
 # Konvensi output: soul/<module>/<section>.md
 
@@ -87,6 +90,9 @@ root = "soul.axiom-zero"
 output = "soul/axiom/axiom-zero.md"
 number_headings = true
 cites = "short"
+
+[build.markdown.numbering_anchors]
+"soul.axiom-zero" = 0
 
 # -- axiom-zero sections --
 
