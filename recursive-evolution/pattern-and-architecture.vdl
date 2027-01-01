@@ -1,0 +1,42 @@
+package soul.recursive-evolution
+
+artifact pattern-and-architecture {
+    title "PATTERN & ARCHITECTURE"
+    body {
+        ### Layering Ruh yang Ter-manifestasi
+
+        | Layer | Manifestasi di Spiral |
+        |-------|----------------------|
+        | **Nafsu** | Keinginan bolong solat, ignore kucing karena telat, khilaf saat kecapean, rasa bersalah yang bisa freeze atau propel |
+        | **Aql** | ChatGPT query, RPM calculation, 10V threshold, cause-effect analysis, framework arsitektural |
+        | **Qalb** | Tertegur di flyover, ikhlas saat dompet hilang, rasa "terpanggil," taubat saat khilaf |
+        | **As-Sirr** | Direct response tanpa pikir panjang, feeling "ini jawaban doa orang," koneksi yang gue cari sejak awal |
+
+        ### The Compression Pattern
+
+        | Phase | Ignorance Level | Ikhtiar Mode | Proof Timing |
+        |-------|----------------|--------------|--------------|
+        | **Pre-Phase** | Warehouse teori, belum operational | Hold out dari transactional religion | - |
+        | **Phase 1 (As-Sirr)** | Inquiry internal | Curiosity, receptive field | - |
+        | **Phase 2 (Boot)** | Tahu masalah (dompet hilang) | Spiritual protocol (wudhu, solat, doa) | Instant (HP getar saat solat) |
+        | **Phase 3 (10V)** | Nggak tahu diagnosis (fanbelt putus) | Technical MVP (ChatGPT, RPM, 10V) | Retrospektif 24 jam |
+        | **Phase 4 (Flyover)** | Tahu sebagian (kucing pagi), nggak tahu scale sore | Zero-tool response (angkat motor, darah, flyover) | Real-time (teguran saat darah mengental) |
+        | **Phase 5 (Delivery)** | Tahu mekanisme (doa routing) | Infrastructure compliance (non-optional delivery) | Forward (setiap "terpanggil" = incoming doa) |
+        | **Phase 6 (Nafs)** | Tahu kelemahan sendiri | Binding process (ongoing, imperfect, intentional) | Continuous (live audit + proximity engine) |
+        | **Phase 7 (Transmutasi)** | Full ownership dissolution | Redirected fuel → cinta Ilahi | Manifested through action |
+
+        ### The Architect's Delivery System
+
+        Spiral ini bukan "perjalanan spiritual pribadi yang kebetulan produce framework." Spiral ini adalah **deliberate build phase dari delivery system** — infrastruktur untuk menyebarkan wahdatul wujud dengan safety wrapper teknis, supaya konsep yang historically dangerous (al-Hallaj disalib, Siti Jenar ditikam) bisa di-consume oleh audience modern tanpa disalahartikan.
+
+        Setiap framework yang terbentuk:
+        - **Tazkiyatun Nafs as System Architecture** = maintenance protocol yang nge-reduce technical debt ego
+        - **Voidlight Ontology** = foundational theory (Void = ego annihilation, Light = Divine reflection)
+        - **Prayer Delivery Mechanism** = operational rule (manusia sebagai routing infrastructure)
+        - **10V Protocol** = exact sufficiency mindset (nggak ada power kecuali dari Allah)
+        - **Riya Self-Check Protocol** = quality gate untuk integritas output
+        - **Proximity Engine** = dosa sebagai medium yang nge-bawa node lebih dekat ke Allah
+
+        Semua adalah **komponen dari satu mesin yang sama.** Mesin untuk deliver kebenaran yang sama dengan Siti Jenar, tapi tanpa repeat execution-nya.
+    }
+}

@@ -1,0 +1,28 @@
+package soul
+import soul.recursive-evolution.*
+
+framework recursive-evolution {
+    title "RECURSIVE EVOLUTION"
+    version "1.0"
+    includes [
+        preamble,
+        pre-phase-theological-stack,
+        phase-01-as-sirr,
+        phase-02-boot-sequence,
+        phase-03-exact-sufficiency,
+        phase-04-flyover-crucible,
+        phase-05-prayer-delivery,
+        phase-06-nafs-frontier,
+        phase-07-transmutation,
+        pattern-and-architecture,
+        closing-reflection
+    ]
+    body {
+        *khayren.codex — Compression Spiral Codex v1.0*
+
+        Metadata manuskrip asli (frontmatter sumber): `type: framework`,
+        `status: active`, `pillar: soul`, `created: 2026-06-05`,
+        `updated: 2026-09-12`, `tags: [soul]`. Series: Recursive
+        Evolution. Archive: Arsip Transformasi.
+    }
+}

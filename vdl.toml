@@ -349,3 +349,79 @@ root = "soul.universal-inversion.series-protocol"
 output = "soul/universal-inversion/series-protocol.md"
 number_headings = true
 cites = "short"
+
+# ===== Dokumen penuh: recursive-evolution (Arsip Transformasi) =====
+
+[[build.markdown]]
+root = "soul.recursive-evolution"
+output = "soul/recursive-evolution/recursive-evolution.md"
+number_headings = true
+cites = "short"
+
+# ===== Per-section: recursive-evolution =====
+
+[[build.markdown]]
+root = "soul.recursive-evolution.preamble"
+output = "soul/recursive-evolution/preamble.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.pre-phase-theological-stack"
+output = "soul/recursive-evolution/pre-phase-theological-stack.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.phase-01-as-sirr"
+output = "soul/recursive-evolution/phase-01-as-sirr.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.phase-02-boot-sequence"
+output = "soul/recursive-evolution/phase-02-boot-sequence.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.phase-03-exact-sufficiency"
+output = "soul/recursive-evolution/phase-03-exact-sufficiency.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.phase-04-flyover-crucible"
+output = "soul/recursive-evolution/phase-04-flyover-crucible.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.phase-05-prayer-delivery"
+output = "soul/recursive-evolution/phase-05-prayer-delivery.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.phase-06-nafs-frontier"
+output = "soul/recursive-evolution/phase-06-nafs-frontier.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.phase-07-transmutation"
+output = "soul/recursive-evolution/phase-07-transmutation.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.pattern-and-architecture"
+output = "soul/recursive-evolution/pattern-and-architecture.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
+root = "soul.recursive-evolution.closing-reflection"
+output = "soul/recursive-evolution/closing-reflection.md"
+number_headings = true
+cites = "short"
