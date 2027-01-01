@@ -1,12 +1,7 @@
 package soul.alignment.foundation.alignment-session
+import soul.alignment.foundation.alignment-session.time-bound-window.*
 
 artifact time-bound-window {
-    title "Resource Management: Time-Bound Alignment Window"
-    body {
-
-        | Konsep | Analogi Technical | Deskripsi Alignment |
-        |---|---|---|
-        | **Lifespan** | TTL (Time To Live) / Quota | Alignment window terbatas. Begitu mencapai limit, sesi berakhir dan final state dikunci. |
-        | **Barakah** | Throughput Efficiency | Kapasitas menghasilkan alignment output besar meski quota (umur) terbatas. |
-    }
+    title "Resource Management — Time-Bound Alignment Window"
+    passages [synthesis-time-bound, synthesis-quality-beyond-quantity, analogy-time-resource]
 }

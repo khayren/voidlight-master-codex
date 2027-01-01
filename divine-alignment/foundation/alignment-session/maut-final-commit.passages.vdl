@@ -7,31 +7,171 @@ import soul.revelation.hadith.muslim.2245 as hadits-anjing-haus
 import soul.revelation.hadith.muslim.2714a as hadits-doa-ampunan
 import soul.revelation.quran.39.42 as ayat-tawaffi
 
-synthesis synthesis-token-revocation {
-    body {
-        Proses **Token Revocation**. Alignment Token (Ruh) ditarik kembali ke Allah. Hardware masuk fase Deprecation (kembali ke tanah).
-    }
-}
+import soul.revelation.quran.39.53 as ayat-rahmat
+import soul.revelation.quran.39.54 as ayat-inabah
+import soul.revelation.hadith.bukhari.3470 as hadits-tawbah-bukhari
+import soul.revelation.hadith.muslim.2766a as hadits-tawbah-muslim
+import soul.revelation.hadith.tirmidhi.3540 as hadits-luas-ampunan
+import soul.revelation.hadith.bukhari.7507 as hadits-tawbah-berulang-bukhari
+import soul.revelation.hadith.muslim.2758a as hadits-tawbah-berulang-muslim
 
 revelation revelation-qs-az-zumar-39-42 {
     cites [ayat-tawaffi, hadits-qabdh-ruh, hadits-ruh-dikembalikan, hadits-doa-tidur, hadits-doa-ampunan]
     body {
-        QS. Az-Zumar [39]:42 —
-        > *"Allahu yatawaffal anfusa hina mautiha wallati lam tamut fi manamiha, fa yumsiku allati qada 'alaihal mauta wa yursilu ukhra ila ajalin musamma, inna fi dzalika la ayatil liqaumin yatafakkarun"*
-        > *(Allah memegang (menyempurnakan) jiwa-jiwa pada saat matinya dan (memegang) jiwa-jiwa yang belum mati di waktu tidurnya. Maka Dia menahan jiwa yang telah Dia tetapkan kematiannya dan melepaskan kembali jiwa yang lain sampai waktu yang sudah ditentukan. Sesungguhnya pada yang demikian itu terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir).*
-        >
-        > **Tafsir Ibnu Katsir:** Allah menjelaskan bahwa Dia-lah yang menyempurnakan jiwa seseorang ketika meninggal dunia, dan Dia juga memegang jiwa orang yang belum mati ketika mereka tidur. Ketika tidur, ruh manusia diangkat ke langit dan diberikan kehidupan di alam barzakh, lalu dikembalikan ke jasad sebelum bangun. Adapun yang sudah ditetapkan kematiannya, Allah menahan ruhnya dan tidak mengembalikannya — inilah kematian yang sesungguhnya.
-        >
-        > **Hadits pendukung:** HR. Bukhari no. 595, dari Abu Qatadah — konteksnya rombongan yang tertidur di perjalanan malam hingga terlewat shalat Subuh. Nabi SAW menjelaskan:
-        > *"Innallaha qabaḍa arwāḥakum ḥīnā syā'a, wa raddahā 'alaikum ḥīnā syā'a."*
-        > *(Sesungguhnya Allah menangkap ruh kalian saat Dia menghendaki, dan mengembalikannya kepada kalian saat Dia menghendaki.)*
-        Dan doa ketika hendak tidur, HR. Bukhari no. 6320 dan Muslim no. 2714a, dari Abu Hurairah:
-        > *"Bismika Rabbi waḍa'tu jambi, wa bika arfa'uhu. In amsakta nafsi farḥamhā (Muslim: fa-aghfir lahā), wa in arsaltahā faḥfaẓhā bimā taḥfazu bihi 'ibādakash-shāliḥīn."*
-        > *(Dengan nama-Mu ya Rabb aku meletakkan sisiku, dan dengan-Mu aku mengangkatnya. Jika Engkau menahan jiwaku, maka rahmatilah ia (Muslim: ampunilah ia); dan jika Engkau melepaskannya, maka peliharalah ia sebagaimana Engkau memelihara hamba-hamba-Mu yang salih.)*
-        >
-        > [Catatan audit 2026-11-15: auditor batch 6 (matn verbatim di module dalil/hadith/bukhari/6320.vdl dan muslim/2714a.vdl, keduanya SAHIH_TERVERIFIKASI HIGH) — kutipan komparatif di atas menggabungkan pembuka Bukhari ("Bismika Rabbi waḍa'tu jambi... farḥamhā") dengan varian Muslim ("faghfir lahā"); varian Muslim 2714a juga berbeda pembuka: "Subḥānakallāhumma Rabbī bika waḍa'tu jambī". Gabungan boleh dipakai sebagai perbandingan varian, tetapi jangan disimpan sebagai matn verbatim satu kitab.]
+        QS. Az-Zumar [39]:42 (terjemahan registry):
+        > Allah memegang nyawa (seseorang) pada saat kematiannya dan nyawa (seseorang) yang belum mati ketika dia tidur; maka Dia tahan nyawa (orang) yang telah Dia tetapkan kematiannya dan Dia lepaskan nyawa yang lain sampai waktu yang ditentukan. Sungguh, pada yang demikian itu terdapat tanda-tanda (kebesaran) Allah bagi kaum yang berpikir.
+    }
+}
 
-        [Catatan pemakaian: konsep "tidur = minor death" bertumpu pada QS. 39:42 (Al-Muyassar: kematian kecil) dan pasangan hadits di atas (ruh ditahan/dikembalikan saat tidur). Tidak ada dalil yang menyatakan malaikat menerima ruh saat tidur atau memberitahukan ketetapan — unsur itu tidak lagi digunakan.]
+synthesis synthesis-token-revocation {
+    body {
+        Kematian merupakan berakhirnya perjalanan hidup manusia di Dunya, bukan berakhirnya ketergantungan manusia kepada Allah. QS. Az-Zumar [39]:42 dan riwayat mengenai tidur menunjukkan bahwa kehidupan dan kematian manusia berada dalam ketetapan Allah. DA tidak menyimpulkan mekanisme perjalanan ruh, penyimpanan keadaan manusia, atau proses terminasi metafisik dari analogi komputasionalnya.
+    }
+}
+
+revelation revelation-hadits-ruh-tidur {
+    cites [hadits-qabdh-ruh, hadits-ruh-dikembalikan]
+    body {
+        HR. Bukhari no. 595 dan 7471 (kutipan terjemahan registry yang sama pada kedua riwayat):
+        > Sesungguhnya Allah menahan ruh kalian saat Dia menghendaki, dan mengembalikannya saat Dia menghendaki.
+    }
+}
+
+revelation revelation-hadits-doa-tidur-bukhari {
+    cites [hadits-doa-tidur]
+    body {
+        HR. Bukhari no. 6320 (kutipan doa dalam terjemahan registry):
+        > Jika Engkau menahan jiwaku, rahmatilah ia; jika Engkau melepaskannya, peliharalah ia dengan penjagaan yang Engkau berikan kepada hamba-hamba-Mu yang saleh.
+    }
+}
+
+revelation revelation-hadits-doa-tidur-muslim {
+    cites [hadits-doa-ampunan]
+    body {
+        HR. Muslim no. 2714a (kutipan doa dalam terjemahan registry):
+        > Jika Engkau menahan jiwaku, ampunilah ia; jika Engkau melepaskannya, peliharalah ia dengan penjagaan yang Engkau berikan kepada hamba-hamba-Mu yang saleh.
+    }
+}
+
+revelation revelation-hadits-bukhari-3321-muslim-2245 {
+    cites [hadits-ampunan-anjing, hadits-anjing-haus]
+    body {
+        HR. Bukhari no. 3321 (terjemahan registry):
+        > Seorang pelacur diampuni karena melewati seekor anjing di sekitar sumur yang terengah-engah hampir mati kehausan; ia melepas sepatunya, mengikatnya dengan penutup kepalanya, lalu menimba air untuk anjing itu, dan ia diampuni karena perbuatan tersebut.
+
+        HR. Muslim no. 2245 (riwayat paralel, terjemahan registry):
+        > Seorang pelacur melihat seekor anjing berkeliling di sekitar sumur pada hari yang panas, menjulurkan lidah karena kehausan; perempuan itu menimba air untuknya dengan sepatunya, lalu ia diampuni.
+    }
+}
+
+revelation revelation-qs-az-zumar-39-53-54 {
+    cites [ayat-rahmat, ayat-inabah]
+    body {
+        QS. Az-Zumar [39]:53 (terjemahan kerja editorial):
+        > Katakanlah: Wahai hamba-hamba-Ku yang telah melampaui batas terhadap diri sendiri, jangan kehilangan harapan akan rahmat Allah. Sungguh Allah mengampuni segala dosa; Dia Maha Pengampun lagi Maha Penyayang.
+
+        QS. Az-Zumar [39]:54 (terjemahan Kemenag RI dalam registry):
+        > Dan kembalilah kamu kepada Tuhanmu, dan berserah dirilah kepada-Nya sebelum datang azab kepadamu, kemudian kamu tidak dapat ditolong.
+    }
+}
+
+revelation revelation-hadits-tawbah-bukhari {
+    cites [hadits-tawbah-bukhari]
+    body {
+        HR. Bukhari no. 3470 (ringkasan makna editorial, bukan terjemahan verbatim):
+        Seorang laki-laki dari Bani Israil yang telah membunuh banyak orang mencari kesempatan bertobat. Ia kemudian berusaha menuju sebuah tempat atas nasihat yang diterimanya, tetapi meninggal dalam perjalanan. Riwayat menyatakan bahwa Allah memerintahkan pengukuran jarak dan ia didapati lebih dekat ke tujuan perjalanannya; ia pun diampuni.
+    }
+}
+
+revelation revelation-hadits-tawbah-muslim {
+    cites [hadits-tawbah-muslim]
+    body {
+        HR. Muslim no. 2766a (ringkasan makna editorial, bukan terjemahan verbatim):
+        Seorang laki-laki yang telah melakukan banyak pembunuhan mencari jalan pertobatan. Seorang berilmu mengarahkannya meninggalkan lingkungan buruk dan beribadah bersama orang-orang yang mengabdi kepada Allah. Ia meninggal dalam perjalanan. Malaikat rahmat menyatakan bahwa ia datang bertobat dengan hatinya menghadap Allah, sedangkan malaikat azab menyampaikan bahwa ia belum melakukan kebaikan. Ia didapati lebih dekat ke lingkungan yang ditujunya, lalu diambil malaikat rahmat.
+
+        Lafaz yang menyebut orientasi hati: **مُقْبِلاً بِقَلْبِهِ إِلَى اللَّهِ** — dengan hatinya menghadap kepada Allah (terjemahan kerja editorial).
+    }
+}
+
+revelation revelation-hadits-luas-ampunan {
+    cites [hadits-luas-ampunan]
+    body {
+        Hadits qudsi, HR. Tirmidzi no. 3540 (Hasan menurut penilaian Darussalam dalam sumber registry) (ringkasan makna editorial, bukan terjemahan verbatim):
+        Allah menyatakan kepada anak Adam bahwa selama ia memohon kepada-Nya dan berharap kepada-Nya, Dia mengampuninya. Sekalipun dosa mencapai awan langit, permohonan ampun tetap terbuka. Apabila ia datang dengan dosa hampir sepenuh bumi dan berjumpa dengan Allah tanpa mempersekutukan-Nya, Allah menjanjikan ampunan hampir sepenuh bumi.
+    }
+}
+
+synthesis synthesis-spiritual-ego {
+    body {
+        **Collapse of Spiritual Ego**
+
+        Kisah perempuan yang memperoleh ampunan Allah karena memberi minum seekor anjing, serta kisah seorang pembunuh yang memperoleh ampunan setelah menempuh jalan pertobatan, menjadi landasan refleksi DA terhadap ego spiritual manusia. Kedua kisah tersebut meruntuhkan anggapan bahwa manusia dapat menentukan siapa yang lebih layak menerima ampunan Allah berdasarkan riwayat perbuatannya.
+
+        Sebesar apa pun dosa yang telah dilakukan manusia, ia tidak seharusnya berputus asa dari rahmat Allah. Sebanyak apa pun amal yang telah dilakukan manusia, ia tidak seharusnya merasa memiliki klaim atas rahmat tersebut.
+
+        Tawbah bukan transaksi untuk memperoleh penghapusan dosa dengan suatu tingkat kualitas tertentu. Tawbah merupakan proses kembali kepada Allah, dengan penyesalan, perubahan orientasi, dan kesungguhan memperbaiki perbuatan serta pertanggungjawaban terhadap sesama.
+
+        DA menempatkan kualitas orientasi sebagai fokus muhasabah, tetapi tidak mengklaim bahwa manusia dapat mengukur ketulusan dirinya secara sempurna atau memastikan bahwa tawbahnya telah diterima. Orientasi hati yang disebut dalam riwayat Muslim bukan dasar untuk mereduksi seluruh hisab menjadi penilaian keadaan hati terakhir.
+
+        Manusia tidak perlu merasa terlalu suci untuk berdampingan dengan seorang pendosa, dan tidak perlu merasa terlalu berdosa untuk kembali kepada Allah.
+    }
+}
+
+revelation revelation-hadits-tawbah-berulang-bukhari {
+    cites [hadits-tawbah-berulang-bukhari]
+    body {
+        Hadits qudsi, HR. Bukhari no. 7507 (ringkasan makna editorial, bukan terjemahan verbatim):
+        Seorang hamba berbuat dosa, lalu mengaku dan meminta ampun kepada Tuhannya. Allah menyatakan bahwa hamba itu mengetahui Tuhannya berkuasa mengampuni dan meminta pertanggungjawaban atas dosa, dan menyatakan ampunan baginya. Setelah suatu masa, hamba itu kembali berdosa dan meminta ampun; hal ini berulang. Riwayat diakhiri dengan pernyataan ampunan dan ungkapan agar ia berbuat apa yang dikehendakinya.
+    }
+}
+
+revelation revelation-hadits-tawbah-berulang-muslim {
+    cites [hadits-tawbah-berulang-muslim]
+    body {
+        Hadits qudsi, HR. Muslim no. 2758a (ringkasan makna editorial, bukan terjemahan verbatim):
+        Seorang hamba berdosa dan memohon ampun kepada Allah. Allah menyatakan bahwa hamba itu mengetahui bahwa ia mempunyai Tuhan yang mengampuni dosa sekaligus berkuasa meminta pertanggungjawaban atasnya. Hamba tersebut kembali berdosa dan meminta ampun, berulang kali. Allah mengakhiri riwayat dengan pernyataan ampunan dan ungkapan agar ia berbuat apa yang dikehendakinya.
+    }
+}
+
+synthesis synthesis-recursive-repentance {
+    body {
+        **Recursive Repentance**
+
+        Perjalanan penghambaan manusia tidak selalu bergerak secara linear menuju kesempurnaan. Manusia dapat menyadari kesalahannya, melakukan tawbah, kemudian kembali terjatuh dalam kesalahan. Kegagalan tersebut tidak seharusnya membuat manusia berhenti kembali kepada Allah.
+
+        Nilai tawbah tidak terletak pada keberhasilan membangun citra diri sebagai manusia yang tidak pernah salah, melainkan pada kesungguhan untuk kembali kepada Allah ketika menyadari kesalahannya.
+
+        Hal ini bukan pembenaran untuk merencanakan dosa dengan mengandalkan ampunan Allah, melainkan penolakan terhadap keputusasaan ketika manusia kembali terjatuh. Ungkapan penutup riwayat dibaca bersama konteks pengakuan dosa dan permohonan ampun yang berulang, bukan sebagai izin untuk berbuat dosa.
+    }
+}
+
+analogy analogy-recursive-repentance {
+    body {
+        Drift → Awareness → Tawbah → Inabah → perjalanan berlanjut.
+
+        Siklus ini mengilustrasikan koreksi diri manusia. Ia tidak menggambarkan algoritma penerimaan tawbah ataupun kepastian ampunan berdasarkan tahapan yang dijalankan.
+    }
+}
+
+analogy analogy-final-commit {
+    body {
+        Final State Commit mengilustrasikan berakhirnya kesempatan manusia menjalani kehidupan di Dunya.
+
+        Provisioning → Runtime → Maut → pertanggungjawaban kepada Allah.
+
+        Analogi ini tidak menetapkan snapshot di Lauhul Mahfuzh, status biner akhir manusia, atau proses hisab seperti evaluasi final program. Pertanggungjawaban manusia kepada Allah berada di luar kalkulasi analogi ini.
+    }
+}
+
+synthesis synthesis-foundation-closing {
+    body {
+        **Foundation — Closing Statement**
+
+        Divine Alignment tidak bertujuan memberikan formula agar manusia memperoleh hasil akhir tertentu. Framework ini mengajak manusia untuk menyadari ketergantungan eksistensialnya, mengenali orientasinya, dan terus melakukan koreksi diri.
+
+        Bukan untuk menjadi lebih tinggi daripada manusia lain. Bukan untuk mengumpulkan imbalan. Bukan pula untuk menjadikan penghambaan sebagai transaksi yang berangkat dari ketakutan terhadap siksa.
+
+        Melainkan untuk kembali menempatkan Allah sebagai satu-satunya alasan penghambaan.
     }
 }
 
@@ -55,19 +195,10 @@ audit_note sanad-re-audit-2026-11-15 {
     }
 }
 
-revelation revelation-hadits-bukhari-3321-muslim-2245 {
-    cites [hadits-ampunan-anjing, hadits-anjing-haus]
+audit_note maut-editorial-audit {
+    auditor "Soul Editorial Controller"
+    date "2027-01-01"
     body {
-        Hadits riwayat Bukhari no. 3321 dan Muslim no. 2245, dari Abu Hurairah — Nabi SAW bersabda:
-        > *"...Allah mengampuni seorang pelacur karena dia memberi minum seekor anjing yang kehausan."*
-        > *(Ringkasan: Allah mengampuni seorang pelacur yang akumulasi dosanya sangat besar, bukan karena amal shalih yang besar, tapi karena kemurnian hati dalam satu momen kebaikan yang tulus).*
-        >
-        > **Syarah Hadits (Fathul Bari & Syarah Muslim):** Hadits ini adalah salah satu bukti paling kuat bahwa **final state qalb lebih menentukan daripada akumulasi amal masa lalu** — seorang pelacur yang akumulasi dosanya sangat besar diampuni oleh Allah bukan karena amal shalih yang besar, tapi karena kemurnian hati dalam satu momen kebaikan yang tulus. Imam Ibnu Hajar Al-Asqalani dalam Fathul Bari menjelaskan bahwa wanita ini melakukan satu perbuatan kebaikan yang murni — tanpa riya', tanpa pamrih, tanpa mengharap balasan manusia — dan di dalam momen itu, hatinya berada dalam kondisi yang sangat bersih sehingga Allah mengampuni segala dosanya. Ini secara langsung mendukung konsep framework alignment: **bukan jumlah transaksi amal yang menentukan, tapi state qalb pada saat amal dilakukan.**
-    }
-}
-
-analogy analogy-final-commit {
-    body {
-        Termination = final state commit ke immutable database (Lauhul Mahfuzh). State tidak bisa diubah setelah commit. Node dengan Qalb Salim = committed dalam state aligned. Node dengan Qalb Aghlaf = committed dalam state drifted.
+        Catatan 2026-11-15 tentang perbedaan lafaz doa Bukhari dan Muslim dipertahankan; kutipan kini dipisah, bukan gabungan matn. Atribusi tafsir Ibn Katsir tentang perjalanan ruh dan atribusi Fathul Bari/Syarah Muslim yang sebelumnya dipakai sebagai klaim final state qalb lebih menentukan daripada keseluruhan amal tidak diverifikasi pada edisi/halaman primer. Klaim kausal tersebut, immutable snapshot di Lauhul Mahfuzh dan status aligned/drifted yang terkunci ditarik dari reading flow. Ringkasan hadits baru mengikuti masing-masing registry dan bukan matn verbatim. Pada Bukhari 7507 terdapat variasi dan keraguan perawi mengenai lafaz/urutan sebagaimana dicatat pada registry, sehingga riwayat paralel tidak digabungkan sebagai satu matn. Source verification tidak sama dengan autentikasi sanad independen.
     }
 }

@@ -5,15 +5,15 @@ import soul.revelation.quran.32.7-9 as ayat-khalq-adam
 import soul.revelation.quran.32.9 as ayat-tiupan-ruh
 
 artifact provisioning-rahim {
-    title "Provisioning (Rahim): Token Injection"
+    title "Provisioning — The Beginning of Human Life"
     cites [
         ayat-tiupan-ruh,
         ayat-khalq-adam,
         ayat-ruh-amr
     ]
     passages [
-        synthesis-injection-ruh,
         revelation-qs-as-sajdah-32-9,
+        synthesis-injection-ruh,
         analogy-provisioning-os
     ]
 }

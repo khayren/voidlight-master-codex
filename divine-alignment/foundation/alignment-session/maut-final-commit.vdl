@@ -5,17 +5,34 @@ import soul.revelation.hadith.bukhari.6320 as hadits-doa-tidur
 import soul.revelation.hadith.bukhari.7471 as hadits-ruh-dikembalikan
 import soul.revelation.hadith.muslim.2714a as hadits-doa-ampunan
 import soul.revelation.quran.39.42 as ayat-tawaffi
+import soul.revelation.quran.39.53 as ayat-rahmat
+import soul.revelation.quran.39.54 as ayat-inabah
+import soul.revelation.hadith.bukhari.3470 as hadits-tawbah-bukhari
+import soul.revelation.hadith.muslim.2766a as hadits-tawbah-muslim
+import soul.revelation.hadith.tirmidhi.3540 as hadits-luas-ampunan
+import soul.revelation.hadith.bukhari.7507 as hadits-tawbah-berulang-bukhari
+import soul.revelation.hadith.muslim.2758a as hadits-tawbah-berulang-muslim
 
 artifact maut-final-commit {
-    title "Termination (Maut): Final State Commit"
-    cites [ayat-tawaffi, hadits-qabdh-ruh, hadits-ruh-dikembalikan, hadits-doa-tidur, hadits-doa-ampunan]
+    title "Termination — Final State Commit"
+    cites [ayat-tawaffi, hadits-qabdh-ruh, hadits-ruh-dikembalikan, hadits-doa-tidur, hadits-doa-ampunan, ayat-rahmat, ayat-inabah, hadits-tawbah-bukhari, hadits-tawbah-muslim, hadits-luas-ampunan, hadits-tawbah-berulang-bukhari, hadits-tawbah-berulang-muslim]
     passages [
-        synthesis-token-revocation,
-        prose {
-            Yang di-evaluate bukan "berapa banyak request yang sukses" — tapi **state of the Qalb at session end** (per 0.1: wujud mumkin, bukan shift ke wajib). Alignment adalah state operasional, bukan ontological upgrade.
-        },
         revelation-qs-az-zumar-39-42,
+        synthesis-token-revocation,
+        revelation-hadits-ruh-tidur,
+        revelation-hadits-doa-tidur-bukhari,
+        revelation-hadits-doa-tidur-muslim,
         revelation-hadits-bukhari-3321-muslim-2245,
+        revelation-qs-az-zumar-39-53-54,
+        revelation-hadits-tawbah-bukhari,
+        revelation-hadits-tawbah-muslim,
+        revelation-hadits-luas-ampunan,
+        synthesis-spiritual-ego,
+        revelation-hadits-tawbah-berulang-bukhari,
+        revelation-hadits-tawbah-berulang-muslim,
+        synthesis-recursive-repentance,
+        analogy-recursive-repentance,
         analogy-final-commit,
+        synthesis-foundation-closing
     ]
 }
