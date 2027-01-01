@@ -1,7 +1,48 @@
 package soul.alignment.foundation.human-node-stack.component-mapping
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+
+revelation revelation-qs-al-isra-17-85 {
+    cites [ayat-ruh-amr]
+    body {
+        > Dan mereka bertanya kepadamu (Muhammad) tentang roh. Katakanlah, "Roh itu termasuk urusan Tuhanku, sedangkan kamu diberi pengetahuan hanya sedikit."
+
+        (QS. Al-Isra [17]:85.)
+    }
+}
 
 synthesis synthesis-komponen-infra {
+    cites [ayat-ruh-amr]
     body {
-        Setiap komponen spiritual dalam human node adalah bagian dari *alignment infrastructure* — sistem yang memungkinkan node untuk menerima Divine Signal, memprosesnya, dan mengeluarkan aligned output.
+        Divine Alignment memodelkan manusia sebagai Wujud Mumkin yang senantiasa bergantung kepada Allah, dengan dinamika orientasi, pertimbangan, kehendak, dan perbuatan.
+
+        Komponen dalam Human Node Architecture merupakan pemetaan konseptual untuk memahami dinamika tersebut. Pemetaan ini berangkat dari konsep-konsep yang diwarisi dari tradisi keilmuan Islam, termasuk tasawuf dan tazkiyatun nafs, serta refleksi pencetus. Integrasi arsitektural adalah sintesis DA; ia tidak dimaksudkan sebagai penjelasan menyeluruh mengenai hakikat ruh atau susunan metafisik manusia.
+    }
+}
+
+analogy analogy-component-mapping {
+    body {
+        | Komponen | Technical Analogy | Fungsi dalam model DA |
+        |---|---|---|
+        | Ruh | Amr-class | Menandai batas pengetahuan manusia mengenai hakikat ruh. |
+        | Niyyah | Intent Parameter | Memberikan arah dan orientasi kepada kasb. |
+        | Iradah | Decision Interface | Menggambarkan kapasitas mempertimbangkan dan menentukan pilihan. |
+        | Qalb | Alignment Engine | Pusat refleksi atas orientasi spiritual dalam model DA. |
+        | Aql | Reasoning Engine | Mempertimbangkan, memahami, serta mengevaluasi informasi dan pilihan. |
+        | Nafs | Internal Dynamics | Dinamika diri, kecenderungan, dan dorongan yang dapat diarahkan. |
+        | Qada | Realized Path | Mengilustrasikan perkara yang telah terlaksana. |
+        | Qadar | Constraint Model | Mengilustrasikan kondisi, batas, dan kemungkinan tindakan dari perspektif manusia. |
+        | Jasad | Physical Interface | Dimensi jasmani manusia dalam pengalaman dan perbuatannya di Dunya. |
+
+        Ruh bukan kredensial digital, iradah bukan akses independen terhadap ketetapan Allah, dan qalb bukan perangkat yang secara teknis menerima atau memproses transmisi ilahi.
+
+        Qada dan Qadar juga bukan organ atau komponen internal manusia, melainkan bagian dari konteks kehidupannya dalam model.
+    }
+}
+
+audit_note editorial-components-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Versi lama memetakan ruh sebagai token unik, identifier dan permissions saat provisioning janin; iradah sebagai local root/sudo yang mandiri serta bukti tentang kehendak Allah; qalb sebagai gatekeeper signal; qadar sebagai node config compile-time dan qada sebagai branch selection; jasad sebagai terminal output. Pemetaan tersebut tidak menetapkan hakikat atau mekanisme ilahi. Revisi mengikuti Axiom Zero, Core Philosophy dan Cosmic Architecture; QS. 17:85 dikutip dari registry.
     }
 }

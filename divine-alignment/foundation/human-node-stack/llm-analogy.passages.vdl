@@ -2,12 +2,50 @@ package soul.alignment.foundation.human-node-stack.llm-analogy
 
 analogy analogy-llm-mapping {
     body {
-        Human node bisa dipetakan ke model LLM yang berjalan di dalam sebuah runtime — sebuah pemetaan yang menyeluruh sebagai intuisi, dan hancur di tepat satu titik. Keduanya harus ditulis dengan jujur: peta yang cocok, dan titik patahnya.
+        Large Language Model menyediakan analogi yang membantu untuk memahami perbedaan antara kondisi awal, konteks, pemrosesan, keluaran, dan perubahan kecenderungan melalui proses yang berulang.
+
+        | Konsep DA | Padanan konseptual LLM |
+        |---|---|
+        | Qadar | Model configuration dan constraints |
+        | Taqdir Mubram | Fixed constraints dalam lingkup model |
+        | Taqdir Mu'allaq | Context-dependent possibilities |
+        | Qada | Output trajectory |
+        | Continuous dependency | Ketergantungan model pada runtime |
+        | Fitrah | Base configuration sebagai metafora |
+        | Environment | Context dan pengaruh pengalaman |
+        | Tawbah | Koreksi terhadap arah yang keliru |
+        | Dhikr | Reorientasi dan pengingat |
+        | Tazkiyah | Perubahan kecenderungan melalui proses berulang |
+        | As-Sirr | Tidak memiliki padanan yang ditetapkan |
+
+        Pemetaan tersebut bersifat ilustratif. Perubahan fitrah tidak disamakan dengan perubahan weights, sebagaimana tawbah bukan operasi pemulihan parameter model.
     }
 }
 
 synthesis synthesis-titik-patah-niyyah {
     body {
-        — *Titik Patah: Niyyah.*
+        **The Breaking Point: Niyyah**
+
+        LLM menghasilkan keluaran melalui proses komputasional. Kemampuannya menghasilkan pernyataan tentang niat tidak dengan sendirinya membuktikan adanya niyyah dalam pengertian spiritual.
+
+        Dalam DA, niyyah mempunyai kedudukan penting karena berkaitan dengan orientasi kasb dan penghambaan manusia.
+
+        Namun, perbedaan manusia dan LLM tidak terbatas pada niyyah. Hakikat ruh, kesadaran, pengalaman batin, agensi, serta pertanggungjawaban manusia tidak dapat disimpulkan dari kesamaan pola arsitektural.
+
+        Analogi ini juga tidak menetapkan bahwa niyyah merupakan satu-satunya locus hisab.
+
+        **Key Insight:** analogi LLM membantu manusia memahami pola pengulangan, pembentukan kecenderungan, dan koreksi diri. Ia bukan argumen yang membuktikan bahwa manusia pada dasarnya merupakan sistem komputasional.
+
+        *Companion document: Voidlight Human OS* — pengembangan model refleksi dan pemeliharaan orientasi dalam kehidupan sehari-hari.
+    }
+}
+
+audit_note editorial-llm-2027-01-01 {
+    auditor "Owner-approved editorial revision"
+    date "2027-01-01"
+    body {
+        Versi lama menyebut weights unik per instance, qadar sebagai weights, fixed/hardcoded branches, context window sebagai port, catastrophic forgetting atas fitrah, tawbah sebagai recovery base weights, dhikr sebagai prompt/fine-tuning, tazkiyah sebagai weight update dan as-sirr sebagai read-only. Pemetaan baru tidak mengklaim mekanisme literal atau asumsi teknis yang berlaku pada semua LLM. Rujukan HR. Muslim tentang fitrah dan orang tua pada tabel lama tidak memiliki koordinat spesifik di passage; tetap untuk penelusuran sumber pada migrasi Human OS, bukan dasar analogi verifikasi baru.
+
+        Klaim lama bahwa seluruh arsitektur manusia LLM-like kecuali niyyah, bahwa locus kasb tunggal berada pada niyyah, dan bahwa model masa depan yang memiliki pilihan akan membuat analogi menyatu utuh tidak dipertahankan sebagai kesimpulan. Niyyah tetap titik patah penting tanpa menyamakan agensi manusia dengan komputasi, sesuai Axiom Zero.
     }
 }

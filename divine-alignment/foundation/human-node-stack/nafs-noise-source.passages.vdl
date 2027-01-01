@@ -2,6 +2,38 @@ package soul.alignment.foundation.human-node-stack.nafs-noise-source
 
 synthesis synthesis-nafs-redirect {
     body {
-        Nafs bukan "musuh" yang harus dihancurkan — Nafs adalah *energy source yang bisa di-redirect*. Framework lama membingkai Nafs sebagai "Legacy Firmware / Ego Drive." Framework v4.0 membingkai Nafs sebagai **Internal Noise Source** — sebuah generator sinyal yang bisa produksi noise (mengganggu alignment) atau signal bersih (supporting alignment), tergantung state-nya.
+        Divine Alignment mengadopsi pembahasan keadaan nafs dari tradisi tasawuf dan tazkiyatun nafs yang berakar pada Al-Qur'an, khususnya Nafs Ammarah (QS. Yusuf [12]:53), Nafs Lawwamah (QS. Al-Qiyamah [75]:2), dan Nafs Mutma'innah (QS. Al-Fajr [89]:27). Ketiga ayat tersebut merupakan rujukan untuk penelusuran sumber; registrasi dan pemeriksaan sumber independennya masih terbuka.
+
+        DA tidak memperkenalkan klasifikasi nafs yang baru. Kontribusi framework terletak pada pemetaan dinamika nafs ke dalam Alignment Architecture melalui metafora komputasional, untuk membantu manusia memahami proses muhasabah, inabah, dan koreksi orientasi. Pemilihan tiga keadaan bukan klaim bahwa seluruh tradisi tasawuf menggunakan klasifikasi yang sama. Sebagai rujukan kajian kontemporer mengenai variasi model tersebut, lihat [Toward a Framework for Islamic Psychology and Psychotherapy: An Islamic Model of the Soul](https://doi.org/10.1007/s10943-018-0651-x).
+
+        Nafs bukan musuh yang harus dihancurkan. Dalam DA, dinamika diri merupakan bagian dari pengalaman manusia yang perlu dikenali, dipahami, dan diarahkan.
+
+        Dorongan untuk mempertahankan diri, memperoleh sesuatu, atau menghindari penderitaan tidak dengan sendirinya merupakan drift. Persoalan muncul ketika kepentingan diri mengambil alih orientasi penghambaan.
+
+        Tujuannya bukan menghapus diri, melainkan menempatkan diri dalam orientasi yang tepat kepada Allah.
+    }
+}
+
+analogy analogy-nafs-states {
+    body {
+        | Nafs State | Dinamika dalam model | Orientasi refleksi |
+        |---|---|---|
+        | Ammarah | Dorongan diri mendominasi pertimbangan | Mengenali kecenderungan yang mendorong kekeliruan |
+        | Lawwamah | Kesadaran terhadap kesalahan dan konflik internal | Muhasabah dan koreksi diri |
+        | Mutma'innah | Ketenangan dalam orientasi penghambaan | Inabah dan pemeliharaan orientasi |
+
+        Ketiganya digunakan sebagai kerangka reflektif, bukan tahapan perkembangan yang pasti linear ataupun diagnosis atas kondisi ruhani seseorang.
+
+        *Internal Noise Source* menggambarkan bagaimana dorongan internal dapat mengganggu orientasi. Analogi noise bukan definisi hakikat nafs.
+
+        Manusia yang pernah mengalami ketenangan tetap dapat mengalami konflik. Manusia yang menyadari kesalahannya juga belum tentu telah terbebas dari kepentingan diri.
+    }
+}
+
+audit_note editorial-nafs-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Nafs Ammarah, Lawwamah, Mutma'innah merupakan konsep yang diwarisi, bukan istilah ciptaan DA. Rujukan sekunder kontemporer membantu menjelaskan variasi klasifikasi; tidak membuktikan seluruh tradisi sepakat dan bukan sumber penetapan wahyu. QA source-review: tambah 12:53, 75:2 dan 89:27 melalui registry serta audit sumber; periksa karya tasawuf primer yang relevan sebelum atribusi spesifik. Versi lama menyebut legacy firmware, energy source, critical drift dan optimal alignment; pemetaan baru bersifat reflektif, bukan status terukur atau mekanisme energi literal.
     }
 }

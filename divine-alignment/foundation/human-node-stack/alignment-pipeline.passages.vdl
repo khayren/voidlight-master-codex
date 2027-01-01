@@ -1,25 +1,54 @@
 package soul.alignment.foundation.human-node-stack.alignment-pipeline
 
+synthesis synthesis-recursive-alignment {
+    body {
+        Ketergantungan eksistensial manusia kepada Allah senantiasa berlaku. Yang mengalami perubahan adalah orientasi manusia, bukan status ontologisnya sebagai Wujud Mumkin.
+
+        Proses alignment tidak dipahami sebagai aliran satu arah, melainkan proses refleksi dan koreksi yang berulang.
+
+        Niyyah memberikan orientasi kepada perbuatan. Pertimbangan, kecenderungan diri, serta kondisi kehidupan turut memengaruhi tindakan manusia. Perbuatan dan konsekuensinya kemudian menjadi bahan muhasabah untuk menata kembali orientasi melalui inabah.
+    }
+}
+
 analogy analogy-allah-source-al-haqq {
     body {
+        ```text
+        Allah (Al-Haqq) — Wujud Wajib
+                   |
+        Continuous ontological dependency
+        ===================================== Existence boundary
+        Human Node — Wujud Mumkin
+
+          Qalb — Spiritual Orientation
+                   ^
+                   v
+          Niyyah — Intent
+                   |
+              Aql <-> Nafs
+                   |
+              Iradah & Kasb
+                   |
+           Amal & Consequences
+                   |
+            Muhasabah & Inabah
+                   |
+                   +--> Koreksi orientasi kembali kepada qalb
         ```
-        Allah (Source — Al-Haqq)
-            ↓ publish
-        Alam Al-Amr (Message Queue)
-            ↓ clone + scope
-        Ruh (Alignment Token) + Niyyah (Intent Parameter) + Iradah (Sudo)
-            ↓ validate
-        Qalb (Alignment Engine) — ALIGN / DROP / MODIFY
-            ↓ process
-        Aql (Logic) ↔ Nafs (Noise) — Harmony / Conflict
-            ↓ execute
-        Qada (Runtime Branch Selection)
-            ↓ constrain
-        Qadar (Immutable Rules)
-            ↓ manifest (wujud majazi di mahall azh-Zhuhur, per 0.5)
-        Jasad (Physical Output in Dunya)
-            ↓ feedback loop
-        Qalb (Engine re-evaluates based on output signal)
-        ```
+
+        Diagram adalah model konseptual, bukan urutan kausal literal komponen ruhani.
+
+        Pengulangan tindakan dapat membentuk kecenderungan tertentu. Tindakan yang lahir dari orientasi yang keliru dapat mempermudah pengulangan kekeliruan tersebut. Sebaliknya, refleksi dan koreksi diri dapat membantu manusia memperbaiki orientasinya.
+
+        Namun, amal bukan bukti otomatis atas penerimaan Allah, sebagaimana kesulitan hidup bukan bukti otomatis atas penolakan-Nya.
+
+        Alignment adalah proses penataan orientasi, bukan *ontological upgrade*.
+    }
+}
+
+audit_note editorial-pipeline-2027-01-01 {
+    auditor "Owner-approved editorial revision"
+    date "2027-01-01"
+    body {
+        Versi lama memetakan Allah publish ke message queue Alam Al-Amr, clone/scope ruh, niyyah dan iradah sebagai input, validasi qalb, qada sebagai branch selection dan qadar sebagai constraints sebelum jasad sebagai output. Diagram baru tidak mengklaim aliran signal, mekanisme penciptaan atau urutan kausal ruhani; feedback tetap sebagai ilustrasi muhasabah, bukan jaminan perubahan atau penerimaan amal.
     }
 }

@@ -2,36 +2,56 @@ package soul.alignment.foundation.human-node-stack.qalb-transparency-index
 import soul.revelation.hadith.ibnmajah.4216 as hadits-makhmum-qalb
 import soul.revelation.quran.2.7 as ayat-qalb-terkunci
 
-synthesis synthesis-qalb-dimensi {
-    body {
-        Qalb adalah dimensi terpisah dari Nafs. Seseorang bisa punya Nafs Lawwamah (sadar salah) tapi Qalb-nya Mariidh (tertutup untuk kebenaran tertentu). Atau ritual-nya "baik" tapi Qalb-nya Aghlaf (tidak bisa nerima signal apapun).
-    }
-}
-
 revelation revelation-qs-al-baqarah-2-7 {
     cites [ayat-qalb-terkunci]
     body {
-        QS. Al-Baqarah [2]:7 —
-        > *"Khatama Allahu 'alaa quluubihim wa 'alaa sam'ihim wa 'alaa absaarihim gishaawatun wa lahum 'adzaabun 'azhiim"*
-        > *(Allah telah mengunci hati-hati mereka dan pendengaran-pendengaran mereka, dan di mata mereka ada tutup, dan bagi mereka azab yang besar).*
-        >
-        > **Tafsir Ibnu Katsir:** Ayat ini diturunkan tentang orang-orang munafik dan orang-orang kafir yang tetap menolak kebenaran setelah bukti yang jelas datang kepada mereka. "Khatama Allahu 'alaa quluubihim" (Allah mengunci hati-hati mereka) bukanlah pengunciatan sewenang-wenang, melainkan akibat logis dan bertahap dari pilihan mereka sendiri yang terus-menerus menolak kebenaran. Ketika seseorang berulang kali menolak ayat-ayat Allah dan memilih kekafiran, hatinya semakin keras dan gelap, sampai Allah mengunci hatinya sebagai hukuman atas pilihannya sendiri. Ini adalah *sebabul hukm* (sebab turunnya hukum), bukan *sebabul kawn* (sebab penciptaan kekafiran). Penguncian ini berarti Allah menghapus cahaya petunjuk dari hati mereka sehingga tidak bisa lagi menerima keimanan. Ayat ini menjadi fondasi teologis konsep "Qalb Aghlaf" dalam framework alignment: hati bisa terkunci permanen sebagai akibat dari serangkaian pilihan drift yang tidak pernah di-audit — sebagaimana Firaun mengalami drift cascade yang berakhir pada Qalb yang tidak bisa menerima signal apapun.
+        > Allah telah mengunci hati dan pendengaran mereka, penglihatan mereka telah tertutup, dan mereka akan mendapat azab yang berat.
+
+        (QS. Al-Baqarah [2]:7.)
     }
 }
 
 revelation revelation-hadits-ibnmajah-4216 {
     cites [hadits-makhmum-qalb]
     body {
-        Hadits riwayat Ibnu Majah no. 4216 (Kitab az-Zuhd), dari Abdullah bin 'Amr — kepada Rasulullah SAW ditanya, siapa manusia yang paling utama:
-        > *"Kullu makhmum al-qalbi, shaduq al-lisan."*
-        > *(Setiap orang yang bersih hatinya dan jujur lisannya.)*
-        Ditanya: *"Shaduq al-lisan kami paham, lalu apa makhmum al-qalb?"* Beliau menjawab:
-        > *"Huwa at-taqiyyu an-naqiyyu: la itsma fiihi, wa la baghyya wa la ghill wa la hasad."*
-        > *(Dia adalah orang yang bertakwa dan murni: tidak ada dosa di dalamnya, tidak ada kezaliman, kedengkian tersembunyi, dan hasad.)*
-        >
-        > **Penjelasan (ringkas):** Hadits ini mendefinisikan kebersihan qalb melalui empat pencemaran yang harus tidak ada di dalamnya: dosa, kezaliman, kedengkian tersembunyi, dan hasad. Dalam framework alignment, empat pencemaran ini adalah komponen distorsi Qalb Transparency Index — Salim berarti keempatnya tidak menutup cermin hati. Ketika Qalb State Salim didefinisikan sebagai "transparan, bersih" di atas, definisi operasionalnya bertumpu di sini dan di QS. Asy-Syu'ara [26]:88-89 (qalb salim sebagai satu-satunya aset final state).
+        > Setiap orang yang bersih hatinya dan jujur ucapannya. Mereka bertanya: jujur ucapannya kami pahami, tetapi bagaimana orang yang bersih hatinya? Beliau menjawab: yaitu hati yang bertakwa dan bersih, tidak ada dosa, kezaliman, kedengkian, atau iri hati di dalamnya.
 
-        [Catatan: rumusan tiga unsur yang sebelumnya dikutip di bagian ini ("ikhlas, berpegang pada kebenaran, menerima nasihat") dipertahankan sebagai rumusan operasional dokumen, bukan hadits — penjelasan lama yang mengutip Ibnu Rajab dan Ibnu Qayyim tentang ikhlas dan menerima nasihat tetap relevan sebagai syarah rumusan itu, terpisah dari dalil.]
+        (HR. Ibnu Majah no. 4216, Kitab az-Zuhd.)
+    }
+}
+
+synthesis synthesis-qalb-dimensi {
+    cites [ayat-qalb-terkunci, hadits-makhmum-qalb]
+    body {
+        Divine Alignment mengadopsi konsep keadaan qalb dari tradisi keilmuan Islam, khususnya pembahasan tasawuf dan tazkiyatun nafs. Qalbun Salim, Qalbun Maridh, dan Qalbun Aghlaf bukan terminologi yang diperkenalkan oleh DA. Framework ini memilih ketiganya sebagai dasar untuk membangun model reflektif yang disebut Qalb Transparency Index. Metafora transparansi hati merupakan konstruksi DA untuk menjelaskan dinamika keterbukaan terhadap kebenaran dan koreksi orientasi.
+
+        Landasan yang perlu ditelusuri meliputi hati yang selamat dalam QS. Asy-Syu'ara [26]:88–89, penyakit hati dalam QS. Al-Baqarah [2]:10, dan ungkapan hati tertutup (qulubuna ghulf) dalam QS. Al-Baqarah [2]:88. Koordinat tersebut menunggu registrasi dan pemeriksaan sumber independen. Pengelompokan tiga label dalam DA bukan klaim bahwa Al-Qur'an menetapkan taksonomi eksklusif tersebut atau bahwa seluruh tradisi tasawuf menggunakannya. Sebagai pembanding, pembahasan jenis hati yang dinisbatkan kepada Ibn al-Qayyim membedakan hati sehat, sakit, dan mati (lihat [The Types of Heart](https://sunnahonline.com/library/purification-of-the-soul/258-types-of-heart-the); pemeriksaan edisi primer masih terbuka).
+
+        Dalam DA, dinamika qalb dan nafs dibedakan sebagai dua dimensi pembahasan yang saling berkaitan, tanpa menetapkan bahwa keduanya merupakan komponen metafisik yang terpisah secara struktural.
+
+        Kesadaran terhadap kesalahan tidak selalu diikuti keterbukaan untuk menerima koreksi. Manusia dapat menyadari kelemahannya dalam suatu perkara, tetapi mempertahankan kepentingan diri dalam perkara lain.
+
+        Qalb Transparency Index dikembangkan sebagai instrumen muhasabah kualitatif untuk merefleksikan keterbukaan tersebut.
+    }
+}
+
+analogy analogy-qalb-transparency {
+    body {
+        | Qalb State | Interpretasi reflektif dalam DA |
+        |---|---|
+        | Qalbun Salim | Keterbukaan terhadap kebenaran dan koreksi, termasuk apabila bertentangan dengan kepentingan diri. |
+        | Qalbun Maridh | Keterbukaan yang terganggu oleh kecenderungan diri, sehingga koreksi dapat diterima secara selektif. |
+        | Qalbun Aghlaf | Gambaran konseptual tentang ketertutupan terhadap kebenaran dan koreksi. |
+
+        Metafora cermin hati bukan pengukuran atau diagnosis spiritual.
+
+        **Key Insight:** bahaya yang perlu direfleksikan bukan hanya ketika manusia melakukan kesalahan, melainkan ketika ia membangun pembenaran yang membuat kesalahannya tidak lagi terlihat sebagai kesalahan.
+
+        Keterbukaan terhadap koreksi bukan berarti menerima setiap klaim tanpa pertimbangan. Ia berarti tidak menjadikan kepentingan diri sebagai alasan untuk menolak kebenaran.
+
+        Qalb Transparency Index tidak menetapkan skor kesucian, kepastian alignment, atau keadaan akhir seseorang. Framework juga tidak memberikan dasar untuk menyatakan bahwa hati individu tertentu telah terkunci secara permanen.
+
+        Instrumen ini diarahkan kepada muhasabah, bukan penghakiman.
     }
 }
 
@@ -52,5 +72,15 @@ audit_note sanad-re-audit-2026-11-15 {
         sanad sahih). Teks Arab diverifikasi verbatim dari sunnah.com.
         Grading "hasan riwayat Ahmad, al-Hakim, at-Tirmidzi, dishahihkan
         al-Albani" pada matn lama TIDAK VALID dan dihapus.
+    }
+}
+
+audit_note editorial-qti-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Kutipan QS. 2:7 mengikuti registry dengan penghilangan markup catatan kaki; kutipan Ibnu Majah 4216 mengikuti terjemahan registry. Audit lama 2026-11-15 (sanad-re-audit) dipertahankan dengan ID dan isi semula. Rumusan ikhlas, berpegang pada kebenaran, menerima nasihat pernah salah dinisbatkan sebagai hadits; tetap dapat digunakan sebagai rumusan reflektif, tidak diatribusikan sebagai hadits. Atribusi syarah Ibnu Rajab/Ibn Qayyim memerlukan penelusuran sebelum dikutip.
+
+        Versi lama mengatribusikan uraian penguncian hati bertahap, sebabul hukm/kawn, hilangnya petunjuk serta final lock akibat drift kepada Ibnu Katsir; tidak dijadikan mekanisme terverifikasi atau diagnosis individu. Klaim primary metric, Salim fully/always aligned, Mariidh danger zone dan Aghlaf permanently lost tidak dipertahankan sebagai status terukur. QS. 26:88–89 tetap rujukan untuk source-review; tambah 2:10 dan 2:88 melalui registry dan audit. Qalbun Aghlaf adalah label yang digunakan dalam pembacaan tradisional atas hati tertutup, bukan kutipan literal frasa tunggal dari 2:88. Telusuri karya primer tradisi sebelum menetapkan atribusi taksonomi khusus.
     }
 }

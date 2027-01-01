@@ -2,6 +2,41 @@ package soul.alignment.foundation.human-node-stack.qalb-alignment-rules
 
 synthesis synthesis-qalb-engine {
     body {
-        Qalb bukan sekadar "firewall yang nge-block malware." Qalb adalah **Alignment Engine** yang memutuskan: signal ini *mendekatkan* ke Allah atau *menjauhkan* dari Allah?
+        DA menempatkan qalb sebagai *Alignment Engine*: pusat refleksi atas pertanyaan mendasar mengenai orientasi manusia.
+
+        **Kepada siapa sebenarnya perbuatan ini ditujukan?**
+
+        Orientasi penghambaan tidak ditentukan hanya dari bentuk tindakan yang terlihat benar. Manusia dapat melakukan suatu kebaikan sambil membawa kepentingan diri yang belum disadarinya.
+
+        Ikhlas, taqwa, tawadhu, ridha, riya, hasad, ujub, dan kibr adalah konsep yang diwarisi dari tradisi akhlak, tasawuf dan tazkiyatun nafs, bukan penemuan DA. Alignment rules merupakan sintesis DA untuk merefleksikan konsep-konsep tersebut. Ujub dibedakan dari kibr: kekaguman terhadap diri sendiri tidak harus melibatkan perbandingan dengan orang lain, sedangkan kibr dalam pembahasan ini berkaitan dengan kesombongan dan superioritas diri.
+
+        Karena itu, alignment rules digunakan untuk mengevaluasi diri, bukan untuk menilai kualitas penghambaan orang lain.
+    }
+}
+
+analogy analogy-qalb-alignment-rules {
+    body {
+        | Prinsip | Rule | Orientasi refleksi |
+        |---|---|---|
+        | Ikhlas | ALIGN | Melakukan sesuatu karena Allah, bukan menjadikan Allah sarana memperoleh imbalan. |
+        | Taqwa | ALIGN | Menjaga kesadaran dan pertanggungjawaban kepada Allah. |
+        | Tawadhu | ALIGN | Mengakui keterbatasan dan ketergantungan diri. |
+        | Ridha | ALIGN | Menerima ketetapan Allah tanpa meninggalkan ikhtiar. |
+        | Riya | DRIFT | Menginginkan pengakuan orang lain atas amalnya. |
+        | Hasad | DRIFT | Tidak rela terhadap nikmat yang diterima orang lain. |
+        | Ujub | DRIFT | Mengagumi kelebihan diri hingga melupakan bahwa kemampuan tersebut merupakan pemberian Allah. |
+        | Kibr | DRIFT | Merasa lebih tinggi daripada orang lain dan menolak kebenaran karena kesombongan. |
+
+        ALIGN dan DRIFT bukan status yang dihitung secara otomatis. Keduanya adalah representasi konseptual yang membantu manusia memeriksa arah orientasinya.
+
+        Bahkan keinginan untuk merasa lebih aligned daripada orang lain dapat menjadi bentuk drift itu sendiri.
+    }
+}
+
+audit_note editorial-qalb-rules-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent source verification)"
+    date "2027-01-01"
+    body {
+        Owner memilih ujub menggantikan label Ego/Ego-centrism pada tabel, dengan ego tetap dapat dipakai sebagai istilah umum dalam DA. Kajian pembedaan ujub dan kibr dapat ditelusuri pada pembahasan al-Ghazali tentang keduanya dalam Ihya' Ulum al-Din; rujukan edisi dan lokasi primer perlu audit sumber. Rumusan tabel merupakan interpretasi operasional DA, bukan definisi eksklusif atau kutipan ulama.
     }
 }
