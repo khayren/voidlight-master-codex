@@ -1,25 +1,106 @@
 package soul.alignment.foundation.core-philosophy.lauhul-mahfuzh-map
 import soul.revelation.hadith.muslim.2653 as hadits-maqadir-awal
-
-synthesis synthesis-mahfuzh-graph {
-    body {
-        Lauhul Mahfuzh bukan "satu garis takdir" yang linear. Ia adalah **Complete Graph / Immutable Database** yang berisi seluruh *possibility space* dari alignment journey setiap node:
-    }
-}
+import soul.revelation.quran.11.44 as ayat-qada-amru
+import soul.revelation.quran.25.2 as ayat-taqdir-terukur
 
 revelation revelation-hadits-muslim-2653 {
     cites [hadits-maqadir-awal]
     body {
-        Hadits Shahih riwayat Muslim no. 2653, dari Abdullah bin Amr bin Al-As — [Catatan audit 2026-11-14 (sanad-auditor): koordinat sebelumnya tanpa nomor edisi; nomor 2653 terverifikasi via sunnah.com/muslim:2653b; lafaz dikoreksi dari "taqādīr" ke "maqādīr" sesuai redaksi sumber.]
-        > *"Kataba Allāhu maqādīral-khalā'iqi qabla an yakhluqas-samāwāti wal-arḍa bi-khamsīna alfa sana, wa 'Arsyuhu 'alal-mā'i"* [Catatan audit 2026-11-15: transliterasi sebelumnya "maqādīral-khalāqi" kehilangan lafaz "al-khalā'iq" — dikoreksi sesuai matn verbatim hasil dalil-fetch.py (auditor batch hadits 2026-11-15, SAHIH_TERVERIFIKASI HIGH; matn lengkap di module dalil/hadith/muslim/2653.vdl, varian sunnah.com 2653b).]
-        > *(Allah menulis takdir-takdir para makhluk-Nya 50.000 tahun sebelum menciptakan langit dan bumi, dan 'Arsy-Nya berada di atas air).*
-        >
-        > **Syarah Hadits Muslim (an-Nawawi):** Hadits ini merupakan salah satu hadits paling utama dalam pembahasan Qada dan Qadar. An-Nawawi menjelaskan bahwa hadits ini menetapkan urutan kronologis dalam penciptaan: pertama, Allah mencatat takdir segala sesuatu di Lauhul Mahfuzh; kemudian Allah menciptakan langit dan bumi dan segala isinya sesuai catatan tersebut. Takdir yang ditulis mencakup seluruh perkara yang terjadi di alam ini: kebaikan dan keburukan, rezeki, ajal, amal, dan segala sesuatu. Ini adalah catatan yang tidak berubah — karena Allah sudah mengetahui segala sesuatu sejak azali. Para ulama menjelaskan bahwa hadits ini harus dipahami sebagai kebenaran takdir tanpa merampas kehendak manusia (iradah juz'iyyah) — manusia tetap memilih, tapi pilihan mereka sudah diketahui dan dicatat oleh Allah.
+        > Allah menetapkan ukuran-ukuran (maqādīr) para makhluk lima puluh ribu tahun sebelum menciptakan langit dan bumi, dan Arsy-Nya berada di atas air.
+
+        (HR. Muslim no. 2653b, Kitab al-Qadar, dari Abdullah bin Amr bin al-As.)
+    }
+}
+
+revelation revelation-qs-al-furqan-25-2 {
+    cites [ayat-taqdir-terukur]
+    body {
+        > dan Dia menciptakan segala sesuatu, lalu menetapkan ukuran-ukurannya dengan tepat.
+
+        (QS. Al-Furqan [25]:2, kutipan bagian akhir ayat.)
+    }
+}
+
+revelation revelation-qs-hud-11-44 {
+    cites [ayat-qada-amru]
+    body {
+        > dan perintah pun diselesaikan,
+
+        (QS. Hud [11]:44, kutipan bagian ayat tentang peristiwa banjir pada kisah Nuh.)
+    }
+}
+
+synthesis synthesis-mahfuzh-graph {
+    cites [hadits-maqadir-awal, ayat-taqdir-terukur]
+    body {
+        Divine Alignment memahami perjalanan manusia melalui model pilihan kondisional tanpa melepaskan ketergantungan eksistensial makhluk kepada Allah. Penetapan maqādīr dalam HR. Muslim no. 2653b dan penetapan ukuran dalam QS. Al-Furqan [25]:2 menjadi rujukan bagi tema qadar; keduanya tidak menjelaskan struktur teknis Lauhul Mahfuzh atau cabang kemungkinan.
+
+        Dari perspektif manusia, masa depan belum diketahui sepenuhnya. Manusia dapat mempertimbangkan pilihan, menempuh sebab, melakukan kasb, dan mengevaluasi konsekuensinya. Adanya ruang pertimbangan ini tidak berarti pengetahuan atau ketetapan Allah sedang menunggu keputusan manusia untuk menjadi lengkap.
+
+        DA menggunakan alignment map untuk memodelkan hubungan antara kondisi, pilihan, perbuatan, dan perubahan orientasi manusia. Kemungkinan dalam model merupakan kemungkinan yang dipertimbangkan dari perspektif makhluk, bukan klaim bahwa sejumlah riwayat alternatif benar-benar tersimpan atau eksis di Lauhul Mahfuzh.
+
+        Agensi manusia tidak berdiri di luar ketergantungan ontologis kepada Allah. Pilihan yang tersedia juga tidak otomatis seluruhnya benar secara moral. Orientasi kepada Allah tetap menjadi tujuan; hasil dari suatu pilihan bukan bukti otomatis atas penerimaan atau penolakan Allah.
+
+        Model ini tidak mengklaim telah menjelaskan bagaimana ilmu Allah, penulisan ketetapan, dan kehendak manusia berhubungan secara metafisik. Ia merupakan konstruksi konseptual untuk memahami pertanggungjawaban dan orientasi manusia, terbuka terhadap kritik dan koreksi.
+    }
+}
+
+synthesis synthesis-qada-qadar-convention {
+    cites [hadits-maqadir-awal, ayat-qada-amru, ayat-taqdir-terukur]
+    body {
+        Untuk konsistensi pembacaan DA, framework memakai konvensi operasional berikut:
+
+        - **Qadar:** aspek takaran dan ketetapan yang menjadi rujukan bagi pembahasan kondisi kehidupan makhluk.
+        - **Qada:** aspek terlaksananya ketetapan, dengan ungkapan wa quḍiyal-amru dalam QS. Hud [11]:44 sebagai rujukan konseptual tentang selesainya suatu perkara. Ayat tersebut berbicara tentang peristiwa tertentu, bukan definisi teknis universal atas qada.
+
+        Pembedaan ini adalah pilihan terminologis framework, bukan klaim bahwa teks wahyu menetapkan dua definisi tersebut secara eksklusif.
+
+        Dalam model DA, istilah Taqdir Mubram dan Taqdir Mu'allaq dipakai sebagai label konseptual untuk membedakan dua cara manusia menghadapi kondisi kehidupannya:
+
+        - **Mubram:** kondisi yang diperlakukan sebagai batas tetap dalam lingkup keputusan yang sedang dimodelkan.
+        - **Mu'allaq:** kondisi atau konsekuensi yang dimodelkan bergantung pada terpenuhinya sebab dan pilihan tertentu.
+
+        Pembagian ini tidak menetapkan daftar ketetapan ilahi mana yang mutlak atau kondisional, tidak menyatakan bahwa manusia dapat mengetahui status ketetapannya, dan tidak menyiratkan perubahan pengetahuan Allah. Dasar sumber dan pembagian teologis kedua istilah ini memerlukan kajian tersendiri.
     }
 }
 
 analogy analogy-mahfuzh-binary {
     body {
-        Lauhul Mahfuzh adalah compiled binary yang berisi seluruh execution tree. Node tidak bisa mengubah binary — tapi node bisa memilih branch mana yang akan di-execute melalui Iradah (free will), dari port mu'allaq yang sedang terbuka. Setiap branch punya alignment gradient-nya sendiri: beberapa mendekatkan ke Source, beberapa mendrift menjauh. Mubram adalah branch yang sudah di-hardcode; mu'allaq adalah branch yang menunggu trigger kondisional.
+        Bayangkan sebuah peta pilihan kondisional (conditional branching map) dengan sejumlah batas yang tidak dapat diubah oleh node dalam lingkup model, serta pilihan tindakan yang tersedia sesuai kondisi.
+
+        ```text
+        Kondisi yang dihadapi
+            |--> Pilihan A --> Kasb --> Konsekuensi
+            |--> Pilihan B --> Kasb --> Konsekuensi
+            +--> Pilihan C --> Kasb --> Konsekuensi
+                                         |
+                                         v
+                                 Muhasabah / Inabah
+                                         |
+                                         v
+                                  Kondisi berikutnya
+        ```
+
+        Fixed points dan conditional paths mengilustrasikan perbedaan antara batas keputusan dan kemungkinan tindakan. Iradah membantu menjelaskan tindakan memilih dalam model, bukan kehendak yang independen dari Allah. Dampak tindakan terhadap orientasi dapat menjadi bahan muhasabah tanpa menjamin keadaan batin atau penerimaan amal.
+
+        Istilah graph, database, compiled binary, execution path, dan port adalah metafora representasi. Peta ini menggambarkan pertimbangan manusia, bukan struktur internal Lauhul Mahfuzh, isi ilmu Allah, mekanisme penulisan ketetapan, atau cara Allah menjalankan qada. Peta tidak mengharuskan seluruh cabang terwujud sebagai riwayat nyata.
+    }
+}
+
+audit_note editorial-mahfuzh-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Audit 2026-11-14 dan 2026-11-15 atas HR. Muslim no. 2653 mencatat koreksi koordinat ke sunnah.com/muslim:2653b dan lafaz dari taqādīr ke maqādīr serta dari maqādīral-khalāqi ke maqādīral-khalā'iqi. Registry menyimpan matn lengkap, transliterasi dan catatan verifikasi; edisi cetak Fuad Abdul Baqi belum dicek langsung. Verdict historis SAHIH_TERVERIFIKASI HIGH tidak dinaikkan dalam editorial ini. Kutipan terjemahan mengikuti registry secara verbatim.
+
+        Uraian versi lama yang diatribusikan kepada an-Nawawi meliputi urutan pencatatan di Lauhul Mahfuzh sebelum penciptaan, cakupan catatan atas kebaikan, keburukan, rezeki, ajal dan amal, catatan tidak berubah karena ilmu azali, dan hubungan antara takdir dan iradah juz'iyyah. Rujukan edisi serta kutipan syarah belum ditunjukkan; atribusi tersebut tidak dipakai sebagai bukti terverifikasi.
+
+        Audit registry QS. Hud [11]:44 mencatat koreksi lafaz lama wamil yang tidak ada di ayat. Audit QS. Al-Furqan [25]:2 menyatakan ayat tidak menyebut Lauhul Mahfuzh, possibility space, atau definisi teknis qada dan qadar. Kutipan ayat pada passage mengikuti substring registry, tanpa membawa markup catatan kaki.
+
+        Versi lama menegaskan Complete Graph / Immutable Database yang menyimpan seluruh possibility space; compiled binary, execution tree, dan port mu'allaq; qada sebagai cabang terpilih; serta contoh mubram berupa waktu mati, orang tua, mukjizat Nabi dan final state evaluation. Editorial mempertahankan branching architecture sebagai analogi dari perspektif manusia, tetapi tidak mempertahankan klaim mekanisme penyimpanan atau daftar ketetapan ilahi tersebut sebagai fakta. Istilah Complete Graph tidak digunakan sebagai nama struktur matematis model baru.
+
+        Versi lama juga menyatakan Alquran memakai qada dan qadar secara bergantian serta menisbatkan pembagian istilah yang terbalik kepada Al-Ghazali dan Ibn al-Qayyim. Atribusi dan generalisasi tersebut belum ditelusuri ke sumber primer yang spesifik. Konvensi DA tetap dipertahankan dengan batas konseptual; jangan menganggap atribusi lama telah terverifikasi.
+
+        QA follow-up: sumber langsung mengenai Lauhul Mahfuzh serta dasar terminologi Mubram dan Mu'allaq perlu kajian sumber tersendiri. Koordinat QS. Al-Buruj [85]:21–22 belum tersedia sebagai entri pada registry yang diperiksa; jangan menambah kutipan tanpa proses registry dan audit. Migrasi Agency & Qadar serta Human OS perlu memeriksa klaim lama tentang possibility space, immutable database, pemilihan cabang, status ketetapan, dan agensi.
     }
 }
