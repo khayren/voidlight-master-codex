@@ -99,6 +99,20 @@ categories adopted from those traditions as inherited, not as DA's
 invention; distinguish any DA-specific selection or mapping from the
 source classification. Do not introduce unsupported scholarly consensus.
 
+## Content architecture and cross-domain provenance (all Voidlight modules)
+
+Owner-approved 2027-01-02. Apply single responsibility, loose coupling,
+single source of truth, and unidirectional provenance. Source documents
+own their narrative or concepts; derivative works acknowledge and
+reference their sources. Do not add reverse dependencies to source
+documents merely to inventory later works or duplicate their content
+across Soul, Music, and Labs. Preserve each module's independent scope.
+Reference stable source entity IDs where the schema allows; do not
+overload the Soul `cites` field, which refers to revelation entities,
+for creative or cross-domain provenance. Introduce a separate mechanism
+only through an approved schema change, not as an incidental editorial
+change.
+
 ## Editorial standard (Soul)
 
 Owner-approved 2026-12-31. Apply incrementally to all Soul modules.
