@@ -1,25 +1,52 @@
 package soul.alignment.foundation.core-philosophy.ontological-problem
 import soul.revelation.quran.20.14 as ayat-sholat-dzikr
 
-synthesis synthesis-v3-framing {
-    body {
-        Framework lama (v3.x) membingkai masalah utama sebagai: *"Apa yang benar-benar ada?"* — sebuah pertanyaan ontologis yang membuka risiko interpretasi pantheist, incarnation, atau pengaburan batasan antara Khalik dan makhluk.
-    }
-}
-
 revelation revelation-qs-taha-20-14 {
     cites [ayat-sholat-dzikr]
     body {
-        QS. Taha [20]:14 —
-        > *"Innanī Anā Allāhu lā ilāha illā Ana fa-'budnī wa aqimiṣ-ṣalāta li-dzikrī"*
-        > *(Sesungguhnya Aku ini adalah Allah, tidak ada tuhan (yang berhak disembah) selain Aku, maka sembahlah Aku dan dirikanlah shalat untuk mengingat-Ku).*
-        >
-        > **Tafsir Ibnu Katsir:** Allah berfirman, menceritakan perkataan-Nya kepada Musa ('alaihissalam) ketika Musa bertanya siapakah yang harus disampaikan kepada Bani Isril sebagai nama Tuhan yang mengutusnya. Allah menjawab: "Innanī Anā Allāhu lā ilāha illā Ana" — Aku adalah Allah, Yang Maha Esa, Yang tidak ada sekutu bagi-Nya, Yang tidak ada tuhan yang berhak disembah selain Aku. Ini adalah kalimat tawhid yang paling tegas dan paling jelas. Firman Allah "fa-'budnī" adalah konsekuensi logis dari kalimat tawhid tersebut: jika hanya Aku yang berhak disembah, maka sembahlah Aku semata. Kemudian Allah menambahkan "wa aqimiṣ-ṣalāta li-dzikrī" — dirikanlah shalat untuk mengingat-Ku. Shalat adalah ibadah yang paling mulia dan paling sering mengingatkan hamba kepada Tuhannya. Ibnu Katsir menjelaskan bahwa ayat ini adalah dasar utama tawhid rububiyyah dan uluhiyyah sekaligus: pengakuan bahwa Allah satu-satunya Pencipta dan satu-satunya yang berhak disembah, serta konsekuensinya adalah ibadah dan shalat.
+        > Sungguh, Aku ini Allah, tidak ada tuhan selain Aku, maka sembahlah Aku dan laksanakanlah salat untuk mengingat Aku.
+
+        (QS. Taha [20]:14.)
+    }
+}
+
+synthesis synthesis-v3-framing {
+    cites [ayat-sholat-dzikr]
+    body {
+        Masalah utama dalam Divine Alignment bukan apakah manusia bergantung kepada Allah, sebab ketergantungan tersebut merupakan kondisi eksistensial setiap Wujud Mumkin.
+
+        Masalahnya adalah bagaimana manusia menyadari, mengakui, dan merespons ketergantungan tersebut melalui orientasi qalb, niyyah, dan perbuatannya.
+
+        Alignment tidak mengubah status ontologis manusia. Ia menyelaraskan orientasi manusia dengan realitas keberadaannya sebagai makhluk yang diciptakan dan bergantung kepada Allah.
+
+        > **Ontological dependency is invariant. Spiritual orientation is variable.**
+
+        Ketergantungan eksistensial berlaku selama makhluk ada, baik dalam keadaan taat maupun menyimpang. Drift bukan terputusnya ketergantungan kepada Allah, melainkan penyimpangan orientasi makhluk yang tetap bergantung kepada-Nya. Ketergantungan tidak berarti identitas substansi antara Allah dan makhluk.
+
+        QS. Taha [20]:14 menjadi landasan bagi pengakuan tauhid, penghambaan, dan mengingat Allah. Hubungan antara ketergantungan eksistensial dan orientasi spiritual merupakan pembacaan konseptual framework melalui Axiom Zero (0.1–0.4), bukan mekanisme ghaib yang ditetapkan oleh ayat.
+
+        Framework menggunakan Allah sebagai sebutan dalam bagian ini. Deskripsi Allah sebagai Pencipta dan tujuan penghambaan tidak menetapkan istilah deskriptif framework sebagai nama Allah tanpa landasan wahyu yang jelas.
     }
 }
 
 analogy analogy-client-server {
     body {
-        Framework ini menjawab: "Client (wujud mumkin, per 0.1) eksis hanya karena terus menerima sustain signal dari server (Wujud Wajib, per 0.2). Bukan pertanyaan apakah client dan server "satu" — tapi bagaimana client, sebagai eksistensi penuh yang contingent, menavigasi ketergantungan penuhnya pada server."
+        Bayangkan sebuah client yang bergantung pada server untuk menjalankan fungsinya. Ketergantungan itu berbeda dari keadaan client dalam menanggapi fungsi atau aturan yang diberikan kepadanya.
+
+        Analogi ini terbatas untuk membedakan ketergantungan dari orientasi. Ia tidak menyamakan Allah dengan server, tidak menetapkan adanya sustain signal literal, dan tidak menggambarkan mekanisme penciptaan atau hubungan Allah dengan makhluk. Client maupun server dalam analogi tetap bagian dari sistem yang diciptakan.
+    }
+}
+
+audit_note editorial-2027-01-01 {
+    auditor "Owner-approved editorial and semantic revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Versi v3.x membingkai persoalan sebagai "Apa yang benar-benar ada?" dan v4.0 sebagai "Is the heart aligned with Allah?". Revisi ini mempertahankan orientasi qalb sebagai persoalan operasional yang dibaca melalui batas ontologis Axiom Zero, tanpa mengandaikan bahwa manusia dapat mempertahankan atau memutus ketergantungan eksistensialnya.
+
+        Terjemahan QS. Taha [20]:14 mengikuti entri kanonik yang diaudit pada 2026-11-15. Transliterasi dan ringkasan Al-Muyassar tetap di registry. Uraian tafsir Ibnu Katsir pada versi sebelumnya tidak diverifikasi ulang dalam editorial ini dan tidak dipertahankan sebagai atribusi pasti.
+
+        Istilah Al-Haqq, Al-Mabda' (Sumber), dan Al-Muntaha (Tujuan Akhir) sebelumnya disajikan sejajar sebagai nama Allah. Bagian ini tidak menetapkan status nama-nama tersebut berdasarkan rumusan terdahulu; istilah deskriptif tidak digunakan sebagai nama Allah tanpa landasan wahyu yang jelas. Metafora sustain tiap tick dan client-server dibatasi sebagai analogi, bukan mekanisme penciptaan.
+
+        ID yang sudah ada dipertahankan.
     }
 }
