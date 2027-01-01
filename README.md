@@ -82,6 +82,21 @@ kritik, dan koreksi, bukan sebagai ukuran universal atas orang lain atau
 klaim bahwa pencetus telah mencapai ideal yang ia rumuskan. Prinsip ini
 berlaku untuk seluruh gagasan yang dikembangkan dalam Voidlight; standar
 bukti tetap mengikuti domain masing-masing.
+
+**Provenance intelektual:** konsep yang diwarisi dari tradisi, disiplin, atau
+pemikiran terdahulu dibedakan secara eksplisit dari interpretasi dan
+kontribusi Voidlight. Nyatakan asal konsep serta rujukan yang dapat
+ditelusuri; jangan mengklaim penemuan atas pengetahuan yang telah ada,
+menganggap satu interpretasi sebagai konsensus, atau menaikkan atribusi
+yang belum terverifikasi menjadi fakta. Pelepasan kewajiban kredit personal
+tidak menghapus kewajiban menjaga pengakuan dan ketelusuran sumber.
+
+Divine Alignment berangkat dari refleksi pencetus atas berbagai tradisi
+tasawuf dan tazkiyatun nafs. Kontribusi DA terletak pada sintesis hubungan
+antarkonsep, integrasi konseptual, dan bahasa arsitektural untuk refleksi
+orientasi penghambaan, bukan penemuan konsep-konsep yang diwarisinya atau
+klaim representasi tunggal atas tradisi tasawuf.
+
 Atribusi kepada Voidlight dimaksudkan untuk pertanggungjawaban intelektual
 institusional dan ketelusuran versi, bukan klaim kepemilikan kebenaran.
 Kredit personal Khayren bukan kewajiban atribusi; riwayat kontribusi tetap

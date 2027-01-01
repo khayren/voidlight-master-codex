@@ -78,6 +78,27 @@ and at least one standalone document target in `vdl.toml`. Current modules:
 
 Owner-approved 2027-01-01. Personal experience and reflection may explain the provenance of a framework, but do not constitute proof of its universal validity. Keep evidence, experiential provenance, interpretation, and normative orientation distinct. A formulated ideal is not a claim that its originator has achieved it, nor a standard for judging other people's worth. Keep all authored constructions open to criticism and correction; use the evidence standard appropriate to each domain.
 
+## Intellectual provenance (all Voidlight knowledge modules)
+
+Owner-approved 2027-01-01. Explicitly distinguish inherited concepts,
+the source tradition or discipline, interpretations of those concepts,
+and Voidlight's own synthesis, integration, and explanatory models.
+Preserve traceable citations and acknowledgments in the reading flow
+where they materially establish provenance. Do not imply that Voidlight
+invented inherited concepts, that a particular classification represents
+all traditions, or that an unverified attribution is established.
+Unresolved source attribution belongs in a source-review backlog or
+addressable audit note, not a fabricated citation. Personal credit policy
+does not waive source acknowledgment.
+
+For Divine Alignment, acknowledge tasawwuf and tazkiyat al-nafs as
+intellectual roots identified by the originator. Distinguish Qur'an and
+Hadith, attributed scholarly treatments and interpretations, DA's
+conceptual synthesis, and its computational metaphors. Treat names or
+categories adopted from those traditions as inherited, not as DA's
+invention; distinguish any DA-specific selection or mapping from the
+source classification. Do not introduce unsupported scholarly consensus.
+
 ## Editorial standard (Soul)
 
 Owner-approved 2026-12-31. Apply incrementally to all Soul modules.
