@@ -25,7 +25,7 @@ audit_note source-audit-3470-2027-01-01 {
     body {
         Sumber: https://sunnah.com/bukhari:3470 (Book 60, Hadith 137). Koordinat, periwayat, judul kitab, dan matn diperiksa pada halaman. Matn Arab disalin dari blok Arab sumber di antara pembatas kutipan; sanad pengantar, pembatas tampilan luar, dan catatan periwayat setelah matn tidak digabungkan. Terjemahan merupakan ringkasan makna editorial yang dibandingkan dengan teks dan terjemahan sumber, tidak mengaku sebagai terjemahan verbatim. Field transliteration opsional tidak diisi untuk matn panjang karena transliterasi penuh belum diaudit.
 
-        Grading: Shahih, Imam al-Bukhari (dicantumkan dalam Shahih-nya). Status source_verified menandai verifikasi keberadaan, koordinat, matn, serta grading yang dirujuk; bukan penilaian rijal, tahqiq edisi cetak atau autentikasi sanad mandiri. 
+        Grading: Shahih, Imam al-Bukhari (dicantumkan dalam Shahih-nya). Status source_verified menandai verifikasi keberadaan, koordinat, matn, serta grading yang dirujuk; bukan penilaian rijal, tahqiq edisi cetak atau autentikasi sanad mandiri.
 
         Batas klaim: Riwayat ini bukan penghapusan tanggung jawab kepada sesama oleh manusia atau rumus Allah mengampuni setiap individu. Tidak menetapkan skor qalb.
     }

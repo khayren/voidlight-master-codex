@@ -25,7 +25,7 @@ audit_note source-audit-7507-2027-01-01 {
     body {
         Sumber: https://sunnah.com/bukhari:7507 (Book 97, Hadith 132). Koordinat, periwayat, judul kitab, dan matn diperiksa pada halaman. Matn Arab disalin dari blok Arab sumber di antara pembatas kutipan; sanad pengantar, pembatas tampilan luar, dan catatan periwayat setelah matn tidak digabungkan. Terjemahan merupakan ringkasan makna editorial yang dibandingkan dengan teks dan terjemahan sumber, tidak mengaku sebagai terjemahan verbatim. Field transliteration opsional tidak diisi untuk matn panjang karena transliterasi penuh belum diaudit.
 
-        Grading: Shahih, Imam al-Bukhari (dicantumkan dalam Shahih-nya). Status source_verified menandai verifikasi keberadaan, koordinat, matn, serta grading yang dirujuk; bukan penilaian rijal, tahqiq edisi cetak atau autentikasi sanad mandiri. 
+        Grading: Shahih, Imam al-Bukhari (dicantumkan dalam Shahih-nya). Status source_verified menandai verifikasi keberadaan, koordinat, matn, serta grading yang dirujuk; bukan penilaian rijal, tahqiq edisi cetak atau autentikasi sanad mandiri.
 
         Batas klaim: Penutup tidak dipisahkan dari konteks pengakuan dosa dan istighfar; bukan izin merencanakan dosa atau jaminan bagi individu yang menganggap tawbahnya sudah diterima.
     }
