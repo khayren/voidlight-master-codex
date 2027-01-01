@@ -103,6 +103,8 @@ source classification. Do not introduce unsupported scholarly consensus.
 
 Owner-approved 2026-12-31. Apply incrementally to all Soul modules.
 
+- **Punctuation (owner-approved 2027-01-02):** do not introduce em dashes in authored Soul editorial prose. Prefer conjunctions or natural sentence boundaries; use an ordinary hyphen (`-`) when a dash is necessary. Preserve verbatim source quotations and historical archive text; apply this standard incrementally to authored revisions.
+
 - **REVELATION:** present only the relevant source text or verified translation with its canonical `cites` ID. Prefer the canonical dalil registry; do not reproduce full transliterations, lengthy tafsir, or audit history in the reading flow. Never place a framework interpretation or analogy under REVELATION.
 - **Tafsir / syarah:** include a short, clearly attributed explanation only when necessary to interpret the source. Distinguish the source's wording from paraphrase and the author's own interpretation; do not present unverified attributions as established.
 - **SYNTHESIS:** place the author's premises, inference, interpretation, conclusion, and claim boundaries here. Cite the relevant revelation IDs. A synthesis is not revelation, even when derived from it.
