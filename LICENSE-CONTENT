@@ -17,9 +17,9 @@ Seluruh konten dokumen di repo ini dilisensikan di bawah
 
 Konten ini **bebas dipakai untuk tujuan apa pun, termasuk komersial**, asal:
 
-1. **Atribusi** - mencantumkan kredit ke Voidlight / Khayren, link ke
-   https://github.com/khayren/voidlight-master-codex , dan mencantumkan
-   perubahan jika ada.
+1. **Atribusi** - mencantumkan kredit kepada Voidlight, link ke
+   https://github.com/khayren/voidlight-master-codex , menyertakan rujukan
+   lisensi CC BY 4.0, dan mencantumkan perubahan jika ada.
 2. Tidak menyiratkan bahwa pemilik konten meng-endorse pengguna atau cara
    penggunaannya.
 
@@ -30,6 +30,17 @@ diakui sebagai pencipta. Tujuannya satu: **pertanggungjawaban**. Kalau konten
 ini dipakai, dikutip, atau dimodifikasi, atribusi membuat setiap versi bisa
 ditelusuri kembali ke sumbernya, sehingga koreksi, sanggahan, dan diskusi
 punya alamat yang jelas.
+
+Voidlight adalah pihak yang ditetapkan untuk menerima atribusi framework.
+Sejauh hak yang dikuasai oleh Khayren, ia secara eksplisit melepaskan
+kewajiban mencantumkan identitas pribadinya sebagai bentuk atribusi,
+termasuk pengulangan identitas pribadi dalam pemberitahuan hak cipta pada
+salinan atau adaptasi. Ketentuan CC BY 4.0 lainnya tetap berlaku.
+
+Catatan kontribusi, pemberitahuan hak cipta historis dalam repositori, dan
+riwayat perubahan tetap dipertahankan sebagai provenance. Pelepasan ini
+bukan pengalihan hak cipta, bukan pelepasan atribusi kepada Voidlight,
+dan tidak menghapus hak atau kewajiban atribusi pihak ketiga.
 
 ## Posisi konten
 

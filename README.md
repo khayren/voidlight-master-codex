@@ -4,7 +4,7 @@ type: index
 status: active
 pillar: soul
 created: 2026-11-13
-updated: 2026-11-24
+updated: 2027-01-01
 tags: [voidlight, vdl, modules]
 ---
 # Voidlight Master Codex
@@ -74,8 +74,10 @@ Panduan penulisan (struktur entri, tipe passage, disiplin sitasi) ada di
 Framework di repo ini **tidak mengklaim kebenaran final**. Ia adalah
 konstruksi yang sengaja dibuka untuk dibaca, dibantah, dan diperbaiki:
 klaim sumber diberi sitasi, analogi diberi label, sintesis disebut sintesis.
-Atribusi di license ini murni untuk pertanggungjawaban dan ketelusuran
-versi, bukan klaim kepemilikan kebenaran.
+Atribusi kepada Voidlight dimaksudkan untuk pertanggungjawaban intelektual
+institusional dan ketelusuran versi, bukan klaim kepemilikan kebenaran.
+Kredit personal Khayren bukan kewajiban atribusi; riwayat kontribusi tetap
+merupakan bagian dari provenance.
 
 **Kontributor auditor sangat terbuka.** Kalau Anda mau mengaudit isi (konten
 framework, koordinat dalil, ketelusuran tafsir), buka issue atau PR. Koreksi
@@ -89,7 +91,8 @@ Repo ini dual license:
 - **Kode** (`tools/`, script, skills) — [MIT](LICENSE-MIT)
 - **Konten dokumen** (`*.vdl`, Markdown, docs) — [CC BY 4.0](LICENSE-CONTENT):
   bebas dipakai untuk tujuan apa pun termasuk komersial, dengan kewajiban
-  atribusi ke Voidlight / Khayren + link repo ini.
+  atribusi kepada Voidlight, link repo ini, rujukan lisensi, dan
+  penandaan perubahan jika ada.
 - **Teks dalil** (`dalil/`) — bukan karya pemilik repo, tidak dilisensikan
   di sini; atribusi sumber wajib, lihat [NOTICE.md](NOTICE.md).
 

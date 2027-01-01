@@ -12,8 +12,10 @@ Baca dulu [README](README.md) (posisi konten) dan [LICENSE-CONTENT](LICENSE-CONT
 
 - Framework di sini **bukan klaim kebenaran final**. Koreksi dan sanggahan
   berbasis sumber selalu lebih diutamakan daripada mempertahankan redaksi lama.
-- Atribusi itu urusan pertanggungjawaban, bukan gengsi: setiap perubahan
-  bisa ditelusuri siapa mengubah apa, supaya koreksi punya alamat.
+- Atribusi kepada Voidlight adalah bentuk pertanggungjawaban intelektual
+  institusional, bukan tuntutan pengakuan personal. Identitas kontributor
+  tetap dapat ditelusuri melalui riwayat perubahan sebagai provenance,
+  supaya koreksi punya alamat. Kredit personal Khayren tidak diwajibkan.
 - Analogi dan sintesis harus terlabel jelas, tidak boleh menyaru sebagai
   kutipan sumber.
 
