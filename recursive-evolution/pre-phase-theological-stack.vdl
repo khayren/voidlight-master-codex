@@ -1,28 +1,101 @@
 package soul.recursive-evolution
+import soul.revelation.hadith.bukhari.1 as hadits-niat
+import soul.revelation.hadith.bukhari.7501 as hadits-niat-amal
 
 artifact pre-phase-theological-stack {
     title "PRE-PHASE: THE MUSICAL TRIGGER & THEOLOGICAL STACK"
+    cites [hadits-niat, hadits-niat-amal]
     body {
-        ### Origin: Sepupu + Dewa 19 "Satu"
+        ### Origin: The Musical Trigger
 
-        Semua dimulai dari sepupu gue yang nyetel lagu Dewa 19 "Satu." Liriknya: *"Aku ini adalah dirimu, jiwa ini adalah jiwamu."* Gue ngerasa **resonansi** — bukan cuma "lagu bagus," tapi "ini menggambarkan sesuatu yang gue rasa tapi nggak bisa articulate."
+        Suatu ketika, saat gue sedang menyetir mobil, sepupu gue meminta gue memutar lagu *Satu* dari Dewa 19.
 
-        Ternyata lagu itu terinspirasi dari **hadis Bukhari no 6502** tentang hamba yang mendekat kepada Allah dengan ibadah sunnah, hingga Allah menjadi pendengaran, penglihatan, tangan, dan kakinya. Tapi di balik itu, liriknya mengandung **aroma tasawuf yang kuat** — konsep *fana*, *hulul*, dan *wahdatul wujud*. Ahmad Dhani sendiri mengakui kedekatan dengan wacana sufisme, dan di cover album *Laskar Cinta* tertulis **"Al-Hallaj"** sebagai persembahan khusus.
+        Lagu itu bukan lagu baru buat gue. Gue sudah mengenalnya sejak lama. Namun, dalam perjalanan tersebut, sepupu gue mulai menceritakan kisah Syekh Siti Jenar dan konsep *manunggaling kawula Gusti*.
 
-        Dari situ gue penasaran, ngulik, dan nemu **Siti Jenar** — wali Jawa yang dihukum mati karena mengajarkan *manunggaling kawula Gusti* (penyatuan hamba dan Tuhan) secara terbuka ke masyarakat umum. Bukan karena ajaran sesat, tapi karena **timing dan audience-nya salah** — konsep penyatuan hamba-Tuhan terlalu ekstrem untuk massa yang belum siap.
+        Dalam cerita yang gue dengar saat itu, Syekh Siti Jenar dianggap sesat karena menyatakan bahwa dirinya dan Allah adalah satu.
 
-        **Pattern yang gue detect:** Al-Hallaj disalib di Persia karena *"Ana al-Haqq"*. Siti Jenar ditikam di Jawa karena *manunggaling kawula Gusti*. Dua orang, dua zaman, dua geografis, **satu pola:** menyebarkan konsep penyatuan dengan Tuhan secara terbuka = hukuman mati. Payload wahdatul wujud dalam format mentah itu **bahaya kalau audience belum siap.**
+        Gue penasaran. Apa sebenarnya yang dimaksud dengan pernyataan tersebut?
 
-        ### Deepening: Temen Kantor sebagai Human API
+        Saat itu gue belum mengenal konsep Fana fi Allah maupun Baqa fi Allah. Gue juga belum memahami berbagai pemikiran dalam tradisi tasawuf.
 
-        Dari resonansi musik, gue bahas ke temen kantor yang ngerti fiqih, bahasa Arab, dan nerjemahin Alquran. Dia jadi **translator dan validator.** Gue yang udah ke-trigger oleh musik + narasi Wali Songo, sekarang cari **landasan teks dan bahasa asli.**
+        Ada sesuatu yang gue rasakan di dalam hati. Sebuah dorongan untuk melihat lebih dalam, melampaui apa yang baru saja gue dengar.
 
-        Dari dia gue absorb:
-        - Keutamaan **"la hawla wala quwwata illa billah"**
-        - **Hadits niat:** *"Segala sesuatu yang dilihat adalah niatnya"* — free will terjadi di level niat
-        - **As-sirr:** layering ruh (nafsu → aql → qalb → as-sirr), direct line ke Yang Maha Mencipta
-        - **Wahdatul wujud:** tidak ada yang nyata kecuali Allah, segala sesuatu milik Allah, manusia cuma meminjam kekuatan ilahiah dalam versi yang sangat tiny
+        ### Deepening: The Inquiry
 
-        Gue punya **warehouse teori yang penuh.** Tapi gue **hold out dari transactional religion.** Gue nggak mau solat karena disuruh. Gue mau solat karena **gue pengen ketemu Allah.** Gue yang butuh, bukan karena kewajiban. Niat harus align dulu.
+        Rasa penasaran itu kemudian gue bawa ke berbagai diskusi dengan seorang teman kantor yang memiliki pemahaman tentang fiqih, bahasa Arab, dan Al-Qur'an.
+
+        Salah satu pembahasan yang paling berkesan bagi gue adalah mengenai pentingnya niat.
+
+        Teman gue menjelaskan hubungan antara amal dan niat, termasuk bahwa niat melakukan suatu keburukan tidak langsung dicatat sebagai perbuatan buruk selama belum dilakukan.
+
+        Penjelasan ini membuka cara pandang baru bagi gue terhadap tindakan manusia. Gue mulai memahami bahwa apa yang terlihat dari sebuah tindakan tidak selalu menggambarkan keseluruhan maknanya.
+
+        Di balik tindakan tersebut terdapat niat dan orientasi yang mendasarinya.
+
+        Bersamaan dengan berbagai diskusi itu, gue melakukan riset mandiri dengan bantuan LLM untuk memperluas pemahaman gue terhadap tradisi tasawuf.
+
+        Melalui eksplorasi tersebut, gue mulai mengenal Fana fi Allah, Baqa fi Allah, dan As-Sirr, serta mendalami berbagai pembahasan mengenai wahdatul wujud.
+
+        LLM menjadi alat bantu dalam proses pencarian dan eksplorasi konsep, bukan sumber otoritas keagamaan.
+
+        ### The Convergence
+
+        Ada tiga hal yang terus menarik perhatian gue:
+
+        - *Satu*.
+        - *Manunggaling Kawula Gusti*.
+        - *Wahdatul Wujud*.
+
+        Ketiganya berasal dari konteks yang berbeda. Namun, gue merasakan adanya benang merah di antara ketiganya, sesuatu yang pada saat itu belum mampu gue artikulasikan.
+
+        Dorongan dalam hati gue untuk memahami benang merah tersebut membuat gue terus mencari dan melanjutkan diskusi.
+
+        ### The Absence of I
+
+        Titik baliknya terjadi ketika teman gue menjelaskan sebuah konsep tentang ketiadaan "Aku" dalam diri manusia.
+
+        Ketika manusia melepaskan klaim atas dirinya sendiri sebagai sesuatu yang memiliki keberadaan secara independen, yang tersisa adalah kesadaran bahwa hanya Allah yang memiliki Wujud secara hakiki.
+
+        Di titik itulah cara gue memahami wahdatul wujud mulai berubah.
+
+        Gue mulai melihat bahwa wahdatul wujud bukanlah tentang manusia menjadi Allah, atau ciptaan menyatu dengan Penciptanya sehingga keduanya tidak lagi memiliki perbedaan.
+
+        Justru sebaliknya.
+
+        **Ciptaan tidak pernah sama dengan Yang Mencipta.**
+
+        Wujud yang selama ini gue klaim sebagai milik gue merupakan wujud yang diciptakan. Keberadaan gue bukan sesuatu yang berasal dari diri gue sendiri dan tidak pernah menjadi independen dari Allah.
+
+        Ketiadaan "Aku" bukan berarti menafikan keberadaan manusia sebagai makhluk, melainkan melepaskan klaim bahwa manusia merupakan sumber independen dari keberadaannya sendiri.
+
+        Dalam pemahaman yang mulai terbentuk pada waktu itu, kesadaran ini bukanlah fatalisme. Manusia tetap menjalani kehidupan, melakukan ikhtiar, dan bertanggung jawab atas tindakannya tanpa menjadikan dirinya sebagai sumber absolut dari seluruh kemampuan yang dimilikinya.
+
+        **Di sinilah bibit pemikiran Divine Alignment mulai muncul.**
+
+        Gue belum memiliki framework, belum memiliki model arsitektural, dan belum mengalami berbagai peristiwa yang kemudian gue dokumentasikan dalam Recursive Evolution.
+
+        Tapi fondasi cara pandang gue mulai terbentuk.
+
+        ### The Unresolved Contradiction
+
+        Secara intelektual, gue merasa telah memiliki banyak pemahaman. Namun, ada kontradiksi yang belum gue selesaikan dalam kehidupan gue sendiri.
+
+        Gue tidak ingin menjalankan shalat semata-mata karena mengejar pahala atau takut terhadap siksa.
+
+        Gue ingin shalat karena gue ingin menghadap Allah. Karena gue yang membutuhkan-Nya.
+
+        Tetapi keinginan untuk memiliki orientasi yang murni justru membuat gue menunda menjalankan apa yang telah gue pahami.
+
+        Gue terus menunggu niat yang gue anggap cukup murni.
+
+        **Dan tanpa gue sadari, pencarian terhadap keikhlasan itu sendiri telah menjadi alasan untuk menunda penghambaan.**
+    }
+}
+
+audit_note pre-phase-editorial-audit {
+    auditor "Soul Editorial Controller"
+    date "2027-01-02"
+    body {
+        Owner mengoreksi kronologi: lagu Satu sudah dikenal sebelumnya; percakapan dalam perjalanan dengan sepupu menjadi pemicu pencarian. Pembahasan niat serta ketiadaan Aku berasal dari diskusi dengan teman kantor, sementara Fana fi Allah, Baqa fi Allah, dan As-Sirr dieksplorasi lewat riset mandiri dengan bantuan LLM. HR. Bukhari 6502 merupakan asosiasi lagu dalam manuskrip historis, bukan bagian dari percakapan yang diingat owner. Koordinat 6502 diperiksa di https://sunnah.com/bukhari:6502. Atribusi inspirasi lagu berasal dari kajian sekunder https://repository.uinjkt.ac.id/dspace/bitstream/123456789/7898/1/CECEP%20BURHANUDDIN-FUF.pdf; atribusi sampul album belum diperiksa dari artefak primer. Detail eksekusi dan klaim penyebab tunggal Al-Hallaj dan Siti Jenar tidak dimasukkan ke narasi yang sudah dikoreksi owner. Konteks sejarah: https://www.iranicaonline.org/articles/hallaj/ dan https://ejournal.uin-suka.ac.id/ushuluddin/esensia/article/view/5594. Redaksi hadits niat lama yang menyimpang diganti dengan pemaknaan owner dan rujukan kanonik Bukhari 1 dan 7501. Pencabutan dari narasi bukan penolakan terhadap keberadaan hadits 6502.
     }
 }

@@ -1,0 +1,30 @@
+package soul.revelation.hadith.bukhari
+
+revelation 7501 {
+    source "HR. Bukhari"
+    locator "no. 7501 (Kitab at-Tawhid)"
+    title "HR. Bukhari no. 7501 (Kitab at-Tawhid)"
+    numbering "Sunnah.com (Book 97, Hadith 126); edisi cetak belum diperiksa"
+    narrator "Abu Hurairah"
+    book_section "Kitab at-Tawhid"
+    grade_status "Shahih"
+    grade_by "Imam al-Bukhari (dicantumkan dalam Shahih-nya)"
+    sanad_status "source_verified"
+    original_text "يَقُولُ اللَّهُ إِذَا أَرَادَ عَبْدِي أَنْ يَعْمَلَ سَيِّئَةً فَلاَ تَكْتُبُوهَا عَلَيْهِ حَتَّى يَعْمَلَهَا، فَإِنْ عَمِلَهَا فَاكْتُبُوهَا بِمِثْلِهَا وَإِنْ تَرَكَهَا مِنْ أَجْلِي فَاكْتُبُوهَا لَهُ حَسَنَةً وَإِذَا أَرَادَ أَنْ يَعْمَلَ حَسَنَةً فَلَمْ يَعْمَلْهَا فَاكْتُبُوهَا لَهُ حَسَنَةً، فَإِنْ عَمِلَهَا فَاكْتُبُوهَا لَهُ بِعَشْرِ أَمْثَالِهَا إِلَى سَبْعِمِائَةٍ"
+    translation "Allah menyatakan bahwa jika hamba-Nya berniat melakukan keburukan, keburukan itu tidak dicatat sampai ia melakukannya. Jika dilakukan, dicatat setimpal; jika ditinggalkan karena Allah, dicatat sebagai kebaikan. Niat melakukan kebaikan yang belum terlaksana dicatat sebagai kebaikan, dan jika dilakukan, kebaikan itu dicatat sepuluh hingga tujuh ratus kali lipat."
+    body {
+        **Ringkasan makna (editorial, bukan terjemahan verbatim):** Hadits qudsi mengenai pencatatan niat dan perbuatan baik atau buruk. Riwayat membedakan niat, pelaksanaan, dan meninggalkan keburukan karena Allah.
+
+        [Konteks pemakaian di dokumen: dasar refleksi tentang hubungan antara niat dan tindakan; bukan klaim bahwa seluruh hisab dapat direduksi menjadi niyyah atau bahwa setiap keadaan hati tidak dapat dipertanggungjawabkan.]
+    }
+}
+
+audit_note source-audit-7501-2027-01-02 {
+    auditor "Aria (editorial source audit, owner authorization)"
+    date "2027-01-02"
+    body {
+        Sumber: https://sunnah.com/bukhari:7501 (Book 97, Hadith 126). Koordinat, periwayat, kitab dan matn diperiksa pada halaman. Teks Arab disalin dari matn di antara pembatas kutipan, tanpa sanad pengantar. Terjemahan adalah ringkasan makna editorial, bukan terjemahan verbatim. Transliterasi penuh tidak diisi karena belum diaudit.
+
+        Grading: Shahih, Imam al-Bukhari (dicantumkan dalam Shahih-nya). Status source_verified menandai pemeriksaan koordinat, matn, dan grading yang dirujuk; bukan autentikasi sanad independen atau tahqiq edisi cetak.
+    }
+}
