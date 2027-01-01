@@ -3,21 +3,11 @@ import soul.alignment.foundation.entity-types.malaikat-background-service.*
 import soul.revelation.quran.66.6 as ayat-malaikat-taat
 
 artifact malaikat-background-service {
-    title "Malaikat — Immutable Background Service"
+    title "Malaikat — Background Service"
     cites [ayat-malaikat-taat]
     passages [
+        revelation-qs-at-tahrim-66-6,
         synthesis-karakteristik-malaikat,
-        prose {
-            | Karakteristik                        | Arsitektural Equivalent                            |
-            | ------------------------------------ | -------------------------------------------------- |
-            | Tidak punya free will                | Hard-coded logic, no runtime parameter override    |
-            | Selalu taat                          | Deterministic execution, zero deviation            |
-            | Tidak diuji                          | Not a user node, a system service                  |
-            | Meneruskan Command                   | Message broker / relay service                     |
-            | Tidak punya nafs                     | No legacy firmware, no ego layer                   |
-            | Network Firewall & Automatic Logging | IDS/IPS — monitor Dunya, log amal, block intrusion |
-        },
-        analogy-malaikat-service,
-        revelation-qs-at-tahrim-66-6
+        analogy-malaikat-service
     ]
 }

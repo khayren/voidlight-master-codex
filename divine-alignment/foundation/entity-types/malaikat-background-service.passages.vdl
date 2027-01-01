@@ -1,27 +1,38 @@
 package soul.alignment.foundation.entity-types.malaikat-background-service
 import soul.revelation.quran.66.6 as ayat-malaikat-taat
 
-synthesis synthesis-karakteristik-malaikat {
+revelation revelation-qs-at-tahrim-66-6 {
+    cites [ayat-malaikat-taat]
     body {
-        — Karakteristik teologis: tidak punya free will, selalu taat, tidak diuji, tidak punya nafs.
+        > penjaganya malaikat-malaikat yang kasar, dan keras, yang tidak durhaka kepada apa yang Allah perintahkan kepada mereka dan selalu mengerjakan apa yang diperintahkan.
+
+        (QS. At-Tahrim [66]:6, kutipan bagian ayat tentang malaikat penjaga neraka.)
+    }
+}
+
+synthesis synthesis-karakteristik-malaikat {
+    cites [ayat-malaikat-taat]
+    body {
+        QS. At-Tahrim [66]:6 menggambarkan ketaatan malaikat penjaga neraka dalam pelaksanaan perintah Allah. DA memakai tema ketaatan dan pelaksanaan tugas untuk membedakan fokus pembahasan malaikat dari proses koreksi orientasi manusia.
+
+        Ayat tersebut tidak menyatakan ketiadaan iradah, nafs, qalb, atau niyyah malaikat, maupun status pengujian mereka secara umum. DA tidak menyimpulkan karakteristik batin atau mekanisme kehendak malaikat hanya dari ketaatan yang disebut dalam ayat. Malaikat tetap makhluk yang bergantung kepada Allah, bukan bagian dari Dzat atau infrastruktur yang dibutuhkan Allah.
     }
 }
 
 analogy analogy-malaikat-service {
     body {
-        Malaikat adalah *infrastructure service* — kayak DNS server, load balancer, atau message queue worker. Mereka process Command, forward ke target, tapi gak punya "user account" sendiri. Gak ada Iradah, gak ada Nafs, gak ada Qalb yang perlu di-maintain. Malaikat tidak perlu kasb-based navigation (per 0.6) karena mereka tidak punya niyyah (per 0.7) dan tidak punya kapasitas untuk drift — mereka adalah wujud mumkin (per 0.1) dengan hard-coded config.
+        Background service mengilustrasikan peran pelaksanaan tugas, berbeda dari user node yang menjadi fokus pembahasan keputusan dan koreksi diri. Metafora ini menyoroti ketaatan, bukan menyamakan malaikat dengan program deterministik, benda mati, atau perangkat otomatis.
+
+        Istilah worker, relay, dan service bukan deskripsi mekanisme pelaksanaan perintah Allah. DA tidak menetapkan arsitektur komunikasi, firewall ghaib, status internal, atau ketidakmampuan malaikat untuk memilih berdasarkan analogi ini.
     }
 }
 
-revelation revelation-qs-at-tahrim-66-6 {
-    cites [ayat-malaikat-taat]
+audit_note editorial-malaikat-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
     body {
-        QS. At-Tahrim [66]:6 — (kutipan dari ayat yang lebih panjang)
-        > *"...lā ya'ṣūna Allāha mā amarahum wa yaf'alūna mā yu'marūn"*
-        > *(...malaikat-malaikat itu tidak melanggar perintah yang diberikan Allah kepada mereka dan mereka mengerjakan apa yang diperintahkan).*
-        >
-        > [Catatan audit 2026-11-15: kutipan sebelumnya memuat tambahan lafaz "alladhīna hum min 'ibadihī" yang TIDAK terdapat dalam ayat (AYAT_SALAH_KUTIP, auditor batch 3 via dalil-fetch.py) — frasa tersebut dihapus; teks Arab ayat lengkap terverifikasi di module dalil/quran/66/6.vdl.]
-        >
-        > **Tafsir Ibnu Katsir:** Ayat lengkap QS. At-Tahrim [66]:6 berbunyi: *"Hai orang-orang yang beriman, peliharalah dirimu dan keluargamu dari api neraka yang bahan bakarnya adalah manusia dan batu, penjaganya adalah malaikat-malaikat yang kasar, keras, yang tidak melanggar perintah yang diberikan Allah kepada mereka dan mereka mengerjakan apa yang diperintahkan."* Ibnu Katsir menjelaskan bahwa ayat ini menggambarkan karakteristik fundamental malaikat: mereka tidak melanggar perintah Allah sedikit pun dan selalu melaksanakan apa yang diperintahkan. Ini menunjukkan bahwa malaikat adalah makhluk yang sempurna ketundukannya kepada Allah, tidak punya kemampuan untuk berbuat maksiat, tidak punya nafsu yang mengganggu, dan tidak pernah menyimpang dari perintah Allah. Sifat inilah yang membedakan malaikat dari manusia dan jin — manusia dan jin punya pilihan (bisa taat, bisa maksiat), sedangkan malaikat hanya taat. [Catatan audit 2026-11-15: rumusan "tidak punya free will, tidak diuji, tidak punya nafs" pada bagian lain passage ini adalah konstruksi dokumen di atas tema ketaatan ayat, bukan pernyataan lafaz ayat atau tafsir; penanganan auditor batch 3: klaim kapasitas batin malaikat memerlukan dalil tersendiri bila dipertahankan untuk publikasi.]
+        Audit 2026-11-15 (AYAT_SALAH_KUTIP, batch 3) mencatat tambahan lama alladhīna hum min 'ibadihī tidak terdapat dalam 66:6; kutipan sekarang mengikuti substring terjemahan registry. Audit meminta dalil tersendiri untuk klaim kapasitas batin malaikat.
+
+        Versi lama mengatribusikan uraian ketaatan sempurna, ketidakmampuan maksiat, ketiadaan nafs, serta perbedaan pilihan jin dan manusia kepada Ibnu Katsir tanpa rujukan edisi spesifik. Klaim tidak punya free will, tidak diuji, tidak punya nafs/qalb/niyyah, zero deviation, hard-coded config serta DNS, network firewall, automatic logging dan intrusion blocking tidak ditetapkan oleh kutipan 66:6. Tidak digunakan sebagai fakta atau spesifikasi mekanisme ghaib. Pembahasan tugas malaikat lain memerlukan rujukan masing-masing.
     }
 }

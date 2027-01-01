@@ -1,0 +1,20 @@
+package soul.alignment.foundation.entity-types
+import soul.revelation.quran.51.56 as ayat-tujuan-ibadah
+
+revelation revelation-qs-adz-dzariyat-51-56 {
+    cites [ayat-tujuan-ibadah]
+    body {
+        > Aku tidak menciptakan jin dan manusia melainkan agar mereka beribadah kepada-Ku.
+
+        (QS. Adz-Dzariyat [51]:56.)
+    }
+}
+
+synthesis synthesis-entity-role-boundary {
+    cites [ayat-tujuan-ibadah]
+    body {
+        DA berangkat dari ketergantungan seluruh Wujud Mumkin kepada Allah dan memusatkan pembahasan penghambaan pada manusia, dengan jin sebagai subjek penghambaan lain yang disebut dalam QS. Adz-Dzariyat [51]:56.
+
+        Node roles mengelompokkan fokus pembahasan dalam model, bukan keseluruhan hakikat, nilai, atau kedudukan setiap makhluk di hadapan Allah. Peran user dan non-user bukan pembagian antara makhluk yang berharga dan tidak berharga. Istilah komputasional tidak menetapkan kemampuan ghaib, susunan batin, status hisab, atau ukuran spiritualitas sebuah entitas.
+    }
+}

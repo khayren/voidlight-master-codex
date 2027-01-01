@@ -2,6 +2,22 @@ package soul.alignment.foundation.entity-types.hewan-alam-non-user-node
 
 synthesis synthesis-instinct-only {
     body {
-        Instinct only. Gak punya Iradah, gak punya Qalb yang perlu maintenance. Hewan dan alam beroperasi sebagai wujud mumkin (per 0.1) tanpa kapasitas untuk kasb (per 0.6) — mereka disustain (per 0.2) tapi tidak dihisab. Mereka adalah *environment objects* — tidak punya alignment state yang berkembang. Alam beroperasi sesuai Qadar (fixed rules) tanpa kapasitas untuk memilih alignment atau drift.
+        Hewan dan alam termasuk ciptaan yang bergantung kepada Allah. Dalam DA, non-user node berarti tidak menjadi subjek utama model koreksi orientasi manusia; istilah ini menetapkan ruang lingkup model, bukan nilai atau hakikat makhluk tersebut.
+
+        DA tidak menyimpulkan bahwa hewan dan alam tidak memiliki kehendak, kesadaran, qalb, bentuk penghambaan, kasb, atau pertanggungjawaban hanya karena perannya tidak dimodelkan seperti manusia. Status dan kapasitas spesifik setiap jenis makhluk memerlukan dasar kajian tersendiri. Tidak dimasukkan ke dalam model bukan berarti suatu realitas tidak ada.
+    }
+}
+
+analogy analogy-non-user-node {
+    body {
+        Non-user node mengilustrasikan unsur ciptaan yang berhubungan dengan pengalaman dan tindakan manusia tetapi bukan fokus model keputusan manusia. Analogi tidak menyamakan hewan atau alam dengan objek perangkat lunak yang tidak bernilai, atau sekadar sarana untuk kepentingan manusia.
+    }
+}
+
+audit_note editorial-non-user-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Versi lama menyatakan instinct only, tidak memiliki iradah dan qalb, tidak mempunyai kapasitas kasb, tidak dihisab, dan tidak mempunyai alignment state. Passage tidak menyertakan rujukan yang menetapkan klaim-klaim tersebut. Revisi membatasi label non-user node pada ruang lingkup DA dan tidak menyimpulkan status hisab atau sifat batin makhluk. Kajian sumber terpisah diperlukan apabila kapasitas atau pertanggungjawaban hewan dan alam dibahas lebih lanjut.
     }
 }

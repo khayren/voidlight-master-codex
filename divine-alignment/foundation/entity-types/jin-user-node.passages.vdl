@@ -2,38 +2,74 @@ package soul.alignment.foundation.entity-types.jin-user-node
 import soul.revelation.hadith.bukhari.773 as hadits-jin-mendengar
 import soul.revelation.quran.2.102 as ayat-sihir-babil
 import soul.revelation.quran.72.1 as ayat-jin-mendengar
+import soul.revelation.quran.51.56 as ayat-tujuan-ibadah
+
+revelation revelation-qs-al-jinn-72-1 {
+    cites [ayat-jin-mendengar, hadits-jin-mendengar]
+    body {
+        > Katakanlah (Muhammad), "Telah diwahyukan kepadaku bahwa sekumpulan jin telah mendengarkan (bacaan)," lalu mereka berkata, "Kami telah mendengarkan bacaan yang menakjubkan (Alquran),
+
+        (QS. Al-Jinn [72]:1; terjemahan registry berlanjut ke ayat berikutnya.)
+    }
+}
+
+revelation revelation-hadits-bukhari-773 {
+    cites [hadits-jin-mendengar]
+    body {
+        Ringkasan riwayat dalam registry:
+
+        > Nabi berangkat bersama sejumlah sahabat menuju pasar Ukaz; setan-setan dihalangi dari berita langit dan dilempari nyala api. Sebagian yang menuju Tihamah menemukan Nabi di Nakhlah sedang menunaikan salat Subuh bersama para sahabat; mereka mendengarkan Al-Qur'an dan menyatakan bahwa itulah yang menghalangi mereka dari berita langit. Setelah kembali, mereka menyampaikan bahwa mereka telah mendengar bacaan menakjubkan yang membimbing ke jalan benar, lalu beriman dan tidak mempersekutukan Tuhan. Allah mewahyukan kepada Nabi perkataan para jin itu.
+
+        (HR. Bukhari no. 773, Kitab al-Adhan, dari Abdullah bin Abbas.)
+    }
+}
+
+revelation revelation-qs-al-baqarah-2-102 {
+    cites [ayat-sihir-babil]
+    body {
+        > Mereka tidak akan dapat mencelakakan seseorang dengan sihirnya kecuali dengan izin Allah.
+
+        (QS. Al-Baqarah [2]:102, kutipan bagian ayat tentang sihir.)
+    }
+}
 
 synthesis synthesis-karakteristik-jin {
+    cites [ayat-tujuan-ibadah, ayat-jin-mendengar, hadits-jin-mendengar]
     body {
-        — Karakteristik teologis: punya free will, diuji, punya nafs, bisa taat atau rebel.
+        QS. Adz-Dzariyat [51]:56 menyebut tujuan penghambaan bagi jin dan manusia. QS. Al-Jinn [72]:1 dan riwayat Bukhari no. 773 menggambarkan jin mendengarkan Al-Qur'an; riwayat tersebut juga memuat respons iman. DA memodelkan jin sebagai parallel user node berdasarkan kesamaan fokus penghambaan dan adanya respons terhadap petunjuk, bukan berdasarkan asumsi bahwa hakikat dan seluruh kapasitasnya identik dengan manusia.
+
+        DA memandang agensi dalam lingkup ketergantungan makhluk kepada Allah. Ia tidak mengharuskan jin mempunyai susunan ruh, qalb, aql, nafs, niyyah, atau tahapan alignment yang persis sama dengan manusia. Konsep vessel dan perbedaan kemampuan tidak menetapkan karakteristik biologis, ruang-waktu, maupun mekanisme persepsi mereka.
+    }
+}
+
+synthesis synthesis-jin-read-malakut {
+    cites [ayat-sihir-babil, ayat-jin-mendengar, hadits-jin-mendengar]
+    body {
+        Riwayat jin mendengarkan Al-Qur'an tidak menetapkan akses baca bebas ke Malakut; riwayat Bukhari no. 773 justru menyebut penghalangan berita langit. QS. Al-Baqarah [2]:102 menyatakan keterbatasan mudarat sihir oleh izin Allah, bukan spesifikasi akses tulis jin ke Dunya atau syarat adanya kolaborator manusia.
+
+        Perbedaan domain persepsi dan interaksi tetap dapat dibahas sebagai pertanyaan konseptual dalam DA. Namun, read access, write access, dan injection tidak boleh dipakai sebagai kesimpulan faktual dari dalil ini. Model tidak menetapkan bahwa gangguan yang dialami manusia merupakan aktivitas jin hanya karena tidak dipahami penyebabnya. Threat Model perlu membedakan rujukan wahyu, hipotesis interpretatif, dan proses evaluasi penyebab yang dapat diperiksa.
     }
 }
 
 analogy analogy-jin-node-stack {
     body {
-        ```
-        Jin Node:   Ruh → Niyyah → Qalb → Aql ↔ Nafs → Qada → Qadar → Jasad (Smoke/Fire-Vessel)
-        Human Node: Ruh → Niyyah → Qalb → Aql ↔ Nafs → Qada → Qadar → Jasad (Bio-Vessel)
-        ```
+        | Peran dalam model | Fokus |
+        |---|---|
+        | Jin — Parallel User Node | Subjek penghambaan lain yang disebut dalam wahyu |
+        | Manusia — Primary User Node | Fokus utama pembahasan DA atas pilihan, kasb, muhasabah, dan inabah |
+
+        Peer atau parallel mengilustrasikan kesamaan orientasi penghambaan, bukan kesamaan node stack, hak akses, sensor package, atau protokol komunikasi. Istilah read dan write dapat menggambarkan kategori pertanyaan tentang persepsi serta interaksi, tetapi bukan izin operasional yang diketahui berlaku pada makhluk ghaib.
     }
 }
 
-synthesis synthesis-jin-read-malakut {
-    cites [ayat-sihir-babil, ayat-jin-mendengar]
+audit_note editorial-jin-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
     body {
-        — Jin punya Read Access ke Malakut dan tidak bisa write Dunya langsung (turunan dari QS. Al-Baqarah [2]:102 dan QS. Al-Jinn [72]:1). Tidak ada dalil tunggal yang eksplisit; konsep ini disintesis dari keterbatasan Jin berinteraksi dengan Dunya. Lihat Section 8.3.
-    }
-}
+        Audit 2026-10-26 menghapus detail dari Nashibin karena tidak terdapat dalam riwayat Bukhari 773 dan at-Tirmidzi 3323; catatan lama menyebut kemungkinan kontaminasi dari tafsir tentang dua jin bernama Nasibain. Audit v5.0.5 mengoreksi shalat Tahajud malam menjadi shalat Subuh. Registry Bukhari 773 mencatat verified historis (SAHIH_TERVERIFIKASI HIGH), edisi cetak Fuad Abdul Baqi belum dicek langsung. Riwayat dipisahkan dari ayat dan kutipan ditampilkan sebagai ringkasan registry, bukan terjemahan literal matn. Atribusi tafsir Ibnu Katsir dan riwayat at-Tirmidzi 3323 belum diberi sumber primer spesifik pada passage ini.
 
-revelation revelation-qs-al-jinn-72-1 {
-    cites [ayat-jin-mendengar, hadits-jin-mendengar]
-    body {
-        QS. Al-Jinn [72]:1 —
-        > *"Qul ūḥiya ilayya annahu istama'a nafarun minal-jinni fa-qālū innā sami'nā Qur'ānan 'ajabā"*
-        > *(Katakanlah (hai Muhammad): 'Telah diwahyukan kepadaku bahwa sesungguhnya satu rombongan jin telah mendengar (Al-Qur'an), lalu mereka berkata: Sesungguhnya kami telah mendengar Al-Qur'an yang menakjubkan.')*
-        >
-        > **Tafsir Ibnu Katsir:** Surat Al-Jinn dinamai demikian karena berkisah tentang peristiwa istimak (mendengarkan) sekelompok jin terhadap bacaan Al-Qur'an yang dibacakan oleh Nabi Muhammad shallallahu 'alaihi wa sallam. Ibnu Katsir menjelaskan bahwa peristiwa ini terjadi ketika Nabi Muhammad sedang membaca Al-Qur'an dalam shalatnya, dan sekelompok jin yang sedang lewat mendengarkannya. Jin-jin tersebut terkejut dan takjub dengan keagungan Al-Qur'an, lalu mereka beriman dan kembali kepada kaumnya sebagai pemberi peringatan (nadzir).
-        >
-        > **Asbabun Nuzul:** Menurut riwayat yang shahih (HR. Bukhari no. 773, at-Tirmidzi no. 3323, dari Ibnu Abbas), sekelompok jin mendengar Nabi Muhammad shallallahu 'alaihi wa sallam membaca Al-Qur'an ketika beliau sedang shalat Subuh bersama para sahabat. [Catatan audit 2026-10-26: detail "dari Nashibin" tidak ada pada teks kedua riwayat — dihapus; riwayat tafsir menyebut dua jin bernama "Nasibain" (nama orang, bukan kota), kemungkinan sumber kontaminasi (audit ronde 3).] [Catatan audit v5.0.5: versi sebelumnya menyebut shalat Tahajud di waktu malam — riwayat shahih menyebut shalat Subuh.] Mereka berhenti dan mendengarkan bacaan tersebut, lalu beriman dan kembali kepada kaumnya untuk menyampaikan ajaran Islam.
+        Klaim versi lama bahwa jin mempunyai akses read Malakut tetapi tidak dapat write Dunya tanpa kolaborator, mempunyai stack ruh/niyyah/qalb/aql/nafs/qada/qadar/jasad yang sama dengan manusia, serta legacy firmware dan konfigurasi smoke/fire vessel tidak dibuktikan oleh ketiga rujukan lama. Tidak dipertahankan sebagai fakta. Rujukan lama ke Section 8.3 dihapus dari reading flow karena klaim mekanismenya memerlukan evaluasi pada migrasi Threat Model.
+
+        QA follow-up: periksa seluruh penggunaan read/write access, direct injection, collaborator, dan kesamaan kapasitas jin/manusia dalam DA dan Human OS. Dasar sumber untuk karakteristik jin lainnya memerlukan kajian tersendiri.
     }
 }

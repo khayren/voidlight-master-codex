@@ -1,8 +1,14 @@
 package soul.alignment.foundation
 import soul.alignment.foundation.entity-types.*
+import soul.revelation.quran.51.56 as ayat-tujuan-ibadah
 
 artifact entity-types {
     title "ENTITY TYPES — DIFFERENT NODE ROLES IN ALIGNMENT NETWORK"
+    cites [ayat-tujuan-ibadah]
+    passages [
+        revelation-qs-adz-dzariyat-51-56,
+        synthesis-entity-role-boundary
+    ]
     includes [
         malaikat-background-service,
         jin-user-node,

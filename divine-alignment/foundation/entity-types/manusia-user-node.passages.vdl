@@ -1,31 +1,58 @@
 package soul.alignment.foundation.entity-types.manusia-user-node
 import soul.revelation.quran.30.30 as ayat-fitrah
-
-synthesis synthesis-karakteristik-arsitektural-equivalent {
-    body {
-        | Karakteristik | Arsitektural Equivalent |
-        |---|---|
-        | Bio-vessel | Hardware fisik dengan bandwidth terbatas dan filter tebal |
-        | 5 indra | Heavy filter, spatial & time-bound — mengurangi signal clarity |
-        | Punya Iradah | Free will — capacity untuk memilih alignment atau drift |
-        | Training mode | Dunya adalah environment untuk calibrate alignment engine |
-        | Vulnerable | Bisa di-influence langsung oleh Jin (external signal injection) |
-    }
-}
+import soul.revelation.quran.51.56 as ayat-tujuan-ibadah
 
 revelation revelation-qs-ar-rum-30-30 {
     cites [ayat-fitrah]
     body {
-        QS. Ar-Rum [30]:30 —
-        > *"Fa-aqim wajhaka li-d-dīni ḥanīfā, fiṭrata Allāhi allatī faṭaran-nāsa 'alayhā, lā tabdīla li-khalqi Allāh"*
-        > *(Maka hadapkanlah wajahmu dengan lurus ke agama (Islam); (tetaplah di atas) fitrah Allah yang telah menciptakan manusia menurut fitrah itu. Tidak ada perubahan pada ciptaan Allah).*
-        >
-        > **Tafsir Ibnu Katsir:** Ibnu Katsir menjelaskan bahwa ayat ini memerintahkan Nabi Muhammad shallallahu 'alaihi wa sallam — dan oleh extension seluruh umat Islam — untuk menghadapkan wajah kepada agama yang lurus (hanif), yaitu Islam. Kemudian Allah menjelaskan bahwa agama ini adalah "fiṭrata Allāhi" — fitrah Allah, yaitu agama yang telah Allah ciptakan manusia di atasnya sejak lahir. Ibnu Katsir mengutip hadits shahih dari Abu Hurairah: *"Tiap-tiap anak itu dilahirkan dalam keadaan fitrah, kemudian kedua orang tuanyalah yang menjadikannya Yahudi, Nasrani, atau Majusi."* (HR. Muslim). Ini berarti setiap manusia dilahirkan dengan kecenderungan alami untuk mengenal dan menyembah Allah. Fitrah adalah konfigurasi bawaan yang meletakkan dalam diri manusia kesadaran akan adanya Pencipta.
+        Kutipan terjemahan kerja dari registry (pemeriksaan sumber independen masih terbuka):
+
+        > Maka hadapkanlah wajahmu dengan lurus kepada agama Allah; (tetaplah dengan) fitrah Allah yang telah menciptakan manusia menurut fitrah itu. Tidak ada perubahan pada fitrah Allah.
+
+        (QS. Ar-Rum [30]:30, kutipan sebagian ayat.)
+    }
+}
+
+synthesis synthesis-karakteristik-arsitektural-equivalent {
+    cites [ayat-tujuan-ibadah, ayat-fitrah]
+    body {
+        Manusia disebut primary user node karena menjadi subjek utama refleksi dan koreksi orientasi dalam DA, bukan karena framework menetapkan keunggulan ontologis manusia terhadap seluruh makhluk lain.
+
+        Ketergantungan manusia kepada Allah senantiasa berlaku. Dalam model DA, manusia mempertimbangkan kondisi kehidupannya, niyyah dan kasb, serta melakukan muhasabah dan inabah tanpa mengklaim kendali independen atas ketetapan Allah. Tujuan penghambaan adalah Allah; proses koreksi diri tidak dijadikan kompetisi untuk memperoleh derajat spiritual.
+
+        Pengalaman material, keterbatasan indra dan pengetahuan, serta kecenderungan manusia dapat menjadi bagian dari pembahasan orientasi. DA tidak menganggap setiap keterbatasan sebagai filter ilahi atau bukti adanya intervensi ghaib.
     }
 }
 
 synthesis synthesis-fitrah-default {
+    cites [ayat-fitrah]
     body {
-        — Fitrah adalah *default alignment configuration* — hardware manusia sudah pre-configured untuk recognize Allah sebagai Source. Tapi Nafs (legacy firmware) dan Dunya (thick filter) bisa mengoverride fitrah kalau tidak di-maintain. Origin record: Mitsaq Alast (0.8) — fitrah adalah persistensi record handshake, bukan config arbitrer.
+        DA membaca fitrah sebagai dasar konseptual untuk refleksi orientasi manusia kepada Allah. Hubungan fitrah, Mitsaq, dan dhikr mengikuti batas pada Axiom Zero: hubungan tersebut merupakan sintesis konseptual, bukan klaim penyimpanan data, signature, handshake record, atau mekanisme memori yang diwariskan.
+
+        Nafs dan pengalaman hidup dapat dibicarakan dalam refleksi atas menguat atau melemahnya orientasi, tetapi DA tidak menyatakan bahwa fitrah dapat dihapus, ditulis ulang, atau di-override seperti firmware. Kesadaran dan orientasi manusia dapat dikoreksi melalui muhasabah dan inabah, tanpa menyamakan keadaan batin dengan konfigurasi yang dapat diukur secara otomatis.
+    }
+}
+
+analogy analogy-human-node-role {
+    body {
+        | Aspek yang dimodelkan | Metafora teknis |
+        |---|---|
+        | Keterbatasan tubuh, indra, dan pengetahuan | Batas antarmuka dan pengamatan |
+        | Pertimbangan dan pilihan | Decision process |
+        | Perbuatan dan konsekuensi | Execution path |
+        | Muhasabah dan inabah | Feedback dan koreksi orientasi |
+        | Fitrah | Default orientation sebagai metafora konseptual |
+
+        Training mode mengilustrasikan proses belajar dan memperbaiki orientasi manusia sepanjang hidup. Metafora bukan penjelasan tujuan penciptaan yang menggantikan penghambaan kepada Allah, bukan mekanisme yang memastikan alignment, dan bukan model penilaian manusia oleh orang lain.
+    }
+}
+
+audit_note editorial-manusia-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Registry QS. Ar-Rum 30:30 memakai sanad_status verified, namun audit format-draft-2026-11-14 mewajibkan sanad-auditor serta pembandingan mushaf dan terjemahan resmi sebelum final. Status ini tetap terbuka. Kutipan mengikuti substring terjemahan kerja dalam registry, bukan hasil verifikasi independen baru.
+
+        Atribusi tafsir Ibnu Katsir dan hadits fitrah dari Abu Hurairah (HR. Muslim) pada versi lama belum dilengkapi koordinat atau referensi edisi di passage. Klaim manusia satu-satunya entitas dengan kombinasi tertentu, indra sebagai heavy filter, direct injection jin, fitrah sebagai hardware pre-configured dan persistensi record Mitsaq serta override oleh nafs tidak dipertahankan sebagai klaim faktual. Hubungan konseptual mengikuti editorial Axiom Zero. Migrasi downstream harus menghapus inkonsistensi storage/handshake.
     }
 }
