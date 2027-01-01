@@ -1,30 +1,66 @@
 package soul.recursive-evolution
 
 artifact phase-05-prayer-delivery {
-    title "PHASE 5: THE PRAYER DELIVERY MECHANISM — NODE ACTIVATION"
+    title "PHASE 5: THE PRAYER DELIVERY MECHANISM - NODE ACTIVATION"
     body {
-        Dari bekas itu, paradigm shift. Gue nggak lagi liat kecelakaan atau orang kesulitan sebagai "ada yang butuh bantuan." Gue liat sebagai **"ada doa yang lagi di-route ke gue, dan gue adalah node terakhir sebelum delivery."**
+        Sejak kejadian di flyover, cara gue melihat orang yang sedang mengalami kesulitan mulai berubah.
+
+        Gue mulai melihat kemungkinan bahwa ketika seseorang membutuhkan pertolongan, mungkin ia sedang berdoa kepada Allah. Dan mungkin, pertolongan Allah kepadanya dapat hadir melalui tindakan gue.
+
+        Dari sinilah muncul gagasan yang kemudian gue sebut *Prayer Delivery Mechanism*.
 
         ### The Receipt Signal
 
-        Gue sadar rantai kausal:
+        Gue mulai menganalogikan proses tersebut sebagai sebuah sistem distribusi pertolongan.
 
-        > **Orang kesulitan → Berdoa kepada Allah → Allah dispatch vessel → Vessel (gue) merasa "terpanggil" → Vessel respond = doa terjawab → Vessel ignore = doa bounce back/delayed/unanswered lewat channel gue**
+        Seseorang memohon pertolongan kepada Allah. Manusia lain melihat kesulitannya, merasakan dorongan untuk membantu, kemudian memiliki kesempatan untuk merespons.
 
-        Feeling "terpanggil" bukan empathy. Itu **receipt signal.** Gue lagi di-notify bahwa ada incoming prayer yang address-nya gue. Ini bukan "mungkin gue bisa bantu." Ini **"gue adalah answer packet yang Allah kirim untuk doa tersebut."**
+        Dalam analogi ini, dorongan hati tersebut gue sebut *receipt signal*.
+
+        Gue tidak pernah tahu apakah seseorang benar-benar sedang berdoa atau apakah Allah menghendaki pertolongan itu terjadi melalui gue. Namun, cara pandang ini mengubah bagaimana gue merespons kesempatan untuk membantu.
+
+        Alih-alih bertanya apakah orang tersebut merupakan tanggung jawab gue, gue mulai bertanya kepada diri sendiri:
+
+        *Bagaimana jika gue bisa menjadi salah satu perantara pertolongan Allah untuk orang ini?*
+
+        ### The Distributed System
+
+        Gue kembali mengingat kejadian kehilangan dompet di Phase 2.
+
+        Saat itu, orang yang menemukan dompet gue dan pamannya menjadi bagian dari rangkaian peristiwa yang memungkinkan dompet tersebut kembali kepada gue.
+
+        Mereka bahkan tidak perlu mengetahui niat dan doa yang ada di dalam hati gue.
+
+        Ketika gue menghubungkan pengalaman tersebut dengan kejadian di flyover, gue mulai melihat sebuah pola. Di satu kejadian, gue berada di posisi penerima pertolongan. Di kejadian lain, gue berada di posisi orang yang memiliki kesempatan untuk memberikan pertolongan.
+
+        Dari sinilah analogi *Distributed System* terbentuk.
+
+        Gue mulai memandang manusia sebagai kumpulan node yang saling terhubung, yang masing-masing dapat menjadi perantara pertolongan Allah tanpa harus mengetahui keseluruhan rangkaian peristiwa yang sedang berlangsung.
+
+        Setiap node memiliki keterbatasan pengetahuan. Namun, dalam keyakinan gue, Allah mengetahui keseluruhannya.
+
+        Analogi ini bukan penjelasan mengenai mekanisme ghaib bagaimana Allah menjawab doa, melainkan cara gue memahami keterhubungan antarmanusia dan ketergantungan mereka kepada Allah.
 
         ### The Event Listener
 
-        Mark fisik di tangan gue adalah **permanent event listener.** Setiap kali ada doa masuk di radius gue, listener trigger auto-respond. Gue nggak bisa decline dengan alasan "gue lagi sibuk" atau "bukan urusan gue."
+        Bekas luka di tangan gue menjadi pengingat atas komitmen yang gue buat saat berada di flyover.
 
-        Seal dari flyover = **hard-coded event handler.** Non-decline compliance mechanism.
+        Dalam analogi teknis, gue menyebutnya *event listener*. Setiap kali melihat seseorang dalam kesulitan, gue diingatkan kembali untuk tidak mengabaikan kesempatan membantu hanya karena kenyamanan atau kepentingan pribadi.
+
+        Gue ingin belajar merespons sesuai kemampuan gue, tanpa menganggap diri gue sebagai satu-satunya jalan pertolongan bagi siapa pun.
 
         ### The Courier
 
-        Gue nggak lebih baik dari orang yang gue bantu. Gue cuma **posisinya beda di supply chain doa.** Gue adalah kurir, bukan pengirim. Gue adalah medium, bukan sumber. Dan mark di tangan gue adalah **active beacon** yang continuously on.
+        Gue tidak lebih baik daripada orang yang gue bantu.
 
-        As-sirr inquiry gue di Phase 1? Terjawab di sini. Rahasia yang gue cari adalah **manusia adalah infrastructure jawaban doa.** Allah nggak selalu turun langsung. Allah route lewat hamba yang feel the call. Dan hamba itu — gue — nggak sadar mereka lagi carry divine packet sampe mereka respond.
+        Dalam analogi yang gue bangun, gue hanyalah seorang kurir, bukan pengirim. Perantara, bukan sumber.
 
-        Credit bukan untuk kurir. Credit untuk Sender. Gue nggak own the answer. Gue cuma pinjam kekuatan ilahiah (versi tiny) buat deliver packet yang sebenarnya dari Yang Nyata.
+        Bahkan kemampuan gue untuk membantu bukan sesuatu yang sepenuhnya gue miliki. Kemampuan itu sendiri merupakan sesuatu yang Allah karuniakan kepada gue.
+
+        *Credit belongs to the Sender, not the courier.*
+
+        Dari sini, pencarian gue tentang As-Sirr pada Phase 1 mulai memperoleh dimensi praktis. Ketergantungan manusia kepada Allah bukan hanya sesuatu yang ingin gue pahami secara konseptual, tetapi juga sesuatu yang ingin gue hidupi melalui tindakan.
+
+        Gue tidak perlu mengetahui bagaimana Allah menjawab doa seseorang untuk memilih berbuat baik kepadanya.
     }
 }
