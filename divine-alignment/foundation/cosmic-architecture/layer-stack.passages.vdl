@@ -1,19 +1,26 @@
 package soul.alignment.foundation.cosmic-architecture.layer-stack
 
-analogy analogy-layer-spiritual-technical {
+synthesis synthesis-layer-dependency {
     body {
-        | Layer | Spiritual | Technical | Scope |
-        |---|---|---|---|
-        | **Source** | Allah (Al-Haqq) | Core System / Origin | Absolute, unbound, Independent — all signals originate here, nothing returns to modify it |
-        | **Infrastructure** | Alam Al-Amr | Message Queue / Event Bus | Command distribution, pre-manifestation — the protocol definition layer |
-        | **Domain** | Qadar | Immutable Rules / Fixed Checkpoints | Fixed at compile-time — node config per individual, berisi mubram (alignment milestones that cannot be altered) dan mu'allaq (conditional options) |
-        | **Application** | Qada | Runtime Execution / Realized Path | Personal runtime — alignment trajectory chosen via free will from mu'allaq options |
-        | **Presentation** | Dunya (Material) | Filtered UI / Frontend | User-facing, 3D spatial, time-bound — the thickest filter between node and Source signal |
+        Ketergantungan ontologis berlaku bagi seluruh Wujud Mumkin kepada Allah, bukan rantai kemandirian yang berhenti pada layer tertentu. Allah bukan Core System atau layer terbawah; Ia tidak menjadi unsur di dalam susunan makhluk. Kata Source dalam DA menunjuk pada ketergantungan eksistensial makhluk, bukan sumber signal yang terletak di suatu ruang.
+
+        DA membedakan sudut pembacaan atas perintah (Amr), takaran dan ketetapan (Qadar), terlaksananya ketetapan (Qada), dan pengalaman material (Dunya). Qadar dan Qada mengikuti konvensi operasional pada Core Philosophy; keduanya bukan alam atau lokasi tersendiri dan tidak membentuk batas bagi pengetahuan atau kehendak Allah.
+
+        Pembedaan tersebut membantu manusia memikirkan kondisi kehidupannya, tindakan, konsekuensi, serta orientasi penghambaan. Ia tidak menjelaskan saluran komunikasi Allah dengan makhluk, urutan penciptaan, atau mekanisme hubungan antaralam. Keterbatasan pengalaman manusia juga tidak berarti dunia material tidak nyata.
     }
 }
 
-synthesis synthesis-layer-dependency {
+analogy analogy-layer-spiritual-technical {
     body {
-        Setiap layer di atas *depends entirely* pada layer di bawahnya. Domain (Qadar) tidak bisa mengubah Source. Application (Qada) tidak bisa mengubah Domain. Presentation (Dunya) adalah layer paling terbatas — sebuah node di Dunya tidak pernah melihat "what truly exists" dalam ontological sense, tapi selalu menerima *filtered signal* yang bisa diproses untuk alignment atau drift.
+        Source adalah metafora untuk Allah sebagai pihak yang kepada-Nya seluruh makhluk bergantung. Ia bukan komponen teknis di dalam Layer Stack.
+
+        | Sudut Model | Istilah DA | Metafora Teknis | Fungsi dalam Model |
+        |---|---|---|---|
+        | Perintah | Alam Al-Amr | Protocol definition | Membantu membedakan pembahasan perintah dari pengalaman material |
+        | Ketetapan | Qadar | Constraints / conditional map | Memodelkan batas dan kemungkinan tindakan dari perspektif manusia |
+        | Pelaksanaan | Qada | Runtime / realized path | Mengilustrasikan perkara yang terlaksana dalam pengalaman makhluk |
+        | Pengalaman | Alam Mulk / Dunya | User interface | Mengilustrasikan batas persepsi dan pengalaman manusia |
+
+        Tabel ini tidak menyatakan bahwa setiap baris merupakan layer fisik atau metafisik yang saling mengirim signal secara berurutan. Protocol, constraints, runtime, dan interface hanya membantu pembacaan konseptual; tidak mendefinisikan cara Allah mengatur ciptaan.
     }
 }

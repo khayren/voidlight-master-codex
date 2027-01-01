@@ -4,7 +4,7 @@ import soul.alignment.foundation.cosmic-architecture.layer-stack.*
 artifact layer-stack {
     title "Layer Stack"
     passages [
-        analogy-layer-spiritual-technical,
-        synthesis-layer-dependency
+        synthesis-layer-dependency,
+        analogy-layer-spiritual-technical
     ]
 }

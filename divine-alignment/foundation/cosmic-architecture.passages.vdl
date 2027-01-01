@@ -1,19 +1,36 @@
 package soul.alignment.foundation.cosmic-architecture
 import soul.revelation.quran.21.33 as ayat-falak-masing
 
-synthesis synthesis-tiga-tier-alam {
-    body {
-        Tiga alam bukan tiga lantai gedung, tapi **tiga tier akses signal dari same Source** — dengan filter thickness yang berbeda-beda. Dunya adalah tier dengan filtering paling tebal. Alam Malakut adalah tier dengan filter lebih tipis. Alam Al-Amr adalah *command definition layer* sebelum signal di-render sama sekali.
-    }
-}
-
 revelation revelation-qs-al-anbiya-21-33 {
     cites [ayat-falak-masing]
     body {
-        QS. Al-Anbiya [21]:33 —
-        > *"Wa Huwa alladhī khalaqa allayla wan-nahāra wash-shamsa wal-qamara kullun fī falakin yasbaḥūn"*
-        > *(Dan Dialah yang menciptakan malam dan siang, matahari dan bulan, masing-masing beredar di dalam garis edarnya).*
-        >
-        > **Tafsir Ibnu Katsir:** Ayat ini menegaskan keesaan Allah dalam penciptaan dan pengaturan alam semesta. Allah-lah yang menciptakan pergantian malam dan siang, kemudian menyebut matahari dan bulan — dua benda langit yang paling besar pengaruhnya terhadap kehidupan di bumi — dan menegaskan bahwa keduanya "kullun fī falakin yasbaḥūn," masing-masing beredar dalam garis edar (falak) yang telah ditetapkan. Kata "yasbaḥūn" (berenang) menggambarkan pergerakan yang teratur, terarah, dan tunduk pada hukum-hukum yang telah ditetapkan oleh Allah. Ayat ini menunjukkan ketertiban kosmik yang menegaskan kekuasaan, kebijaksanaan, dan ilmu Allah yang sempurna dalam mengatur alam semesta.
+        > Dan Dialah yang telah menciptakan malam dan siang, matahari dan bulan. Masing-masing beredar pada garis edarnya.
+
+        (QS. Al-Anbiya [21]:33.)
+    }
+}
+
+synthesis synthesis-tiga-tier-alam {
+    cites [ayat-falak-masing]
+    body {
+        QS. Al-Anbiya [21]:33 menyebut penciptaan malam, siang, matahari, dan bulan serta keteraturan peredarannya. DA memakai ayat ini sebagai rujukan tema keteraturan ciptaan, bukan sebagai dalil pembagian alam menjadi tiga tier.
+
+        **Multi-Tier Signal Network** merupakan model konseptual DA untuk membicarakan ketergantungan makhluk kepada Allah dan keterbatasan manusia dalam memahami realitas ciptaan. Model membedakan Alam Al-Amr, Alam Malakut, dan Alam Mulk (Dunya) sebagai sudut pembacaan atas perintah, perkara ghaib, dan pengalaman material. Ia bukan peta lengkap alam semesta, pembagian ontologis yang ditetapkan wahyu, atau tiga lokasi bertingkat.
+
+        Sesuai Axiom Zero, Allah (Wujud Wajib) tidak termasuk dalam sistem Wujud Mumkin dan bukan komponen yang menempati posisi ruang tertentu. Seluruh makhluk senantiasa bergantung kepada Allah. Ketergantungan tersebut tidak berarti Dzat Allah menyebar, berpindah, atau mengalir melalui ciptaan. Manifestasi dalam model merujuk pada akibat atau efek Af'al Allah pada makhluk, bukan manifestasi Dzat-Nya.
+
+        Signal, network, dan filtering adalah bahasa analogi untuk menjelaskan keteraturan, relasi konseptual, serta batas persepsi makhluk. Ketiganya tidak menunjuk pada medium fisik atau metafisik yang membawa zat, energi, atau bagian dari Allah. Perbedaan tier bukan ukuran jarak kepada Dzat Allah ataupun superioritas spiritual makhluk.
+    }
+}
+
+audit_note editorial-cosmic-2027-01-01 {
+    auditor "Owner-approved editorial revision (not independent sanad verification)"
+    date "2027-01-01"
+    body {
+        Kutipan QS. Al-Anbiya [21]:33 dan QS. Al-Isra [17]:85 mengikuti terjemahan registry. Audit registry 2026-11-15 atas 21:33 menyatakan atribusi tafsir kepada Ibnu Katsir belum terverifikasi dan model tiga tier tidak dinyatakan sumber. Uraian lama yang dinisbatkan kepada Ibnu Katsir membahas penciptaan dan peredaran matahari serta bulan sebagai keteraturan kosmik yang menunjukkan kekuasaan, kebijaksanaan, dan ilmu Allah; sumber edisi dan kutipan tidak ditunjukkan. Uraian tersebut tidak diulang sebagai tafsir terverifikasi. Audit registry 17:85 memisahkan klasifikasi ontologis ruh dalam framework dari tafsir Al-Muyassar.
+
+        Versi lama menggambarkan Allah sebagai Core System, Alam Al-Amr sebagai Message Queue / Event Bus atau command definition sebelum manifestasi, Qadar sebagai compile-time domain, Qada sebagai runtime application, dan Dunya sebagai filtered UI. Revisi mempertahankan metafora jaringan, constraint, runtime, dan antarmuka sebagai alat pedagogis, tidak sebagai urutan kausal, lokasi Allah, atau infrastruktur mekanisme ilahi. Konvensi Qada dan Qadar mengikuti editorial Lauhul Mahfuzh as Alignment Map.
+
+        Versi lama juga mengaitkan Alam Al-Amr dengan tidak adanya spatial, temporal, dan ego filter; Alam Malakut dengan non-spatial, time-agnostic, reduced ego filter serta malaikat, jin, dan arwah; Alam Mulk dengan 3D spatial, time-bound, heavy ego filter serta manusia, hewan, dan alam. Belum ada dasar yang cukup dalam rujukan kedua passage untuk memverifikasi klasifikasi dan atribut tersebut. Revisi tidak menetapkannya sebagai karakteristik faktual atau ranking spiritual. Tinjau klasifikasi entitas dan penggunaan metafora signal/filter pada bagian downstream agar konsisten dengan batas ini.
     }
 }

@@ -1,11 +1,34 @@
 package soul.alignment.foundation.cosmic-architecture.parallel-tiers
+import soul.revelation.quran.17.85 as ayat-ruh-amr
+
+revelation revelation-qs-al-isra-17-85 {
+    cites [ayat-ruh-amr]
+    body {
+        > Dan mereka bertanya kepadamu (Muhammad) tentang roh. Katakanlah, "Roh itu termasuk urusan Tuhanku, sedangkan kamu diberi pengetahuan hanya sedikit."
+
+        (QS. Al-Isra [17]:85.)
+    }
+}
+
+synthesis synthesis-parallel-tier-boundaries {
+    cites [ayat-ruh-amr]
+    body {
+        QS. Al-Isra [17]:85 mengaitkan ruh dengan urusan Tuhan dan menyatakan keterbatasan pengetahuan manusia. DA menjadikannya rujukan bagi kehati-hatian dalam memodelkan perkara ghaib, bukan dalil bagi konfigurasi ruang, waktu, atau ego pada masing-masing alam.
+
+        Same Source dalam DA merujuk pada kesamaan ketergantungan seluruh makhluk kepada Allah; different filters menggambarkan keterbatasan pemahaman dan persepsi dari perspektif manusia. Perbedaan cara membicarakan suatu domain tidak berarti Allah lebih hadir pada satu alam dibandingkan alam lain.
+
+        Model tidak menetapkan malaikat, jin, atau arwah sebagai satu kelas dengan sifat ruang-waktu atau ego yang seragam. Klasifikasi dan sifat entitas memerlukan dasar pembahasan tersendiri. Keterbatasan persepsi manusia terhadap ghaib tidak memberi dasar untuk menaksir tingkat persepsi makhluk ghaib atau kedekatan spiritualnya kepada Allah.
+    }
+}
 
 analogy analogy-tier-filter {
     body {
-        | Tier | Signal Manifestation | Filter Config | Entities |
-        |---|---|---|---|
-        | **Alam Al-Amr** | Pure Command / Signal Definition | No spatial filter, no temporal filter, no ego filter | — |
-        | **Alam Malakut** | Spiritual Signal | Non-spatial, time-agnostic, reduced ego filter | Malaikat, Jin, Arwah |
-        | **Alam Mulk / Dunya** | Physical Signal | 3D spatial filter, time-bound, heavy ego filter | Manusia, Hewan, Alam |
+        | Tier konseptual | Fokus Pembacaan | Metafora Filter |
+        |---|---|---|
+        | **Alam Al-Amr** | Perintah dan urusan Allah dalam pembahasan ciptaan | Batas kemampuan model manusia menjelaskan perkara tersebut |
+        | **Alam Malakut** | Perkara ghaib dalam pembacaan DA | Batas pengamatan manusia terhadap ghaib |
+        | **Alam Mulk / Dunya** | Pengalaman dan dunia material | Keterbatasan indra, pengetahuan, serta konteks pengalaman manusia |
+
+        Filter thickness merupakan metafora keterbatasan pengetahuan, bukan besaran yang dapat diukur antaralam. Ego dapat memengaruhi cara manusia memahami dan merespons pengalamannya, tetapi bukan medium fisik yang menyaring Allah. Model tidak mendalilkan bahwa Alam Al-Amr atau Malakut bebas dari ruang dan waktu, atau bahwa seluruh penghuni suatu alam mempunyai tingkat ego tertentu.
     }
 }
