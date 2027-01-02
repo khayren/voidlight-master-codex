@@ -421,6 +421,12 @@ number_headings = true
 cites = "short"
 
 [[build.markdown]]
+root = "soul.recursive-evolution.phase-08-unlearning"
+output = "soul/recursive-evolution/phase-08-unlearning.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
 root = "soul.recursive-evolution.pattern-and-architecture"
 output = "soul/recursive-evolution/pattern-and-architecture.md"
 number_headings = true
