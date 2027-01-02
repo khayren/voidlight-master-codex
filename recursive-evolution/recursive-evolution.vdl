@@ -9,6 +9,7 @@ framework recursive-evolution {
         pre-phase-theological-stack,
         phase-01-as-sirr,
         phase-02-boot-sequence,
+        phase-02-discipline,
         phase-03-exact-sufficiency,
         phase-04-flyover-crucible,
         phase-05-prayer-delivery,

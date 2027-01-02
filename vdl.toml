@@ -385,6 +385,12 @@ number_headings = true
 cites = "short"
 
 [[build.markdown]]
+root = "soul.recursive-evolution.phase-02-discipline"
+output = "soul/recursive-evolution/phase-02-discipline.md"
+number_headings = true
+cites = "short"
+
+[[build.markdown]]
 root = "soul.recursive-evolution.phase-03-exact-sufficiency"
 output = "soul/recursive-evolution/phase-03-exact-sufficiency.md"
 number_headings = true
